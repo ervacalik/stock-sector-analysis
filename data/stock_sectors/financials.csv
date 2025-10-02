@@ -1,0 +1,886 @@
+,Symbol,Company Name,Market Cap,% Change,Volume,Revenue
+0,BRK.B,Berkshire Hathaway Inc.,"1,034.06B",-0.19%,2026859,369.89B
+1,JPM,JPMorgan Chase & Co.,773.79B,0.10%,4311648,166.88B
+2,V,Visa Inc.,691.19B,-0.51%,4218894,36.80B
+3,MA,Mastercard Incorporated,516.09B,-0.27%,1347961,28.17B
+4,BAC,Bank of America Corporation,357.41B,1.36%,20474425,96.07B
+5,WFC,Wells Fargo & Company,263.05B,1.43%,17515959,77.96B
+6,MS,Morgan Stanley,223.29B,1.54%,5042680,61.50B
+7,AXP,American Express Company,218.52B,1.15%,1358328,60.76B
+8,GS,"The Goldman Sachs Group, Inc.",216.23B,1.79%,1995887,52.16B
+9,BX,Blackstone Inc.,201.30B,2.72%,3664970,12.66B
+10,HSBC,HSBC Holdings plc,192.72B,-0.18%,1123371,57.97B
+11,RY,Royal Bank of Canada,168.45B,-0.23%,1492665,38.83B
+12,SPGI,S&P Global Inc.,166.12B,-0.48%,973324,14.21B
+13,C,Citigroup Inc.,158.82B,3.06%,12682260,71.36B
+14,PGR,The Progressive Corporation,153.83B,0.18%,2852098,75.34B
+15,BLK,"BlackRock, Inc.",150.84B,-0.65%,964065,20.41B
+16,HDB,HDFC Bank Limited,149.67B,0.10%,2208645,31.58B
+17,MUFG,"Mitsubishi UFJ Financial Group, Inc.",147.86B,1.75%,2101186,39.43B
+18,SCHW,The Charles Schwab Corporation,147.19B,-1.51%,9582784,19.61B
+19,KKR,KKR & Co. Inc.,124.85B,0.90%,1792447,26.57B
+20,MMC,"Marsh & McLennan Companies, Inc.",112.39B,-0.98%,1691910,24.46B
+21,UBS,UBS Group AG,106.71B,0.18%,1296219,48.06B
+22,CB,Chubb Limited,105.99B,-1.20%,1919719,56.72B
+23,TD,The Toronto-Dominion Bank,104.56B,-0.30%,1148728,38.21B
+24,IBN,ICICI Bank Limited,102.74B,0.03%,3987351,20.51B
+25,SMFG,"Sumitomo Mitsui Financial Group, Inc.",96.89B,2.02%,1617928,27.00B
+26,BAM,Brookfield Asset Management Ltd.,96.57B,3.93%,1928730,-
+27,ICE,"Intercontinental Exchange, Inc.",95.79B,-1.10%,1776136,9.28B
+28,MCO,Moody's Corporation,94.27B,-0.88%,757389,7.09B
+29,APO,"Apollo Global Management, Inc.",92.11B,3.10%,2642806,25.89B
+30,SAN,"Banco Santander, S.A.",91.91B,1.69%,3632333,52.59B
+31,BN,Brookfield Corporation,91.83B,0.89%,2338876,88.74B
+32,CME,CME Group Inc.,88.46B,-1.85%,1311025,6.13B
+33,AON,Aon plc,83.69B,-0.85%,629478,15.70B
+34,AJG,Arthur J. Gallagher & Co.,80.31B,-2.15%,2079519,10.93B
+35,PYPL,"PayPal Holdings, Inc.",77.13B,1.80%,10466902,31.80B
+36,COF,Capital One Financial Corporation,77.06B,2.46%,2480471,27.40B
+37,PNC,"The PNC Financial Services Group, Inc.",76.78B,-0.78%,2356612,20.77B
+38,USB,U.S. Bancorp,74.49B,0.76%,5340982,25.10B
+39,BMO,Bank of Montreal,73.78B,0.58%,388130,20.84B
+40,BBVA,"Banco Bilbao Vizcaya Argentaria, S.A.",72.95B,1.36%,1458908,32.26B
+41,MFG,"Mizuho Financial Group, Inc.",71.48B,2.50%,1264951,24.39B
+42,COIN,"Coinbase Global, Inc.",69.64B,-7.98%,18992572,6.29B
+43,NU,Nu Holdings Ltd.,65.85B,-0.65%,46850482,5.46B
+44,BK,The Bank of New York Mellon Corporation,63.04B,1.10%,5046414,18.55B
+45,BNS,The Bank of Nova Scotia,63.00B,0.12%,943485,21.16B
+46,TFC,Truist Financial Corporation,61.60B,0.75%,5374213,11.41B
+47,CM,Canadian Imperial Bank of Commerce,58.54B,0.10%,546550,16.94B
+48,ARES,Ares Management Corporation,58.28B,0.97%,784859,3.88B
+49,HOOD,"Robinhood Markets, Inc.",57.74B,2.32%,38615988,2.95B
+50,AFL,Aflac Incorporated,56.83B,-0.71%,1110074,18.93B
+51,MET,"MetLife, Inc.",56.31B,-0.78%,3550735,70.99B
+52,ITUB,Itaú Unibanco Holding S.A.,56.27B,3.57%,23186304,21.95B
+53,TRV,"The Travelers Companies, Inc.",54.03B,-1.94%,1344051,46.42B
+54,BCS,Barclays PLC,53.50B,2.34%,18505319,30.36B
+55,ING,ING Groep N.V.,53.05B,1.72%,2622010,22.18B
+56,AMP,"Ameriprise Financial, Inc.",52.52B,1.15%,1037725,17.45B
+57,MFC,Manulife Financial Corporation,51.17B,0.17%,1150853,22.27B
+58,ALL,The Allstate Corporation,49.72B,-2.67%,3917170,64.11B
+59,DFS,Discover Financial Services,49.23B,3.08%,1228300,15.96B
+60,LYG,Lloyds Banking Group plc,48.97B,0.63%,9601920,24.87B
+61,NDAQ,"Nasdaq, Inc.",46.50B,-0.95%,1948406,7.40B
+62,AIG,"American International Group, Inc.",46.37B,-2.70%,4241110,27.02B
+63,MSCI,MSCI Inc.,44.47B,0.06%,453851,2.86B
+64,NWG,NatWest Group plc,43.44B,-2.34%,3097948,17.96B
+65,PRU,"Prudential Financial, Inc.",39.49B,-0.31%,918756,70.41B
+66,DB,Deutsche Bank Aktiengesellschaft,39.31B,1.25%,1287981,29.26B
+67,OWL,Blue Owl Capital Inc.,35.75B,1.79%,3497926,2.30B
+68,ACGL,Arch Capital Group Ltd.,33.06B,-2.17%,1793043,17.44B
+69,MTB,M&T Bank Corporation,32.91B,0.85%,1197277,8.67B
+70,RJF,"Raymond James Financial, Inc.",32.75B,-0.34%,1699104,13.24B
+71,HIG,"The Hartford Financial Services Group, Inc.",32.21B,-0.27%,1848544,26.54B
+72,WTW,Willis Towers Watson Public Limited Company,31.98B,-0.58%,536398,9.93B
+73,BRO,"Brown & Brown, Inc.",31.62B,-0.30%,1454035,4.71B
+74,SLF,Sun Life Financial Inc.,31.62B,-0.27%,836668,23.01B
+75,TW,Tradeweb Markets Inc.,30.00B,-1.03%,963472,1.72B
+76,FITB,Fifth Third Bancorp,29.51B,1.10%,4490225,7.95B
+77,FCNCA,"First Citizens BancShares, Inc.",29.38B,1.64%,32141,9.33B
+78,FCNCO,"First Citizens BancShares, Inc.",29.00B,0.80%,9199,9.33B
+79,STT,State Street Corporation,28.60B,0.14%,1520675,12.93B
+80,LPLA,LPL Financial Holdings Inc.,27.92B,0.44%,569561,12.11B
+81,RKT,"Rocket Companies, Inc.",26.13B,1.87%,2524977,4.30B
+82,IBKR,"Interactive Brokers Group, Inc.",25.49B,-0.31%,1461485,5.19B
+83,SYF,Synchrony Financial,25.35B,1.76%,2028323,9.39B
+84,HBAN,Huntington Bancshares Incorporated,24.32B,0.72%,15045590,6.97B
+85,PUK,Prudential plc,24.15B,-0.05%,792080,10.94B
+86,MKL,Markel Group Inc.,24.03B,-1.53%,66277,16.62B
+87,TROW,"T. Rowe Price Group, Inc.",23.90B,-0.07%,1141820,7.09B
+88,IX,ORIX Corporation,23.45B,0.10%,31723,18.61B
+89,WRB,W. R. Berkley Corporation,22.94B,-1.85%,1432742,13.64B
+90,RF,Regions Financial Corporation,22.10B,1.12%,8444767,6.60B
+91,NTRS,Northern Trust Corporation,21.71B,-0.65%,1348993,8.29B
+92,TPG,TPG Inc.,21.67B,1.52%,1043083,3.50B
+93,BBD,Banco Bradesco S.A.,21.58B,3.83%,34579074,12.75B
+94,CINF,Cincinnati Financial Corporation,21.42B,-0.16%,693466,11.34B
+95,CBOE,"Cboe Global Markets, Inc.",21.18B,-2.83%,679647,4.09B
+96,KB,KB Financial Group Inc.,20.69B,-0.91%,254837,10.14B
+97,CFG,"Citizens Financial Group, Inc.",20.42B,0.65%,2287799,7.12B
+98,ERIE,Erie Indemnity Company,20.34B,-0.93%,74482,3.69B
+99,NMR,"Nomura Holdings, Inc.",20.05B,-0.15%,335243,11.99B
+100,KEY,KeyCorp,19.61B,1.37%,8283918,4.24B
+101,TRU,TransUnion,19.46B,-0.51%,2402790,4.18B
+102,PFG,"Principal Financial Group, Inc.",19.37B,-1.50%,1620566,16.13B
+103,CRBG,"Corebridge Financial, Inc.",18.63B,3.62%,4309912,15.98B
+104,CG,The Carlyle Group Inc.,18.52B,1.45%,3233071,4.74B
+105,RYAN,"Ryan Specialty Holdings, Inc.",18.00B,0.19%,933210,2.32B
+106,SOFI,"SoFi Technologies, Inc.",17.76B,6.71%,63077517,2.64B
+107,L,Loews Corporation,17.67B,-1.32%,736566,17.51B
+108,FDS,FactSet Research Systems Inc.,17.35B,-0.72%,190431,2.23B
+109,BSBR,Banco Santander (Brasil) S.A.,17.28B,5.12%,806996,9.40B
+110,EQH,"Equitable Holdings, Inc.",17.15B,2.98%,4520810,12.44B
+111,FUTU,Futu Holdings Limited,16.80B,3.31%,5552066,1.31B
+112,SHG,"Shinhan Financial Group Co., Ltd.",16.66B,-0.56%,556970,11.37B
+113,FNF,"Fidelity National Financial, Inc.",15.86B,0.43%,852795,13.53B
+114,ARCC,Ares Capital Corporation,15.63B,0.82%,3784487,2.99B
+115,BAP,Credicorp Ltd.,14.78B,1.27%,234111,4.67B
+116,JEF,Jefferies Financial Group Inc.,14.73B,0.82%,1110271,7.01B
+117,EG,"Everest Group, Ltd.",14.30B,-0.81%,398901,17.16B
+118,MORN,"Morningstar, Inc.",13.94B,-1.15%,87677,2.22B
+119,BCH,Banco de Chile,13.71B,1.90%,262906,2.68B
+120,EWBC,"East West Bancorp, Inc.",13.65B,0.93%,616216,2.39B
+121,UNM,Unum Group,13.28B,-1.43%,1150116,12.89B
+122,CNA,CNA Financial Corporation,13.18B,-1.44%,351160,14.27B
+123,RGA,"Reinsurance Group of America, Incorporated",13.16B,-2.27%,868948,22.11B
+124,HLI,"Houlihan Lokey, Inc.",12.50B,-0.12%,356432,2.24B
+125,ALLY,Ally Financial Inc.,11.72B,2.90%,1925159,6.82B
+126,FHN,First Horizon Corporation,11.58B,0.50%,2753128,3.04B
+127,RNR,RenaissanceRe Holdings Ltd.,11.37B,-1.06%,297953,11.77B
+128,SF,Stifel Financial Corp.,11.28B,1.46%,428895,4.97B
+129,EVR,Evercore Inc.,10.88B,0.74%,567697,2.98B
+130,BSAC,Banco Santander-Chile,10.83B,0.98%,232371,2.11B
+131,BEN,"Franklin Resources, Inc.",10.78B,1.43%,3246070,8.74B
+132,GGAL,Grupo Financiero Galicia S.A.,10.69B,-0.41%,903176,4.43B
+133,AEG,Aegon Ltd.,10.64B,-0.60%,3454498,13.64B
+134,KNSL,"Kinsale Capital Group, Inc.",10.46B,-7.75%,821607,1.59B
+135,BNT,Brookfield Wealth Solutions Ltd.,10.46B,0.78%,4272,14.10B
+136,SEIC,SEI Investments Company,10.44B,-0.41%,481247,2.13B
+137,AIZ,"Assurant, Inc.",10.41B,-2.43%,400419,11.88B
+138,AFG,"American Financial Group, Inc.",10.35B,-0.84%,546466,7.99B
+139,SSB,SouthState Corporation,10.35B,-0.42%,640497,1.70B
+140,CIB,Bancolombia S.A.,10.29B,0.97%,277632,5.14B
+141,GL,Globe Life Inc.,10.23B,-1.38%,526009,5.78B
+142,UWMC,UWM Holdings Corporation,10.21B,1.11%,1485440,2.73B
+143,WBS,Webster Financial Corporation,10.13B,0.27%,480316,2.37B
+144,WAL,Western Alliance Bancorporation,9.68B,1.60%,651829,3.02B
+145,FRHC,Freedom Holding Corp.,9.52B,-2.45%,97321,1.58B
+146,PRI,"Primerica, Inc.",9.38B,-1.04%,127790,3.09B
+147,CFR,"Cullen/Frost Bankers, Inc.",9.23B,-0.02%,564412,2.00B
+148,PNFP,"Pinnacle Financial Partners, Inc.",9.20B,0.33%,360359,1.62B
+149,ORI,Old Republic International Corporation,9.17B,-0.27%,1001077,8.23B
+150,CBSH,"Commerce Bancshares, Inc.",8.82B,-1.05%,426586,1.63B
+151,CMA,Comerica Incorporated,8.82B,0.49%,1640521,3.20B
+152,WF,Woori Financial Group Inc.,8.80B,-0.71%,70083,7.75B
+153,HLNE,Hamilton Lane Incorporated,8.75B,2.87%,381157,691.66M
+154,WTFC,Wintrust Financial Corporation,8.62B,-0.23%,451510,2.35B
+155,IVZ,Invesco Ltd.,8.29B,0.43%,2258570,6.07B
+156,ZION,"Zions Bancorporation, National Association",8.24B,0.52%,1298012,3.06B
+157,UMBF,UMB Financial Corporation,8.14B,-0.62%,419268,1.57B
+158,XP,XP Inc.,7.92B,2.79%,8481765,2.92B
+159,OBDC,Blue Owl Capital Corporation,7.86B,0.59%,2583922,1.61B
+160,SNV,Synovus Financial Corp.,7.80B,1.38%,1128943,1.85B
+161,UPST,"Upstart Holdings, Inc.",7.70B,-2.07%,8994338,676.96M
+162,ONB,Old National Bancorp,7.62B,0.13%,2080754,1.76B
+163,AXS,AXIS Capital Holdings Limited,7.53B,-1.32%,621598,5.96B
+164,STEP,StepStone Group Inc.,7.46B,2.51%,352588,1.15B
+165,PB,"Prosperity Bancshares, Inc.",7.42B,-0.21%,337868,1.18B
+166,BPOP,"Popular, Inc.",7.32B,1.37%,438489,2.68B
+167,MKTX,MarketAxess Holdings Inc.,7.30B,1.08%,633656,817.10M
+168,PJT,PJT Partners Inc.,7.24B,-0.10%,347382,1.49B
+169,VOYA,"Voya Financial, Inc.",7.21B,1.00%,1037346,8.05B
+170,JXN,Jackson Financial Inc.,7.09B,4.05%,638184,4.06B
+171,BOKF,BOK Financial Corporation,7.09B,-0.11%,142426,2.03B
+172,JHG,Janus Henderson Group plc,6.96B,0.75%,552301,2.47B
+173,RLI,RLI Corp.,6.89B,-1.20%,479211,1.77B
+174,QFIN,"Qifu Technology, Inc.",6.87B,0.57%,1854833,2.45B
+175,COOP,Mr. Cooper Group Inc.,6.86B,-0.74%,392071,1.98B
+176,OMF,"OneMain Holdings, Inc.",6.80B,3.17%,790068,2.50B
+177,LNC,Lincoln National Corporation,6.66B,-0.36%,1772153,18.44B
+178,BMA,Banco Macro S.A.,6.66B,-0.02%,263496,3.38B
+179,FSK,FS KKR Capital Corp.,6.65B,1.58%,1237429,1.76B
+180,SLM,SLM Corporation,6.61B,4.70%,2775578,1.44B
+181,FAF,First American Financial Corporation,6.56B,1.06%,777626,6.13B
+182,CADE,Cadence Bank,6.33B,-1.51%,1189790,1.72B
+183,CACC,Credit Acceptance Corporation,6.26B,1.70%,35753,928.20M
+184,MTG,MGIC Investment Corporation,6.13B,0.65%,2342155,1.21B
+185,CRVL,CorVel Corporation,6.03B,-1.51%,41415,871.31M
+186,ESNT,Essent Group Ltd.,5.99B,-2.59%,1784852,1.24B
+187,HOMB,"Home Bancshares, Inc. (Conway, AR)",5.96B,-1.71%,1018621,969.28M
+188,FG,"F&G Annuities & Life, Inc.",5.93B,1.31%,55140,5.83B
+189,OZK,Bank OZK,5.88B,-1.44%,1112579,1.48B
+190,THG,"The Hanover Insurance Group, Inc.",5.86B,-0.76%,263243,6.24B
+191,MC,Moelis & Company,5.82B,0.25%,490206,1.19B
+192,MAIN,Main Street Capital Corporation,5.81B,0.97%,492483,529.90M
+193,COLB,"Columbia Banking System, Inc.",5.74B,-0.22%,934585,1.82B
+194,MARA,"MARA Holdings, Inc.",5.74B,-0.06%,24750581,598.75M
+195,VIRT,"Virtu Financial, Inc.",5.69B,-0.19%,537367,2.22B
+196,GBCI,"Glacier Bancorp, Inc.",5.65B,-1.23%,358375,804.77M
+197,VLY,Valley National Bancorp,5.57B,0.50%,4585722,1.52B
+198,FNB,F.N.B. Corporation,5.55B,0.13%,1185848,1.52B
+199,FLG,"Flagstar Financial, Inc.",5.49B,5.68%,8364265,1.62B
+200,FFIN,"First Financial Bankshares, Inc.",5.32B,-0.83%,202961,536.91M
+201,FCFS,"FirstCash Holdings, Inc.",5.25B,-0.42%,275249,3.39B
+202,PFSI,"PennyMac Financial Services, Inc.",5.23B,0.72%,229485,2.03B
+203,HWC,Hancock Whitney Corporation,5.16B,-0.33%,571572,1.39B
+204,ACT,"Enact Holdings, Inc.",5.16B,0.30%,162374,1.20B
+205,AMG,"Affiliated Managers Group, Inc.",5.14B,0.95%,180198,2.04B
+206,UBSI,"United Bankshares, Inc.",5.12B,-0.89%,316109,1.01B
+207,LAZ,"Lazard, Inc.",5.00B,2.35%,730312,3.05B
+208,SIGI,"Selective Insurance Group, Inc.",5.00B,-1.24%,575849,4.86B
+209,PIPR,Piper Sandler Companies,4.93B,1.79%,79372,1.53B
+210,BWIN,"The Baldwin Insurance Group, Inc.",4.90B,0.22%,507452,1.34B
+211,ESGR,Enstar Group Limited,4.85B,0.14%,123617,1.07B
+212,RDN,Radian Group Inc.,4.84B,1.33%,1708389,1.29B
+213,SFBS,"ServisFirst Bancshares, Inc.",4.83B,-0.64%,119444,460.13M
+214,BBAR,Banco BBVA Argentina S.A.,4.74B,0.50%,525169,2.19B
+215,DNB,"Dun & Bradstreet Holdings, Inc.",4.70B,-0.47%,2285440,2.38B
+216,WTM,"White Mountains Insurance Group, Ltd.",4.63B,-0.44%,9382,2.35B
+217,AGO,Assured Guaranty Ltd.,4.61B,-1.76%,320374,867.00M
+218,ABCB,Ameris Bancorp,4.55B,-0.93%,264347,1.08B
+219,BGC,"BGC Group, Inc.",4.48B,-1.58%,3523992,2.17B
+220,VCTR,"Victory Capital Holdings, Inc.",4.40B,0.92%,186063,893.48M
+221,KMPR,Kemper Corporation,4.31B,-0.63%,326889,4.64B
+222,CNS,"Cohen & Steers, Inc.",4.31B,1.02%,82018,517.42M
+223,GSHD,"Goosehead Insurance, Inc",4.27B,-0.17%,157260,282.56M
+224,GBDC,"Golub Capital BDC, Inc.",4.23B,0.06%,1559142,780.61M
+225,CNO,"CNO Financial Group, Inc.",4.21B,-0.19%,837643,4.45B
+226,ASB,Associated Banc-Corp,4.11B,0.24%,796029,952.86M
+227,AB,AllianceBernstein Holding L.P.,4.10B,3.14%,746636,-
+228,NNI,"Nelnet, Inc.",4.10B,0.28%,41545,1.26B
+229,RIOT,"Riot Platforms, Inc.",4.08B,0.33%,21337588,312.91M
+230,IBOC,International Bancshares Corporation,4.03B,-0.49%,245461,799.36M
+231,AX,"Axos Financial, Inc.",4.00B,-0.54%,172614,1.18B
+232,UCB,"United Community Banks, Inc.",4.00B,-,454550,901.17M
+233,BANF,BancFirst Corporation,3.97B,-0.43%,57014,622.45M
+234,TFSL,TFS Financial Corporation,3.78B,-1.31%,272263,304.58M
+235,EBC,"Eastern Bankshares, Inc.",3.76B,0.92%,877256,664.13M
+236,SNEX,StoneX Group Inc.,3.76B,0.85%,169780,106.99B
+237,IFS,Intercorp Financial Services Inc.,3.74B,1.12%,217599,1.19B
+238,FULT,Fulton Financial Corporation,3.74B,-0.48%,565865,1.13B
+239,TCBI,"Texas Capital Bancshares, Inc.",3.73B,-1.63%,327100,865.35M
+240,BHF,"Brighthouse Financial, Inc.",3.64B,5.79%,1223612,4.72B
+241,HTGC,"Hercules Capital, Inc.",3.64B,1.05%,1933445,493.59M
+242,WU,The Western Union Company,3.55B,1.45%,4343492,4.21B
+243,APAM,Artisan Partners Asset Management Inc.,3.50B,-1.76%,388144,1.11B
+244,HGTY,"Hagerty, Inc.",3.43B,-2.61%,37857,1.15B
+245,FHB,"First Hawaiian, Inc.",3.43B,-1.02%,475840,793.79M
+246,CBU,"Community Financial System, Inc.",3.43B,-0.23%,83621,723.53M
+247,FIBK,"First Interstate BancSystem, Inc.",3.42B,0.12%,726836,931.90M
+248,PLMR,"Palomar Holdings, Inc.",3.37B,1.50%,254696,553.86M
+249,AUB,Atlantic Union Bankshares Corporation,3.36B,-1.37%,494325,767.33M
+250,BUR,Burford Capital Limited,3.35B,0.92%,538203,1.28B
+251,FBP,First BanCorp.,3.32B,-0.20%,578818,878.28M
+252,CATY,Cathay General Bancorp,3.30B,-0.02%,172326,692.22M
+253,WSFS,WSFS Financial Corporation,3.29B,-0.76%,129787,984.95M
+254,AVAL,Grupo Aval Acciones y Valores S.A.,3.24B,-1.74%,82894,2.75B
+255,GNW,"Genworth Financial, Inc.",3.11B,0.28%,3668630,7.43B
+256,BFH,"Bread Financial Holdings, Inc.",3.06B,1.86%,512178,2.44B
+257,BKU,"BankUnited, Inc.",3.04B,0.69%,358279,958.35M
+258,MCY,Mercury General Corporation,3.04B,-3.09%,765136,5.48B
+259,FHI,"Federated Hermes, Inc.",3.01B,0.49%,390477,1.63B
+260,CLSK,"CleanSpark, Inc.",2.95B,-1.59%,18782973,467.49M
+261,WD,"Walker & Dunlop, Inc.",2.92B,0.32%,255576,1.05B
+262,INDB,Independent Bank Corp.,2.91B,-0.70%,193608,653.49M
+263,BOH,Bank of Hawaii Corporation,2.90B,0.29%,199854,627.96M
+264,TBBK,"The Bancorp, Inc.",2.89B,-1.67%,422630,495.38M
+265,ENVA,"Enova International, Inc.",2.86B,0.02%,156470,1.24B
+266,CVBF,CVB Financial Corp.,2.83B,-0.44%,359900,504.82M
+267,SFNC,Simmons First National Corporation,2.83B,-1.01%,393736,701.26M
+268,NMIH,"NMI Holdings, Inc.",2.79B,-0.06%,419037,650.97M
+269,IREN,IREN Limited,2.79B,-0.54%,13993609,285.77M
+270,TOWN,TowneBank,2.73B,-0.24%,160833,694.30M
+271,PRK,Park National Corporation,2.71B,-1.19%,23391,506.06M
+272,FFBC,First Financial Bancorp.,2.67B,-0.36%,149055,787.92M
+273,MRX,Marex Group plc,2.64B,1.77%,273070,1.54B
+274,BANC,"Banc of California, Inc.",2.63B,-1.64%,2990406,960.39M
+275,GCMG,GCM Grosvenor Inc.,2.62B,0.73%,394722,514.01M
+276,FRME,First Merchants Corporation,2.59B,-0.31%,185935,610.99M
+277,LMND,"Lemonade, Inc.",2.58B,-2.80%,1750058,492.50M
+278,LION,Lionsgate Studios Corp.,2.57B,-1.22%,107089,3.01B
+279,LU,Lufax Holding Ltd,2.50B,5.11%,5424368,4.67B
+280,SBCF,Seacoast Banking Corporation of Florida,2.48B,-0.34%,200895,499.14M
+281,RNST,Renasant Corporation,2.44B,0.13%,449254,706.53M
+282,WSBC,"WesBanco, Inc.",2.44B,-0.38%,328737,586.99M
+283,PFS,"Provident Financial Services, Inc.",2.43B,-1.48%,414466,607.16M
+284,WAFD,"WaFd, Inc.",2.43B,-0.60%,278548,708.75M
+285,PPBI,"Pacific Premier Bancorp, Inc.",2.43B,-0.08%,334584,615.00M
+286,FBK,FB Financial Corporation,2.42B,-0.54%,113222,443.57M
+287,INTR,"Inter & Co, Inc.",2.41B,1.86%,2771949,743.86M
+288,BANR,Banner Corporation,2.37B,0.19%,148436,601.02M
+289,TRMK,Trustmark Corporation,2.30B,-0.79%,145871,532.32M
+290,SPNT,SiriusPoint Ltd.,2.30B,-0.63%,289526,2.61B
+291,NBTB,NBT Bancorp Inc.,2.27B,0.02%,88817,557.34M
+292,EFSC,Enterprise Financial Services Corp,2.25B,-1.04%,118717,607.34M
+293,SYBT,"Stock Yards Bancorp, Inc.",2.21B,-0.25%,54015,342.55M
+294,FINV,FinVolution Group,2.17B,0.48%,1153697,1.84B
+295,AGM,Federal Agricultural Mortgage Corporation,2.17B,-0.03%,18251,347.66M
+296,TSLX,"Sixth Street Specialty Lending, Inc.",2.15B,2.18%,729066,482.53M
+297,CIFR,Cipher Mining Inc.,2.13B,1.34%,6703660,152.47M
+298,AGM.A,Federal Agricultural Mortgage Corporation,2.12B,-0.87%,274,347.66M
+299,PWP,Perella Weinberg Partners,2.10B,4.66%,578352,878.04M
+300,TRUP,"Trupanion, Inc.",2.10B,1.22%,375453,1.24B
+301,HTH,Hilltop Holdings Inc.,2.05B,-1.10%,227243,1.19B
+302,SKWD,"Skyward Specialty Insurance Group, Inc.",2.00B,-1.89%,317839,1.09B
+303,MBIN,Merchants Bancorp,1.98B,1.22%,84913,646.45M
+304,PAX,Patria Investments Limited,1.96B,-0.24%,608567,374.20M
+305,ROOT,"Root, Inc.",1.95B,-6.53%,541111,1.04B
+306,PSEC,Prospect Capital Corporation,1.93B,0.23%,1366493,796.25M
+307,BBUC,Brookfield Business Corporation,1.93B,2.04%,36187,8.21B
+308,OFG,OFG Bancorp,1.92B,-3.55%,580362,629.44M
+309,HUT,Hut 8 Corp.,1.92B,-,2146915,194.02M
+310,CASH,"Pathward Financial, Inc.",1.91B,-,125379,719.62M
+311,SEZL,Sezzle Inc.,1.91B,1.54%,186568,221.81M
+312,STC,Stewart Information Services Corporation,1.90B,0.10%,114956,2.49B
+313,DBRG,"DigitalBridge Group, Inc.",1.90B,-0.49%,1415546,876.65M
+314,HG,"Hamilton Insurance Group, Ltd.",1.89B,-1.43%,413662,2.27B
+315,WULF,TeraWulf Inc.,1.87B,-0.41%,28090862,128.35M
+316,NIC,"Nicolet Bankshares, Inc.",1.82B,-0.59%,41959,346.48M
+317,FIHL,Fidelis Insurance Holdings Limited,1.81B,-2.41%,713635,2.30B
+318,CUBI,"Customers Bancorp, Inc.",1.79B,1.03%,185735,641.39M
+319,FBNC,First Bancorp,1.79B,-0.28%,80679,333.72M
+320,NTB,The Bank of N.T. Butterfield & Son Limited,1.78B,-0.42%,139445,579.90M
+321,CHCO,City Holding Company,1.75B,-0.37%,36365,291.75M
+322,LKFN,Lakeland Financial Corporation,1.72B,-0.87%,60279,236.77M
+323,TWFG,"TWFG, Inc.",1.70B,-2.66%,76354,194.21M
+324,TFIN,"Triumph Financial, Inc.",1.70B,-0.85%,96808,397.10M
+325,HMN,Horace Mann Educators Corporation,1.68B,-0.27%,243449,1.60B
+326,FCF,First Commonwealth Financial Corporation,1.67B,-0.60%,290993,448.50M
+327,CLBK,"Columbia Financial, Inc.",1.67B,-1.12%,80319,165.43M
+328,NWBI,"Northwest Bancshares, Inc.",1.66B,-0.38%,499487,498.08M
+329,TIGR,UP Fintech Holding Limited,1.66B,4.72%,16013458,277.35M
+330,NBHC,National Bank Holdings Corporation,1.64B,0.23%,152661,399.86M
+331,SRCE,1st Source Corporation,1.63B,-0.67%,50739,374.66M
+332,LC,LendingClub Corporation,1.60B,7.15%,2116933,1.16B
+333,STEL,"Stellar Bancorp, Inc.",1.56B,-0.03%,115717,433.92M
+334,LOB,"Live Oak Bancshares, Inc.",1.54B,-2.84%,278988,402.94M
+335,STBA,"S&T Bancorp, Inc.",1.54B,1.29%,131884,383.76M
+336,GSBD,"Goldman Sachs BDC, Inc.",1.52B,0.70%,470869,445.94M
+337,SASR,"Sandy Spring Bancorp, Inc.",1.52B,-0.36%,151064,392.25M
+338,TCBK,TriCo Bancshares,1.48B,1.33%,120084,389.19M
+339,SUPV,Grupo Supervielle S.A.,1.46B,0.41%,952216,435.66M
+340,VBTX,"Veritex Holdings, Inc.",1.45B,-0.49%,223073,405.54M
+341,NAVI,Navient Corporation,1.43B,2.13%,472526,848.00M
+342,PX,"P10, Inc.",1.42B,-0.79%,978496,296.45M
+343,BLX,"Banco Latinoamericano de Comercio Exterior, S. A.",1.40B,-0.08%,51244,279.78M
+344,BUSE,First Busey Corporation,1.40B,-2.08%,188905,453.70M
+345,CET,Central Securities Corporation,1.39B,0.19%,13730,23.70M
+346,WT,"WisdomTree, Inc.",1.38B,-0.41%,1020583,427.74M
+347,DCOM,"Dime Community Bancshares, Inc.",1.37B,0.58%,163823,277.99M
+348,HOPE,"Hope Bancorp, Inc.",1.37B,-0.44%,472779,457.65M
+349,BHLB,"Berkshire Hills Bancorp, Inc.",1.36B,-0.68%,174333,376.00M
+350,MFIC,MidCap Financial Investment Corporation,1.36B,0.28%,229579,291.58M
+351,LX,LexinFintech Holdings Ltd.,1.35B,-4.98%,3454768,2.00B
+352,CCB,Coastal Financial Corporation,1.34B,0.75%,45671,284.12M
+353,WABC,Westamerica Bancorporation,1.33B,0.32%,77982,293.25M
+354,BY,"Byline Bancorp, Inc.",1.31B,-0.44%,63280,379.86M
+355,VRTS,"Virtus Investment Partners, Inc.",1.31B,1.54%,38030,906.95M
+356,QCRH,"QCR Holdings, Inc.",1.31B,-0.41%,39832,330.22M
+357,RBCAA,"Republic Bancorp, Inc.",1.30B,-0.27%,11358,330.43M
+358,OCSL,Oaktree Specialty Lending Corporation,1.30B,0.64%,502292,370.33M
+359,NMFC,New Mountain Finance Corporation,1.29B,0.42%,208553,373.51M
+360,OBK,"Origin Bancorp, Inc.",1.25B,-1.45%,113483,348.30M
+361,HCI,"HCI Group, Inc.",1.25B,-1.40%,52365,750.85M
+362,EIG,"Employers Holdings, Inc.",1.21B,-0.35%,115590,889.80M
+363,GABC,"German American Bancorp, Inc.",1.20B,-0.49%,57560,250.48M
+364,FSUN,FirstSun Capital Bancorp,1.19B,0.07%,46360,359.15M
+365,FBMS,"The First Bancshares, Inc.",1.19B,0.11%,108628,280.24M
+366,IGIC,International General Insurance Holdings Ltd.,1.19B,0.30%,46666,506.16M
+367,CSWC,Capital Southwest Corporation,1.19B,0.64%,463493,198.46M
+368,PFBC,Preferred Bank,1.19B,-1.54%,53983,274.09M
+369,ECPG,"Encore Capital Group, Inc.",1.18B,0.50%,201264,1.33B
+370,BCSF,"Bain Capital Specialty Finance, Inc.",1.18B,0.71%,179540,294.26M
+371,SAFT,"Safety Insurance Group, Inc.",1.16B,-1.04%,20963,1.09B
+372,PEBO,Peoples Bancorp Inc.,1.14B,-0.34%,87954,423.28M
+373,OPFI,OppFi Inc.,1.13B,0.61%,1662523,260.66M
+374,AMAL,Amalgamated Financial Corp.,1.13B,0.99%,267684,304.29M
+375,SII,Sprott Inc.,1.09B,-2.23%,91010,194.38M
+376,BRKL,"Brookline Bancorp, Inc.",1.09B,-1.14%,239340,333.56M
+377,BBDC,"Barings BDC, Inc.",1.08B,-0.68%,566193,291.39M
+378,OCFC,OceanFirst Financial Corp.,1.07B,1.00%,171398,375.23M
+379,BOW,Bowhead Specialty Holdings Inc.,1.05B,-2.38%,91147,389.14M
+380,PFC,Premier Financial Corp.,1.05B,-0.07%,104817,249.70M
+381,SLQT,"SelectQuote, Inc.",1.03B,1.52%,2236707,1.46B
+382,CNOB,"ConnectOne Bancorp, Inc.",1.03B,-0.44%,108800,250.27M
+383,BFC,Bank First Corporation,1.02B,-1.18%,7050,158.25M
+384,CTBI,"Community Trust Bancorp, Inc.",1.00B,-0.32%,27586,237.61M
+385,AMTB,Amerant Bancorp Inc.,1.00B,0.59%,117680,273.79M
+386,TMP,Tompkins Financial Corporation,999.11M,-1.48%,20496,292.62M
+387,PFLT,PennantPark Floating Rate Capital Ltd.,984.23M,-0.53%,2675609,215.39M
+388,BRDG,Bridge Investment Group Holdings Inc.,968.67M,3.49%,106497,404.93M
+389,SLRC,SLR Investment Corp.,960.16M,1.21%,157553,236.64M
+390,BHRB,Burke & Herbert Financial Services Corp.,959.37M,-0.54%,22224,237.73M
+391,NCDL,Nuveen Churchill Direct Lending Corp.,959.28M,0.23%,257436,-
+392,AAMI,Acadian Asset Management Inc.,958.70M,0.23%,110600,505.60M
+393,SBSI,"Southside Bancshares, Inc.",950.26M,-1.17%,68683,254.51M
+394,AMSF,"AMERISAFE, Inc.",942.49M,-0.91%,34681,315.18M
+395,MTAL,MAC Copper Limited,935.95M,0.35%,223807,322.58M
+396,TRIN,Trinity Capital Inc.,933.66M,0.57%,352075,205.16M
+397,PRAA,"PRA Group, Inc.",933.23M,0.77%,117647,1.04B
+398,FMBH,"First Mid Bancshares, Inc.",923.10M,0.18%,39946,319.38M
+399,UVSP,Univest Financial Corporation,912.24M,0.58%,121963,293.29M
+400,CGBD,"Carlyle Secured Lending, Inc.",900.02M,1.26%,228170,238.92M
+401,ATLC,Atlanticus Holdings Corporation,881.68M,0.59%,26821,374.09M
+402,NBN,Northeast Bank,875.61M,-1.17%,41057,172.13M
+403,OSBC,"Old Second Bancorp, Inc.",843.25M,-0.32%,96962,272.70M
+404,AC,"Associated Capital Group, Inc.",830.86M,-1.80%,10944,13.18M
+405,HFWA,Heritage Financial Corporation,824.28M,-0.90%,94443,210.56M
+406,NBBK,"NB Bancorp, Inc.",823.37M,-0.16%,173170,146.99M
+407,WRLD,World Acceptance Corporation,821.25M,1.44%,31313,558.62M
+408,BFST,"Business First Bancshares, Inc.",810.92M,-0.22%,56668,260.70M
+409,TCPC,BlackRock TCP Capital Corp.,805.41M,1.29%,561587,249.04M
+410,CFB,"CrossFirst Bankshares, Inc.",804.92M,-2.33%,219055,250.66M
+411,CFFN,"Capitol Federal Financial, Inc.",802.36M,-0.32%,454950,181.72M
+412,MCBS,"MetroCity Bankshares, Inc.",800.44M,-0.10%,13220,140.69M
+413,CPF,Central Pacific Financial Corp.,800.03M,-,87098,240.63M
+414,HBT,"HBT Financial, Inc.",796.87M,0.44%,49400,221.39M
+415,FUFU,BitFuFu Inc.,794.96M,-2.40%,121068,452.74M
+416,FDUS,Fidus Investment Corporation,792.59M,1.21%,124575,145.01M
+417,MBWM,Mercantile Bank Corporation,784.98M,-1.34%,60112,224.08M
+418,TYG,Tortoise Energy Infrastructure Corporation,783.56M,1.22%,81973,13.68M
+419,GHLD,Guild Holdings Company,780.38M,2.94%,2928,829.86M
+420,EGBN,"Eagle Bancorp, Inc.",774.68M,0.87%,130964,242.06M
+421,EZPW,"EZCORP, Inc.",771.89M,-2.29%,394647,1.18B
+422,FCBC,"First Community Bankshares, Inc.",760.35M,-5.79%,35563,162.26M
+423,NOAH,Noah Holdings Limited,759.34M,-1.79%,178203,391.84M
+424,EQBK,"Equity Bancshares, Inc.",755.33M,-0.25%,23431,220.31M
+425,CAC,Camden National Corporation,752.31M,-0.34%,47204,177.40M
+426,HBNC,"Horizon Bancorp, Inc.",752.02M,-0.75%,76381,183.72M
+427,PRA,ProAssurance Corporation,740.74M,-0.69%,358366,1.16B
+428,CCAP,"Crescent Capital BDC, Inc.",739.19M,-0.10%,87945,200.90M
+429,IBCP,Independent Bank Corporation,733.65M,-1.76%,70046,218.14M
+430,HIPO,Hippo Holdings Inc.,733.47M,-2.59%,74780,334.70M
+431,TIPT,Tiptree Inc.,729.26M,-0.81%,41990,1.99B
+432,HAFC,Hanmi Financial Corporation,728.69M,-0.37%,90123,229.94M
+433,ABL,"Abacus Life, Inc.",720.16M,-1.29%,82894,102.41M
+434,VINP,Vinci Partners Investments Ltd.,701.85M,2.66%,124528,88.22M
+435,GSBC,"Great Southern Bancorp, Inc.",700.25M,-0.32%,16961,216.99M
+436,MCB,Metropolitan Bank Holding Corp.,693.02M,-1.34%,33318,270.66M
+437,AACT,Ares Acquisition Corporation II,690.31M,-0.05%,10273,-
+438,LPRO,Open Lending Corporation,682.68M,-0.17%,219240,95.89M
+439,SMBC,"Southern Missouri Bancorp, Inc.",677.53M,-0.69%,14736,166.91M
+440,OPY,Oppenheimer Holdings Inc.,676.81M,2.62%,22017,1.34B
+441,UFCS,"United Fire Group, Inc.",671.57M,-1.01%,221235,1.25B
+442,BITF,Bitfarms Ltd.,667.06M,1.43%,23491961,182.96M
+443,MOFG,"MidWestOne Financial Group, Inc.",666.33M,-1.32%,140871,60.51M
+444,FSBC,Five Star Bancorp,666.22M,0.39%,27338,119.21M
+445,ESQ,"Esquire Financial Holdings, Inc.",658.54M,-1.79%,54620,120.12M
+446,HTBK,Heritage Commerce Corp,652.88M,0.57%,364415,170.26M
+447,GLAD,Gladstone Capital Corporation,652.48M,2.89%,78421,95.36M
+448,ORRF,"Orrstown Financial Services, Inc.",652.28M,-0.77%,157101,176.14M
+449,CION,CION Investment Corporation,649.02M,1.67%,397454,254.54M
+450,HTBI,"HomeTrust Bancshares, Inc.",646.14M,-0.40%,17700,193.44M
+451,TRST,TrustCo Bank Corp NY,634.89M,-0.45%,61082,169.77M
+452,AMRK,"A-Mark Precious Metals, Inc.",634.87M,-4.90%,308576,10.59B
+453,WASH,"Washington Trust Bancorp, Inc.",630.07M,-,92243,98.25M
+454,TREE,"LendingTree, Inc.",627.61M,1.71%,140551,773.05M
+455,CCBG,"Capital City Bank Group, Inc.",626.78M,-0.54%,9541,230.88M
+456,QD,Qudian Inc.,621.24M,10.07%,1035707,32.50M
+457,THFF,First Financial Corporation,615.46M,-0.29%,29801,201.59M
+458,VEL,"Velocity Financial, Inc.",614.61M,-0.11%,12875,161.83M
+459,SMBK,"SmartFinancial, Inc.",603.23M,-0.89%,34327,166.35M
+460,PGC,Peapack-Gladstone Financial Corporation,602.94M,-1.71%,68174,220.63M
+461,HIFS,Hingham Institution for Savings,600.72M,-0.68%,7036,65.53M
+462,ACIC,American Coastal Insurance Corporation,595.33M,2.07%,117465,290.78M
+463,CRD.A,Crawford & Company,588.96M,0.75%,36985,1.24B
+464,SPFI,"South Plains Financial, Inc.",584.18M,-0.42%,26918,190.87M
+465,CRD.B,Crawford & Company,580.29M,1.63%,8108,1.24B
+466,FISI,"Financial Institutions, Inc.",580.02M,1.55%,152434,110.76M
+467,UVE,"Universal Insurance Holdings, Inc.",577.60M,0.49%,116397,1.51B
+468,YRD,Yiren Digital Ltd.,574.64M,0.92%,196812,802.34M
+469,MPB,"Mid Penn Bancorp, Inc.",572.42M,0.34%,46455,173.42M
+470,AMBC,"Ambac Financial Group, Inc.",553.19M,-0.09%,244487,398.00M
+471,INV,"Innventure, Inc.",548.99M,-0.45%,24658,988.00K
+472,SHBI,"Shore Bancshares, Inc.",547.98M,-0.36%,103986,196.96M
+473,CCNE,CNB Financial Corporation,543.57M,-0.65%,41196,217.36M
+474,ALRS,Alerus Financial Corporation,542.89M,-0.28%,36809,203.84M
+475,LDI,"loanDepot, Inc.",539.55M,2.48%,625043,1.01B
+476,FMNB,Farmers National Banc Corp.,538.23M,0.07%,67604,162.12M
+477,EBTC,"Enterprise Bancorp, Inc.",528.13M,0.07%,17933,168.76M
+478,CBNK,"Capital Bancorp, Inc.",527.69M,-0.65%,22365,168.05M
+479,BCAL,California BanCorp.,527.55M,-0.79%,94443,106.05M
+480,PFIS,Peoples Financial Services Corp.,524.31M,1.18%,13509,115.19M
+481,TCBX,"Third Coast Bancshares, Inc.",523.94M,0.55%,43934,165.68M
+482,BZAI,"Blaize Holdings, Inc.",523.18M,28.75%,4179595,1.97M
+483,DGICA,Donegal Group Inc.,515.55M,-0.72%,45195,979.12M
+484,PSBD,Palmer Square Capital BDC Inc.,515.49M,0.64%,13249,-
+485,GAIN,Gladstone Investment Corporation,514.62M,0.94%,129502,89.18M
+486,GDOT,Green Dot Corporation,511.51M,1.06%,988450,1.63B
+487,DGICB,Donegal Group Inc.,508.81M,-2.98%,115,979.12M
+488,NFBK,"Northfield Bancorp, Inc. (Staten Island, NY)",507.12M,-,69188,127.03M
+489,FFIC,Flushing Financial Corporation,504.89M,0.74%,219490,115.17M
+490,BHB,Bar Harbor Bankshares,501.64M,-0.30%,30090,148.79M
+491,NPB,"Northpointe Bancshares, Inc.",497.49M,-,2706961,175.55M
+492,HONE,"HarborOne Bancorp, Inc.",497.42M,-0.91%,172708,164.29M
+493,GBLI,"Global Indemnity Group, LLC",496.73M,0.80%,45,442.50M
+494,WDH,Waterdrop Inc.,494.38M,5.93%,484150,391.24M
+495,ALTI,"AlTi Global, Inc.",485.20M,5.79%,207930,246.97M
+496,UNTY,"Unity Bancorp, Inc.",484.16M,0.54%,15475,103.13M
+497,ASA,ASA Gold and Precious Metals Limited,482.99M,-3.02%,51694,2.14M
+498,PNNT,PennantPark Investment Corporation,471.44M,0.42%,527167,143.69M
+499,GLRE,"Greenlight Capital Re, Ltd.",470.94M,0.52%,60430,702.25M
+500,GNTY,"Guaranty Bancshares, Inc.",470.29M,-0.60%,13614,120.82M
+501,GCBC,"Greene County Bancorp, Inc.",466.54M,2.28%,10804,65.85M
+502,NRIM,"Northrim BanCorp, Inc.",463.53M,-4.31%,30969,151.93M
+503,BTBT,"Bit Digital, Inc.",460.71M,-0.95%,9826551,98.00M
+504,ANSC,Agriculture & Natural Solutions Acquisition Corporation,455.40M,-0.09%,7010,-
+505,AROW,Arrow Financial Corporation,451.56M,-0.63%,17035,134.63M
+506,KRNY,Kearny Financial Corp.,448.91M,-0.97%,117892,148.07M
+507,AAM,AA Mission Acquisition Corp.,446.78M,-0.10%,2023,-
+508,EQV,EQV Ventures Acquisition Corp.,446.62M,0.10%,22197,-
+509,VBNK,VersaBank,446.10M,-0.15%,37754,80.30M
+510,HIVE,HIVE Digital Technologies Ltd.,439.83M,-0.35%,6206097,121.00M
+511,GOCO,"GoHealth, Inc.",438.64M,6.27%,84503,686.46M
+512,FBIZ,"First Business Financial Services, Inc.",437.55M,-1.63%,16532,144.63M
+513,MFH,Mercurity Fintech Holding Inc.,436.08M,6.38%,62273,716.86K
+514,FFWM,First Foundation Inc.,434.89M,0.96%,394362,96.07M
+515,BSRR,Sierra Bancorp,430.50M,-0.65%,32231,146.76M
+516,ITIC,Investors Title Company,428.69M,-1.83%,5695,258.30M
+517,RWAY,Runway Growth Finance Corp.,428.37M,0.53%,184960,150.08M
+518,NETD,Nabors Energy Transition Corp. II,417.85M,-0.09%,96609,-
+519,MSBI,"Midland States Bancorp, Inc.",415.49M,-1.68%,94415,170.13M
+520,CARE,"Carter Bankshares, Inc.",415.01M,0.56%,55558,140.87M
+521,SCM,Stellus Capital Investment Corporation,414.52M,1.46%,234986,107.14M
+522,XYF,X Financial,410.11M,2.25%,218841,763.52M
+523,BWB,"Bridgewater Bancshares, Inc.",409.70M,0.81%,63476,106.04M
+524,BSVN,Bank7 Corp.,405.38M,-0.07%,8151,97.45M
+525,DHIL,"Diamond Hill Investment Group, Inc.",402.52M,0.61%,13665,145.80M
+526,HBCP,"Home Bancorp, Inc.",400.37M,-0.74%,8121,130.22M
+527,BMRC,Bank of Marin Bancorp,399.71M,1.67%,69382,67.98M
+528,HRZN,Horizon Technology Finance Corporation,393.18M,1.44%,588558,104.55M
+529,RRBI,"Red River Bancshares, Inc.",387.52M,-0.75%,3236,108.54M
+530,CCIX,Churchill Capital Corp IX,384.96M,0.29%,2,-
+531,FRBA,First Bank,381.53M,-0.13%,24192,128.68M
+532,WALD,Waldencast plc,377.15M,-4.06%,46128,240.38M
+533,WTBA,"West Bancorporation, Inc.",373.68M,-0.13%,12424,78.80M
+534,USCB,"USCB Financial Holdings, Inc.",372.19M,-2.96%,5912,79.52M
+535,GPAT,GP-Act III Acquisition Corp.,369.80M,-0.10%,3509,-
+536,HRTG,"Heritage Insurance Holdings, Inc.",369.13M,3.09%,188539,793.69M
+537,MBI,MBIA Inc.,367.42M,0.42%,252297,-13.00M
+538,ALF,Centurion Acquisition Corp.,365.84M,-0.10%,753,-
+539,MBAV,M3-Brigade Acquisition V Corp.,365.13M,0.10%,328,-
+540,SAR,Saratoga Investment Corp.,364.25M,0.36%,128263,154.79M
+541,RM,Regional Management Corp.,362.46M,0.86%,29024,569.59M
+542,CWBC,Community West Bancshares,361.66M,0.58%,22088,105.70M
+543,CCIR,Cohen Circle Acquisition Corp. I,360.15M,1.82%,254290,-
+544,FMAO,"Farmers & Merchants Bancorp, Inc.",355.37M,-0.68%,10508,101.19M
+545,ACNB,ACNB Corporation,355.24M,1.10%,12998,111.10M
+546,KFII,K&F Growth Acquisition Corp. II,341.96M,0.05%,17089,-
+547,NEWT,"NewtekOne, Inc.",339.60M,1.18%,189131,316.41M
+548,GIG,GigCapital7 Corp.,335.50M,0.10%,52,-
+549,CIVB,"Civista Bancshares, Inc.",332.54M,-1.58%,34673,149.09M
+550,CZNC,Citizens & Northern Corporation,330.28M,-0.65%,31971,106.13M
+551,EHTH,"eHealth, Inc.",330.12M,6.60%,498427,464.89M
+552,PMTS,CPI Card Group Inc.,324.52M,-0.34%,9198,458.38M
+553,VALU,"Value Line, Inc.",323.59M,-0.26%,6033,35.86M
+554,HIT,"Health In Tech, Inc.",322.79M,0.51%,2914930,19.80M
+555,BRBS,"Blue Ridge Bankshares, Inc.",322.05M,-,234897,97.33M
+556,SSBK,"Southern States Bancshares, Inc.",321.90M,-1.45%,5749,94.14M
+557,HYAC,Haymaker Acquisition Corp. 4,320.89M,-,4115,-
+558,VACH,Voyager Acquisition Corp.,320.68M,-0.43%,1,-
+559,TPVG,TriplePoint Venture Growth BDC Corp.,314.79M,1.03%,185659,115.27M
+560,BEAG,Bold Eagle Acquisition Corp.,313.81M,-,2155,-
+561,RBB,RBB Bancorp,313.47M,0.40%,42050,104.84M
+562,CUB,Lionheart Holdings,311.57M,-,100604,-
+563,SIMA,SIM Acquisition Corp. I,310.04M,0.10%,100061,-
+564,BCML,BayCom Corp,309.29M,-0.64%,10273,96.25M
+565,CZFS,"Citizens Financial Services, Inc.",308.90M,2.85%,14256,99.27M
+566,FLIC,The First of Long Island Corporation,308.20M,-1.09%,88226,84.93M
+567,SNFCA,Security National Financial Corporation,306.85M,0.61%,31109,330.16M
+568,CBAN,"Colony Bankcorp, Inc.",306.78M,0.52%,55247,112.40M
+569,DRDB,Roman DBDR Acquisition Corp. II,304.52M,-,4916,-
+570,OBT,"Orange County Bancorp, Inc.",302.82M,0.26%,6277,100.03M
+571,PDLB,"Ponce Financial Group, Inc.",302.76M,-,33008,82.36M
+572,FSBW,"FS Bancorp, Inc.",301.78M,-,14438,139.15M
+573,GHI,Greystone Housing Impact Investors LP,300.45M,-0.23%,24636,34.31M
+574,NODK,"NI Holdings, Inc.",300.44M,0.62%,5466,391.66M
+575,PBFS,"Pioneer Bancorp, Inc.",299.70M,-1.00%,26762,79.73M
+576,ALDF,Aldel Financial II Inc.,298.68M,-,2620,-
+577,POLE,Andretti Acquisition Corp. II,297.17M,-,4034,-
+578,VCIC,Vine Hill Capital Investment Corp.,296.56M,2.01%,4579,-
+579,JACS,Jackson Acquisition Company II,296.20M,-0.10%,171625,-
+580,COFS,"ChoiceOne Financial Services, Inc.",291.65M,-0.70%,56449,91.81M
+581,GRAF,Graf Global Corp.,291.53M,-0.10%,4145,-
+582,LPAA,Launch One Acquisition Corp.,291.24M,0.10%,661,-
+583,SFST,"Southern First Bancshares, Inc.",291.14M,-1.35%,10847,93.24M
+584,GSRT,GSR III Acquisition Corp.,290.56M,0.49%,211,-
+585,HOND,HCM II Acquisition Corp.,290.40M,-,1300,-
+586,PCB,PCB Bancorp,289.39M,-0.93%,8274,96.31M
+587,LPBB,Launch Two Acquisition Corp.,288.08M,-,2912,-
+588,FNLC,"The First Bancorp, Inc.",286.92M,0.08%,13478,79.74M
+589,INBK,First Internet Bancorp,284.74M,-1.11%,11254,117.65M
+590,MLAC,Mountain Lake Acquisition Corp.,282.48M,-,45870,-
+591,ONIT,Onity Group Inc.,280.59M,-0.92%,54942,976.00M
+592,JMSB,"John Marshall Bancorp, Inc.",279.75M,-0.96%,6031,53.69M
+593,LIEN,"Chicago Atlantic BDC, Inc.",279.09M,1.24%,2887,12.68M
+594,LNKB,"LINKBANCORP, Inc.",278.79M,0.67%,41952,108.50M
+595,NECB,"Northeast Community Bancorp, Inc.",277.93M,-1.81%,60887,105.84M
+596,FRST,Primis Financial Corp.,273.43M,-,25104,107.70M
+597,OPRT,Oportun Financial Corporation,272.34M,18.28%,1729719,763.60M
+598,CFFI,C&F Financial Corporation,271.08M,-1.43%,3794,114.06M
+599,WSBF,"Waterstone Financial, Inc.",269.52M,2.23%,63166,135.64M
+600,CIA,"Citizens, Inc.",268.00M,-4.79%,120954,248.38M
+601,PLBC,Plumas Bancorp,266.93M,0.31%,3519,81.28M
+602,FINW,FinWise Bancorp,263.31M,0.71%,59706,69.82M
+603,FUNC,First United Corporation,261.24M,-2.44%,24125,76.87M
+604,MVBF,MVB Financial Corp.,260.71M,0.70%,25811,148.57M
+605,CEPO,"Cantor Equity Partners I, Inc.",258.57M,0.05%,38268,-
+606,SBXD,SilverBox Corp IV,258.37M,-,1246,-
+607,HVII,Hennessy Capital Investment Corp. VII,255.95M,0.10%,1480,-
+608,FDBC,"Fidelity D & D Bancorp, Inc.",255.31M,-1.37%,795,79.41M
+609,SAMG,Silvercrest Asset Management Group Inc.,253.72M,1.78%,26557,120.23M
+610,BACQ,Bleichroeder Acquisition Corp. I,252.98M,-0.39%,746,-
+611,HLXB,Helix Acquisition Corp. II,251.55M,-,853,-
+612,AACB,Artius II Acquisition Inc.,250.00M,-,756160,-
+613,WHF,"WhiteHorse Finance, Inc.",248.47M,0.09%,65440,97.44M
+614,CHMG,Chemung Financial Corporation,246.54M,0.90%,5911,97.34M
+615,SBT,"Sterling Bancorp, Inc. (Southfield, MI)",245.31M,-0.42%,7002,66.06M
+616,FOA,Finance of America Companies Inc.,243.79M,-4.55%,91643,719.53M
+617,FACT,FACT II Acquisition Corp,242.48M,-,1008,-
+618,TSBK,"Timberland Bancorp, Inc.",242.48M,-0.72%,4909,75.33M
+619,HWBK,"Hawthorn Bancshares, Inc.",242.44M,-1.87%,17632,71.88M
+620,EVBN,"Evans Bancorp, Inc.",241.58M,0.07%,9634,66.97M
+621,NTWO,Newbury Street II Acquisition Corp,241.12M,0.28%,4599,-
+622,NWFL,Norwood Financial Corp.,239.37M,-0.35%,4349,48.37M
+623,BWFG,"Bankwell Financial Group, Inc.",239.04M,0.45%,6658,64.38M
+624,PWOD,"Penns Woods Bancorp, Inc.",237.42M,0.40%,4545,68.38M
+625,PLMK,Plum Acquisition Corp. IV,234.46M,-,8053,-
+626,CPSS,"Consumer Portfolio Services, Inc.",234.39M,-1.17%,11591,184.25M
+627,FXNC,First National Corporation,234.22M,0.97%,11390,58.02M
+628,OVLY,Oak Valley Bancorp,233.96M,1.72%,19479,78.21M
+629,PKBK,"Parke Bancorp, Inc.",233.65M,-0.66%,8897,62.28M
+630,OACC,Oaktree Acquisition Corp. III Life Sciences,231.38M,-,791,-
+631,CLBR,Colombier Acquisition Corp. II,230.14M,-0.09%,269620,-
+632,FBLA,"FB Bancorp, Inc.",225.95M,-0.26%,118083,79.36M
+633,KINS,"Kingstone Companies, Inc.",221.30M,0.45%,228660,149.65M
+634,ESSA,"ESSA Bancorp, Inc.",219.86M,-0.32%,7321,67.43M
+635,MACI,Melar Acquisition Corp. I,219.68M,-,1449,-
+636,FVCB,"FVCBankcorp, Inc.",219.36M,-1.95%,8671,58.12M
+637,BPRN,"Princeton Bancorp, Inc.",219.02M,0.22%,4246,69.58M
+638,SVCC,Stellar V Capital Corp.,217.88M,0.15%,1800,-
+639,LCNB,LCNB Corp.,217.84M,-0.45%,8532,79.24M
+640,MBCN,Middlefield Banc Corp.,216.62M,3.87%,4015,65.89M
+641,KVAC,Keen Vision Acquisition Corporation,215.54M,0.09%,4578,-
+642,TDAC,Translational Development Acquisition Corp.,215.02M,0.05%,6787,-
+643,OPBK,OP Bancorp,213.70M,-0.21%,18421,79.28M
+644,DYNX,Dynamix Corporation,212.98M,-0.14%,5353,2.12M
+645,PVBC,"Provident Bancorp, Inc.",210.78M,-0.32%,14026,55.40M
+646,MKTW,"MarketWise, Inc.",210.68M,4.94%,644237,423.38M
+647,FCCO,First Community Corporation,208.69M,0.11%,52363,65.14M
+648,ATII,Archimedes Tech SPAC Partners II Co.,208.27M,-,240290,-
+649,DMAA,Drugs Made In America Acquisition Corp.,205.63M,0.10%,59047,-
+650,BLFY,Blue Foundry Bancorp,205.35M,0.50%,32685,40.69M
+651,SWKH,SWK Holdings Corporation,202.46M,-1.02%,1690,24.73M
+652,MYFW,"First Western Financial, Inc.",201.27M,-0.34%,7984,79.65M
+653,WNEB,"Western New England Bancorp, Inc.",198.83M,-,41389,73.39M
+654,FFNW,"First Financial Northwest, Inc.",196.80M,-0.70%,14295,37.61M
+655,VABK,Virginia National Bankshares Corporation,196.36M,-1.61%,2727,53.66M
+656,HMST,"HomeStreet, Inc.",192.16M,-1.74%,198439,75.70M
+657,BSII,Black Spade Acquisition II Co,191.44M,-0.10%,66,-
+658,ISTR,Investar Holding Corporation,190.87M,0.41%,16311,86.32M
+659,HNVR,"Hanover Bancorp, Inc.",190.28M,-0.31%,10347,63.49M
+660,EARN,Ellington Credit Company,190.23M,-0.46%,959984,-15.58M
+661,OXSQ,Oxford Square Capital Corp.,190.10M,-1.75%,334868,44.79M
+662,MFIN,Medallion Financial Corp.,189.51M,0.83%,24094,293.26M
+663,MRCC,Monroe Capital Corporation,187.41M,1.29%,33587,62.01M
+664,MRBK,Meridian Corporation,185.70M,-0.65%,94578,100.94M
+665,NKSH,"National Bankshares, Inc.",181.66M,-0.97%,5192,44.13M
+666,JRVR,"James River Group Holdings, Ltd.",180.45M,0.85%,81737,796.82M
+667,BCBP,"BCB Bancorp, Inc.",176.28M,0.29%,29573,83.39M
+668,SPKL,Spark I Acquisition Corporation,175.72M,-0.14%,16400,-
+669,UBFO,United Security Bancshares,175.48M,0.60%,24078,48.60M
+670,SKGR,SK Growth Opportunities Corporation,174.45M,-0.08%,11813,-
+671,BVFL,"BV Financial, Inc.",173.14M,0.79%,19678,37.90M
+672,FRGE,"Forge Global Holdings, Inc.",171.58M,8.45%,622199,79.80M
+673,UMAC,"Unusual Machines, Inc.",170.93M,-2.27%,3153067,3.56M
+674,FSFG,"First Savings Financial Group, Inc.",170.19M,-0.72%,7711,73.62M
+675,BETRW,Better Home & Finance Holding Company,167.41M,-48.73%,97163,85.78M
+676,BETR,Better Home & Finance Holding Company,167.41M,-2.73%,41473,85.78M
+677,FRAF,Franklin Financial Services Corporation,167.25M,0.96%,26166,69.21M
+678,ATLO,Ames National Corporation,165.37M,0.55%,17066,54.22M
+679,BFIN,BankFinancial Corporation,164.73M,-0.38%,9144,49.21M
+680,CBNA,"Chain Bridge Bancorp, Inc.",161.16M,-0.49%,2962,53.11M
+681,IBAC,IB Acquisition Corp.,160.80M,-0.20%,641,-
+682,RANG,Range Capital Acquisition Corp.,160.05M,-,850,-
+683,CFBK,CF Bankshares Inc.,159.99M,-0.04%,4760,45.08M
+684,PEBK,"Peoples Bancorp of North Carolina, Inc.",159.82M,-0.26%,3524,82.08M
+685,PTMN,Portman Ridge Finance Corporation,159.48M,0.17%,25961,65.83M
+686,ESHA,ESH Acquisition Corp.,157.92M,-,11,-
+687,HCVI,Hennessy Capital Investment Corp. VI,157.39M,-,101,-
+688,CBFV,"CB Financial Services, Inc.",157.16M,-0.42%,10479,50.94M
+689,CZWI,"Citizens Community Bancorp, Inc.",156.22M,0.38%,18354,59.57M
+690,UNB,"Union Bankshares, Inc.",155.64M,2.63%,8626,47.16M
+691,RFAI,RF Acquisition Corp II,154.48M,0.10%,2094,-
+692,TAVI,Tavia Acquisition Corp.,153.60M,-0.10%,3433,-
+693,RENE,Cartesian Growth Corporation II,153.40M,0.08%,250,-
+694,SBFG,"SB Financial Group, Inc.",152.09M,-1.47%,7501,56.77M
+695,OPOF,Old Point Financial Corporation,149.79M,9.26%,16543,60.91M
+696,WLAC,Willow Lane Acquisition Corp.,149.52M,-0.23%,1290,-
+697,BANX,ArrowMark Financial Corp.,149.50M,-,7582,29.95M
+698,LARK,"Landmark Bancorp, Inc.",148.65M,0.94%,10641,58.17M
+699,ISRL,Israel Acquisitions Corp,146.33M,0.79%,248,-
+700,SSSS,SuRo Capital Corp.,144.94M,-2.36%,115812,5.90M
+701,NCTY,The9 Limited,141.01M,-3.27%,89100,24.29M
+702,RMBI,"Richmond Mutual Bancorporation, Inc.",139.31M,-0.71%,18808,42.92M
+703,WHG,"Westwood Holdings Group, Inc.",136.51M,0.60%,10736,92.37M
+704,EBMT,"Eagle Bancorp Montana, Inc.",136.38M,5.20%,17904,80.70M
+705,CEP,"Cantor Equity Partners, Inc.",133.76M,-0.95%,11,-
+706,SFBC,"Sound Financial Bancorp, Inc.",131.95M,1.15%,1360,35.78M
+707,ECBK,"ECB Bancorp, Inc.",129.62M,-0.63%,1276,26.04M
+708,FGBI,"First Guaranty Bancshares, Inc.",127.42M,0.89%,2664,93.14M
+709,GATE,Marblegate Acquisition Corp.,127.29M,-,148,-
+710,RILY,"B. Riley Financial, Inc.",125.96M,-3.05%,667500,981.03M
+711,GECC,Great Elm Capital Corp.,125.37M,1.50%,11419,39.47M
+712,OVBC,Ohio Valley Banc Corp.,123.66M,0.96%,1687,59.51M
+713,MNSB,"MainStreet Bancshares, Inc.",122.65M,0.12%,21334,59.06M
+714,SRL,Scully Royalty Ltd.,120.06M,3.85%,17670,34.00M
+715,CHEB,Chenghe Acquisition II Co.,119.99M,-,751,-
+716,AFBI,"Affinity Bancshares, Inc.",118.77M,0.54%,5853,30.61M
+717,VBFC,Village Bank and Trust Financial Corp.,118.45M,-,691,33.14M
+718,FCAP,"First Capital, Inc.",117.29M,-,1836,42.00M
+719,WMPN,William Penn Bancorporation,116.21M,0.72%,6594,20.36M
+720,FNWD,Finward Bancorp,114.96M,1.02%,920,71.60M
+721,SIEB,Siebert Financial Corp.,114.75M,4.00%,13503,83.36M
+722,EFSI,"Eagle Financial Services, Inc.",114.22M,-0.40%,13186,70.23M
+723,PCSC,Perceptive Capital Solutions Corp,114.00M,0.49%,10,-
+724,RVSB,"Riverview Bancorp, Inc.",112.23M,-1.12%,29220,46.65M
+725,SVII,Spring Valley Acquisition Corp. II,111.74M,-,1,-
+726,OFS,OFS Capital Corporation,110.80M,0.85%,55137,49.80M
+727,CHAR,Charlton Aria Acquisition Corporation,110.07M,1.38%,4,-
+728,SPHA,Shepherd Ave Capital Acquisition Corporation,109.59M,-,100,-
+729,SRBK,"SR Bancorp, Inc.",108.14M,0.32%,13234,29.08M
+730,RBKB,"Rhinebeck Bancorp, Inc.",107.98M,0.20%,6432,25.91M
+731,PBHC,"Pathfinder Bancorp, Inc.",105.01M,0.85%,1272,40.02M
+732,PROV,"Provident Financial Holdings, Inc.",104.98M,-0.57%,3125,38.44M
+733,MAYA,Maywood Acquisition Corp.,104.04M,0.10%,108459,-
+734,FNWB,First Northwest Bancorp,103.34M,0.21%,22814,50.90M
+735,MATH,Metalpha Technology Holding Limited,102.50M,14.41%,838185,31.40M
+736,BSBK,Bogota Financial Corp.,100.85M,1.60%,3228,12.13M
+737,PFX,PhenixFIN Corporation,99.47M,0.41%,3048,22.68M
+738,AFJK,"Aimei Health Technology Co., Ltd",98.38M,0.09%,612,-
+739,GLAC,Global Lights Acquisition Corp,96.80M,0.14%,652,-
+740,HNNA,"Hennessy Advisors, Inc.",96.52M,1.89%,30555,33.21M
+741,MGYR,"Magyar Bancorp, Inc.",95.93M,-,1956,32.42M
+742,QETA,Quetta Acquisition Corporation,95.73M,0.66%,46,-
+743,IPXX,Inflection Point Acquisition Corp. II,95.55M,-1.74%,4481,-
+744,IVCA,Investcorp AI Acquisition Corp.,94.54M,-0.67%,212,-
+745,NOEM,CO2 Energy Transition Corp.,94.52M,-,106,-
+746,DYCQ,DT Cloud Acquisition Corporation,94.20M,-,2,-
+747,BKHA,Black Hawk Acquisition Corporation,93.58M,0.10%,108,-
+748,IROH,Iron Horse Acquisitions Corp.,92.13M,-,951,-
+749,HSPO,Horizon Space Acquisition I Corp.,91.64M,-0.34%,1,-
+750,FSHP,Flag Ship Acquisition Corporation,90.67M,-,14250,-
+751,DTSQ,DT Cloud Star Acquisition Corporation,90.34M,-0.29%,100,-
+752,LSBK,"Lake Shore Bancorp, Inc.",89.11M,-2.32%,3329,25.85M
+753,DGHI,Digihost Technology Inc.,89.09M,-8.36%,1144722,42.15M
+754,MHLD,"Maiden Holdings, Ltd.",87.83M,-10.68%,106053,89.07M
+755,BYNO,byNordic Acquisition Corporation,87.45M,-0.09%,4789,-
+756,VMCA,Valuence Merger Corp. I,85.71M,-0.09%,1402,-
+757,BTM,Bitcoin Depot Inc.,85.41M,4.35%,179823,585.28M
+758,AITR,AI Transportation Acquisition Corp,85.04M,-,3,-
+759,CNF,CNFinance Holdings Limited,82.30M,3.45%,6603,109.79M
+760,HSPT,Horizon Space Acquisition II Corp.,81.73M,-0.29%,1001,-
+761,FGMC,FG Merger II Corp.,81.46M,-0.20%,11899,-
+762,HGBL,Heritage Global Inc.,81.41M,-1.32%,32977,49.88M
+763,JVSA,JVSPAC Acquisition Corp.,81.32M,-,28,-
+764,YHNA,YHN Acquisition I Limited,80.63M,-,401,-
+765,ASPC,A SPAC III Acquisition Corp.,80.47M,0.39%,156,-
+766,ATMV,AlphaVest Acquisition Corp,80.15M,-,299,-
+767,CAPN,Cayson Acquisition Corp,79.12M,-,200,-
+768,ATMC,AlphaTime Acquisition Corp,78.91M,0.09%,50,-
+769,IROQ,"IF Bancorp, Inc.",78.16M,1.87%,542,24.23M
+770,MSSA,Metal Sky Star Acquisition Corporation,78.11M,4.10%,1,-
+771,EURK,Eureka Acquisition Corp,78.06M,0.10%,4,-
+772,FUSB,"First US Bancshares, Inc.",76.96M,4.32%,3655,39.11M
+773,FVN,Future Vision II Acquisition Corp.,76.19M,2.89%,51,-
+774,RDAC,Rising Dragon Acquisition Corp.,75.44M,0.39%,7,-
+775,UBCP,"United Bancorp, Inc.",75.14M,2.77%,3915,28.83M
+776,TBNK,Territorial Bancorp Inc.,74.28M,-2.38%,4013,36.40M
+777,AUBN,"Auburn National Bancorporation, Inc.",73.68M,-1.77%,3684,30.56M
+778,FDSB,"Fifth District Bancorp, Inc.",72.00M,-1.97%,2474,10.90M
+779,PWUP,PowerUp Acquisition Corp.,71.75M,-26.02%,7294,-
+780,AMTD,AMTD IDEA Group,71.34M,-1.78%,8896,46.93M
+781,BAFN,BayFirst Financial Corp.,70.24M,3.63%,4315,83.77M
+782,CURR,CURRENC Group Inc.,69.33M,-1.32%,208963,48.72M
+783,IOR,"Income Opportunity Realty Investors, Inc.",69.13M,-1.51%,2230,-
+784,OAKU,Oak Woods Acquisition Corporation,69.07M,0.18%,2702,-
+785,ICCH,"ICC Holdings, Inc.",68.44M,-0.12%,10458,92.54M
+786,AIMAU,Aimfinity Investment Corp. I,68.03M,-,135,-
+787,MDBH,"MDB Capital Holdings, LLC",67.86M,9.82%,28401,1.94M
+788,BYFC,Broadway Financial Corporation,67.47M,5.27%,3496,32.66M
+789,RAND,Rand Capital Corporation,67.18M,-1.88%,17131,8.35M
+790,LRFC,Logan Ridge Finance Corporation,66.02M,-0.12%,5618,19.94M
+791,RIBB,Ribbon Acquisition Corp.,65.48M,-,322,-
+792,COLA,Columbus Acquisition Corp,62.90M,-,2528,-
+793,CPBI,"Central Plains Bancshares, Inc.",62.58M,-0.05%,289,18.55M
+794,NSTS,"NSTS Bancorp, Inc.",61.49M,-0.87%,808,6.12M
+795,GBBK,Global Blockchain Acquisition Corp.,61.04M,-1.18%,3,-
+796,FTII,FutureTech II Acquisition Corp.,59.58M,-,11,-
+797,BOTJ,"Bank of the James Financial Group, Inc.",59.06M,-0.08%,12441,45.03M
+798,BAYA,Bayview Acquisition Corp,58.61M,-,20,-
+799,SDIG,"Stronghold Digital Mining, Inc.",57.76M,-,97546,76.39M
+800,PLUT,Plutus Financial Group Limited,57.67M,1.49%,17079,952.97K
+801,WAI,Top KingWin Ltd,57.09M,-,15484,3.99M
+802,BUJA,Bukit Jalil Global Acquisition 1 Ltd,55.84M,-,1,-
+803,GEG,"Great Elm Group, Inc.",55.83M,1.03%,13052,19.20M
+804,OPHC,"OptimumBank Holdings, Inc.",54.92M,-0.63%,17408,37.09M
+805,HPH,Highest Performances Holdings Inc.,54.69M,3.87%,21752,287.00M
+806,BCOW,"1895 Bancorp of Wisconsin, Inc.",54.56M,0.20%,757,11.83M
+807,CLRC,ClimateRock,54.49M,0.08%,561,-
+808,EMCG,Embrace Change Acquisition Corp.,53.79M,-0.17%,1,-
+809,COHN,Cohen & Company Inc.,53.68M,-0.82%,1574,89.56M
+810,TOP,TOP Financial Group Limited,52.96M,0.70%,54119,2.73M
+811,CLST,"Catalyst Bancorp, Inc.",51.60M,0.43%,4968,5.17M
+812,ALCY,Alchemy Investments Acquisition Corp 1,50.58M,0.54%,2,-
+813,BTCS,BTCS Inc.,50.32M,3.20%,277206,2.08M
+814,TBMC,Trailblazer Merger Corporation I,50.17M,-0.09%,150,-
+815,SSBI,Summit State Bank,48.64M,1.09%,12242,25.78M
+816,CFSB,"CFSB Bancorp, Inc.",47.13M,-1.62%,6515,7.46M
+817,FSEA,"First Seacoast Bancorp, Inc.",46.92M,-0.09%,2662,11.39M
+818,TCBS,"Texas Community Bancshares, Inc.",46.46M,0.63%,2442,9.86M
+819,MGLD,"The Marygold Companies, Inc.",46.36M,4.76%,141866,32.06M
+820,FORL,Four Leaf Acquisition Corporation,45.92M,0.99%,529,-
+821,ZBAO,Zhibao Technology Inc.,45.08M,1.42%,14449,25.27M
+822,ICMB,"Investcorp Credit Management BDC, Inc.",44.88M,0.48%,27401,24.83M
+823,GLST,"Global Star Acquisition, Inc.",44.55M,10.33%,2978,-
+824,ASRV,"AmeriServ Financial, Inc.",42.95M,-1.14%,66388,53.14M
+825,OMCC,Old Market Capital Corporation,42.59M,2.73%,760,25.15M
+826,DMYY,"dMY Squared Technology Group, Inc.",42.55M,-,-,-
+827,YOTA,Yotta Acquisition Corporation,41.69M,-2.16%,283,-
+828,TURN,180 Degree Capital Corp.,41.15M,-0.12%,69476,194.81K
+829,WINV,WinVest Acquisition Corp.,40.37M,-3.69%,835,-
+830,DECA,Denali Capital Acquisition Corp.,39.89M,0.59%,1,-
+831,GDST,Goldenstone Acquisition Limited,39.52M,-0.26%,271,-
+832,HFBL,"Home Federal Bancorp, Inc. of Louisiana",39.37M,-4.34%,1765,19.71M
+833,BCG,"Binah Capital Group, Inc.",37.02M,7.21%,24528,161.72M
+834,ARBK,Argo Blockchain plc,36.18M,5.33%,255404,52.87M
+835,DIST,Distoken Acquisition Corporation,35.55M,-0.63%,205,-
+836,PBBK,"PB Bankshares, Inc.",35.45M,-2.02%,420,11.88M
+837,BNIX,Bannix Acquisition Corp.,33.16M,1.93%,208,-
+838,AAME,Atlantic American Corporation,32.64M,-2.44%,619,185.93M
+839,GROW,"U.S. Global Investors, Inc.",32.58M,0.83%,9586,9.42M
+840,OXBR,Oxbridge Re Holdings Limited,32.00M,6.64%,95982,-1.78M
+841,HUIZ,Huize Holding Limited,30.55M,-1.91%,22853,170.93M
+842,AQU,Aquaron Acquisition Corp.,28.29M,0.82%,618,-
+843,BOWN,Bowen Acquisition Corp,28.05M,-13.80%,47640,-
+844,FGF,Fundamental Global Inc.,27.26M,-2.62%,18618,22.35M
+845,KFFB,Kentucky First Federal Bancorp,25.88M,0.31%,415,7.99M
+846,SHFS,"SHF Holdings, Inc.",21.88M,-2.00%,54804,15.66M
+847,BSLK,"Bolt Projects Holdings, Inc.",21.35M,-46.33%,13105796,1.49M
+848,SWIN,Solowin Holdings,21.19M,-,116256,2.42M
+849,MSPR,"MSP Recovery, Inc.",20.10M,-1.39%,82736,10.73M
+850,ZBAI,ATIF Holdings Limited,18.62M,-4.02%,47438,495.00K
+851,AIFU,AIX Inc.,18.36M,2.44%,319549,324.92M
+852,EQS,"Equus Total Return, Inc.",18.34M,3.45%,9801,1.14M
+853,GRYP,"Gryphon Digital Mining, Inc.",18.26M,13.68%,1705630,22.78M
+854,TIRX,Tian Ruixiang Holdings Ltd,17.60M,0.23%,6683,3.22M
+855,RMCO,Royalty Management Holding Corporation,17.17M,2.68%,9316,695.79K
+856,PT,Pintec Technology Holdings Limited,16.96M,-0.93%,54146,4.48M
+857,ANY,Sphere 3D Corp.,15.74M,-5.23%,319975,21.66M
+858,PWM,Prestige Wealth Inc.,15.40M,-18.15%,2501532,639.91K
+859,ABTS,Abits Group Inc.,14.93M,-1.64%,13473,5.34M
+860,GLBZ,Glen Burnie Bancorp,13.69M,-3.67%,429,11.25M
+861,CWD,CaliberCos Inc.,13.69M,3.24%,14158,66.38M
+862,SLNH,"Soluna Holdings, Inc.",13.48M,-4.73%,319846,39.87M
+863,SOS,SOS Limited,13.09M,2.05%,31386,111.12M
+864,GREE,Greenidge Generation Holdings Inc.,12.47M,-,134197,64.38M
+865,MCVT,"Mill City Ventures III, Ltd.",12.45M,8.33%,91122,3.23M
+866,BLAC,Bellevue Life Sciences Acquisition Corp.,12.16M,-57.30%,315724,-
+867,CNFR,"Conifer Holdings, Inc.",12.16M,-0.50%,4474,74.82M
+868,MIGI,Mawson Infrastructure Group Inc.,12.16M,-3.43%,189407,58.22M
+869,LMFA,"LM Funding America, Inc.",9.70M,-5.03%,34974,12.84M
+870,MEGL,Magic Empire Global Limited,9.64M,-4.97%,313611,1.98M
+871,AIHS,Senmiao Technology Limited,9.26M,-1.01%,5990,6.07M
+872,CARV,"Carver Bancorp, Inc.",8.74M,-2.84%,1710,24.06M
+873,MKDW,MKDWELL Tech Inc.,7.53M,-0.59%,22377,3.67M
+874,GSIW,Garden Stage Limited,7.37M,-5.62%,473168,1.31M
+875,PNBK,"Patriot National Bancorp, Inc.",5.81M,-4.58%,197424,27.30M
+876,LEGT,Legato Merger Corp. III,5.68M,-0.10%,805,-
+877,SNTG,Sentage Holdings Inc.,5.13M,-1.35%,5636,146.47K
+878,BENF,Beneficient,4.71M,0.09%,97995,-19.93M
+879,NCPL,Netcapital Inc.,4.47M,6.11%,69022,1.70M
+880,DXF,Eason Technology Limited,4.02M,-14.09%,27154,-56.60M
+881,PAPL,Pineapple Financial Inc.,3.89M,-3.77%,24063,2.89M
+882,BTOG,Bit Origin Ltd,3.49M,1.90%,196642,2.89M
+883,LGHL,Lion Group Holding Ltd.,3.45M,3.21%,735850,13.66M
+884,RELI,"Reliance Global Group, Inc.",2.92M,-4.75%,82468,14.08M

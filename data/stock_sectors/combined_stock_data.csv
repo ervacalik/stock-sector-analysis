@@ -1,0 +1,1801 @@
+Symbol,Company Name,Market Cap,% Change,Volume,Revenue,Sector
+AAPL,Apple Inc.,"3,674.40B",1.27%,40145605,395.76B,technology
+NVDA,NVIDIA Corporation,"3,400.44B",2.63%,194448420,113.27B,technology
+MSFT,Microsoft Corporation,"3,036.26B",-0.51%,21799548,261.80B,technology
+AVGO,Broadcom Inc.,"1,092.34B",-1.17%,16850658,51.57B,technology
+TSM,Taiwan Semiconductor Manufacturing Company Limited,860.09B,1.03%,22905373,88.29B,technology
+ORCL,Oracle Corporation,487.12B,0.17%,4629755,54.93B,technology
+SAP,SAP SE,338.44B,-1.02%,783839,35.38B,technology
+CRM,"Salesforce, Inc.",312.50B,-1.00%,5873816,37.19B,technology
+ASML,ASML Holding N.V.,302.90B,-3.27%,2042952,29.26B,technology
+PLTR,Palantir Technologies Inc.,271.45B,1.06%,64951375,2.87B,technology
+CSCO,"Cisco Systems, Inc.",258.36B,1.61%,23678733,54.18B,technology
+ACN,Accenture plc,242.69B,-0.39%,2022688,66.36B,technology
+IBM,International Business Machines Corporation,241.59B,0.81%,3921620,62.75B,technology
+NOW,"ServiceNow, Inc.",203.25B,-0.29%,1498569,10.98B,technology
+ADBE,Adobe Inc.,200.31B,0.20%,2618710,21.51B,technology
+QCOM,QUALCOMM Incorporated,190.38B,0.05%,4681407,40.70B,technology
+AMD,"Advanced Micro Devices, Inc.",183.28B,1.15%,32130107,25.79B,technology
+APP,AppLovin Corporation,173.47B,8.15%,11242826,4.71B,technology
+ARM,Arm Holdings plc,168.16B,-3.21%,6056066,3.69B,technology
+TXN,Texas Instruments Incorporated,166.62B,1.23%,4087007,15.64B,technology
+SHOP,Shopify Inc.,166.19B,0.55%,8177467,8.88B,technology
+UBER,"Uber Technologies, Inc.",165.91B,-1.08%,12796153,43.98B,technology
+INTU,Intuit Inc.,164.42B,0.60%,1346542,16.59B,technology
+SONY,Sony Group Corporation,146.82B,4.10%,5032226,87.82B,technology
+AMAT,"Applied Materials, Inc.",137.51B,-8.18%,12251482,27.64B,technology
+ANET,Arista Networks Inc,134.63B,-2.62%,10550772,6.61B,technology
+PANW,"Palo Alto Networks, Inc.",132.44B,-0.92%,13794164,8.57B,technology
+FI,"Fiserv, Inc.",131.19B,0.32%,2103730,20.46B,technology
+ADP,"Automatic Data Processing, Inc.",125.38B,-0.67%,1078205,19.90B,technology
+CRWD,"CrowdStrike Holdings, Inc.",111.27B,-0.45%,2766780,3.74B,technology
+MU,"Micron Technology, Inc.",110.88B,4.04%,21250045,29.09B,technology
+ADI,"Analog Devices, Inc.",106.47B,2.52%,3937876,9.43B,technology
+LRCX,Lam Research Corporation,106.22B,-0.66%,9141416,16.21B,technology
+INTC,Intel Corporation,102.19B,-2.20%,228208683,53.10B,technology
+KLAC,KLA Corporation,99.76B,-1.77%,998253,10.85B,technology
+MRVL,"Marvell Technology, Inc.",92.16B,2.91%,13313474,5.38B,technology
+INFY,Infosys Limited,88.76B,-0.78%,6860025,19.11B,technology
+FTNT,"Fortinet, Inc.",85.57B,1.51%,4957809,5.96B,technology
+MSTR,MicroStrategy Incorporated,85.33B,3.94%,13772357,463.46M,technology
+APH,Amphenol Corporation,83.42B,-0.71%,5448825,15.22B,technology
+TEAM,Atlassian Corporation,82.03B,-0.92%,2755526,4.79B,technology
+CDNS,"Cadence Design Systems, Inc.",80.96B,-0.33%,2096693,4.35B,technology
+SNPS,"Synopsys, Inc.",80.77B,-1.09%,943223,6.13B,technology
+DELL,Dell Technologies Inc.,79.80B,3.74%,16183181,93.95B,technology
+MSI,"Motorola Solutions, Inc.",73.14B,-5.99%,1285459,10.82B,technology
+WDAY,"Workday, Inc.",68.64B,-0.80%,1377343,8.16B,technology
+ADSK,"Autodesk, Inc.",65.04B,-0.25%,917375,5.96B,technology
+SNOW,Snowflake Inc.,61.93B,-2.63%,5765083,3.41B,technology
+ROP,"Roper Technologies, Inc.",61.50B,0.03%,345512,7.04B,technology
+NET,"Cloudflare, Inc.",59.03B,-3.03%,3159994,1.67B,technology
+NXPI,NXP Semiconductors N.V.,56.97B,2.07%,3032019,12.61B,technology
+PAYX,"Paychex, Inc.",53.02B,-0.93%,1036637,5.37B,technology
+XYZ,"Block, Inc.",47.77B,-0.34%,4815236,23.86B,technology
+TEL,TE Connectivity plc,45.58B,-0.29%,1645615,15.85B,technology
+GLW,Corning Incorporated,45.00B,0.83%,3779547,13.12B,technology
+CTSH,Cognizant Technology Solutions Corporation,44.86B,1.25%,4249888,19.74B,technology
+DDOG,"Datadog, Inc.",44.51B,-3.59%,8524051,2.68B,technology
+FICO,Fair Isaac Corporation,43.93B,-0.20%,77198,1.78B,technology
+HUBS,"HubSpot, Inc.",42.35B,-0.95%,501537,2.63B,technology
+GRMN,Garmin Ltd.,40.83B,1.14%,873311,5.96B,technology
+TTD,"The Trade Desk, Inc.",39.56B,-2.15%,18983618,2.44B,technology
+IT,"Gartner, Inc.",39.54B,-0.48%,353807,6.27B,technology
+WIT,Wipro Limited,36.88B,-,3414360,10.38B,technology
+FIS,"Fidelity National Information Services, Inc.",36.54B,-2.20%,6281677,10.13B,technology
+IOT,Samsara Inc.,33.09B,4.59%,3557230,1.18B,technology
+MPWR,"Monolithic Power Systems, Inc.",32.76B,-2.15%,610724,2.21B,technology
+ZS,"Zscaler, Inc.",32.64B,-1.00%,1756293,2.30B,technology
+KEYS,"Keysight Technologies, Inc.",31.72B,2.32%,1337407,4.98B,technology
+HPQ,HP Inc.,31.55B,1.02%,4182723,53.56B,technology
+MCHP,Microchip Technology Incorporated,29.99B,2.76%,6849360,4.76B,technology
+ANSS,"ANSYS, Inc.",29.64B,-0.07%,281896,2.47B,technology
+HPE,Hewlett Packard Enterprise Company,28.51B,2.02%,7832642,30.13B,technology
+BR,"Broadridge Financial Solutions, Inc.",28.12B,-1.00%,277686,6.68B,technology
+SMCI,"Super Micro Computer, Inc.",28.05B,13.32%,130605032,14.94B,technology
+FTV,Fortive Corporation,27.50B,-1.31%,2713487,6.23B,technology
+TYL,"Tyler Technologies, Inc.",27.46B,-0.78%,314062,2.14B,technology
+GIB,CGI Inc.,27.03B,-1.72%,207297,10.33B,technology
+NOK,Nokia Oyj,26.87B,-,24015075,19.90B,technology
+ERIC,Telefonaktiebolaget LM Ericsson (publ),26.49B,-0.51%,7717110,22.40B,technology
+GDDY,GoDaddy Inc.,26.44B,-14.28%,4122673,4.57B,technology
+CPAY,"Corpay, Inc.",26.30B,2.42%,386876,3.97B,technology
+ZM,Zoom Communications Inc.,26.08B,-0.07%,1412461,4.63B,technology
+AFRM,"Affirm Holdings, Inc.",25.66B,1.78%,6116442,2.80B,technology
+CDW,CDW Corporation,25.24B,0.96%,1549480,21.00B,technology
+CHKP,Check Point Software Technologies Ltd.,24.43B,0.44%,615836,2.57B,technology
+NTAP,"NetApp, Inc.",24.21B,1.13%,977776,6.47B,technology
+GFS,GlobalFoundries Inc.,23.85B,0.79%,2173373,6.75B,technology
+WDC,Western Digital Corporation,23.79B,1.23%,5608797,15.60B,technology
+ASX,"ASE Technology Holding Co., Ltd.",23.63B,0.65%,8073715,18.16B,technology
+TOST,"Toast, Inc.",23.00B,0.72%,7121557,4.66B,technology
+TDY,Teledyne Technologies Incorporated,22.82B,-1.91%,321919,5.67B,technology
+PSTG,"Pure Storage, Inc.",22.12B,0.38%,1463449,3.08B,technology
+SSNC,"SS&C Technologies Holdings, Inc.",21.96B,0.09%,932293,5.88B,technology
+STM,STMicroelectronics N.V.,21.95B,2.38%,3040415,13.27B,technology
+ON,ON Semiconductor Corporation,21.84B,1.79%,5888689,7.08B,technology
+VRSN,"VeriSign, Inc.",21.69B,-0.04%,697726,1.56B,technology
+MDB,"MongoDB, Inc.",21.57B,-1.14%,1241758,1.92B,technology
+STX,Seagate Technology Holdings plc,21.48B,-0.01%,2234639,8.04B,technology
+KSPI,Joint Stock Company Kaspi.kz,20.75B,-0.04%,456014,4.93B,technology
+UI,Ubiquiti Inc.,20.64B,-0.65%,57423,2.15B,technology
+PTC,PTC Inc.,20.59B,1.89%,1373389,2.31B,technology
+CYBR,CyberArk Software Ltd.,20.37B,-0.24%,973293,1.00B,technology
+GRAB,Grab Holdings Limited,19.73B,-1.21%,30036007,2.69B,technology
+TWLO,Twilio Inc.,19.20B,-15.01%,15000888,4.46B,technology
+DUOL,"Duolingo, Inc.",19.03B,0.55%,698228,689.46M,technology
+NTNX,"Nutanix, Inc.",18.88B,-0.48%,1665018,2.23B,technology
+JBL,Jabil Inc.,18.58B,0.58%,578167,27.49B,technology
+TER,"Teradyne, Inc.",18.44B,0.36%,1650571,2.82B,technology
+DT,"Dynatrace, Inc.",18.35B,-1.73%,2884332,1.63B,technology
+TRMB,Trimble Inc.,18.26B,0.86%,1179096,3.63B,technology
+FFIV,"F5, Inc.",17.88B,-0.09%,366747,2.89B,technology
+AUR,"Aurora Innovation, Inc.",17.73B,8.17%,37160961,-,technology
+GWRE,"Guidewire Software, Inc.",17.72B,-2.07%,865414,1.04B,technology
+DOCU,"DocuSign, Inc.",17.64B,-1.46%,1242257,2.91B,technology
+LDOS,"Leidos Holdings, Inc.",17.35B,1.23%,1731634,16.66B,technology
+FSLR,"First Solar, Inc.",17.10B,-0.36%,1383224,3.85B,technology
+GEN,Gen Digital Inc.,17.08B,-1.07%,1787071,3.90B,technology
+AZPN,"Aspen Technology, Inc.",16.76B,-0.02%,193491,1.14B,technology
+OKTA,"Okta, Inc.",16.50B,-3.96%,2871580,2.53B,technology
+ZBRA,Zebra Technologies Corporation,16.36B,-1.56%,861546,4.98B,technology
+FLEX,Flex Ltd.,16.29B,0.28%,1501557,25.58B,technology
+ENTG,"Entegris, Inc.",16.19B,-1.59%,1550153,3.24B,technology
+UMC,United Microelectronics Corporation,16.13B,-0.63%,4997235,7.09B,technology
+MNDY,monday.com Ltd.,15.88B,-0.57%,474564,972.00M,technology
+CLS,Celestica Inc.,15.73B,1.76%,2702795,9.65B,technology
+LOGI,Logitech International S.A.,15.68B,1.70%,864006,4.56B,technology
+EPAM,"EPAM Systems, Inc.",15.09B,-0.56%,376666,4.64B,technology
+AKAM,"Akamai Technologies, Inc.",15.02B,0.35%,1427427,3.97B,technology
+BSY,"Bentley Systems, Incorporated",14.88B,1.16%,617211,1.31B,technology
+RBRK,"Rubrik, Inc.",14.36B,-1.50%,1082968,803.46M,technology
+ALAB,"Astera Labs, Inc.",14.25B,-0.39%,6165894,396.29M,technology
+SAIL,"SailPoint, Inc.",13.66B,11.59%,11050585,824.20M,technology
+COHR,Coherent Corp.,13.45B,0.39%,3406278,5.31B,technology
+YMM,Full Truck Alliance Co. Ltd.,13.28B,-0.08%,8384247,1.49B,technology
+PCOR,"Procore Technologies, Inc.",13.01B,16.51%,4160113,1.15B,technology
+CIEN,Ciena Corporation,12.76B,1.07%,1518093,4.01B,technology
+KVYO,"Klaviyo, Inc.",12.67B,-2.08%,1383992,868.92M,technology
+WIX,Wix.com Ltd.,12.52B,-1.10%,597708,1.70B,technology
+SNX,TD SYNNEX Corporation,12.23B,1.99%,463144,58.45B,technology
+JKHY,"Jack Henry & Associates, Inc.",12.14B,-2.35%,509283,2.27B,technology
+PCTY,Paylocity Holding Corporation,12.13B,-0.28%,409403,1.50B,technology
+JNPR,"Juniper Networks, Inc.",12.10B,0.58%,3142159,5.07B,technology
+CRDO,Credo Technology Group Holding Ltd,11.82B,0.31%,4795910,245.59M,technology
+ESTC,Elastic N.V.,11.72B,-3.79%,1152233,1.38B,technology
+MANH,"Manhattan Associates, Inc.",11.64B,1.51%,841041,1.04B,technology
+CFLT,"Confluent, Inc.",11.43B,-3.81%,6911578,963.64M,technology
+PAYC,"Paycom Software, Inc.",11.32B,-1.30%,893178,1.88B,technology
+NICE,NICE Ltd.,11.08B,-0.98%,332677,2.64B,technology
+GTLB,GitLab Inc.,11.01B,-3.87%,2868053,711.60M,technology
+FOUR,"Shift4 Payments, Inc.",10.93B,1.58%,966472,3.15B,technology
+SWKS,"Skyworks Solutions, Inc.",10.60B,-0.38%,2872658,4.05B,technology
+DAY,Dayforce Inc.,10.56B,-0.39%,1344529,1.76B,technology
+DBX,"Dropbox, Inc.",10.15B,0.89%,2376411,2.54B,technology
+DSGX,The Descartes Systems Group Inc.,9.97B,-0.21%,170798,631.76M,technology
+DOX,Amdocs Limited,9.96B,1.23%,649610,4.87B,technology
+KD,"Kyndryl Holdings, Inc.",9.72B,0.60%,1139899,15.11B,technology
+GLOB,Globant S.A.,9.68B,-1.87%,473248,2.35B,technology
+G,Genpact Limited,9.62B,-0.88%,1599286,4.77B,technology
+ALTR,Altair Engineering Inc.,9.44B,0.14%,505418,644.66M,technology
+ASTS,"AST SpaceMobile, Inc.",9.30B,6.82%,13913158,2.50M,technology
+MTSI,"MACOM Technology Solutions Holdings, Inc.",9.15B,0.84%,773870,790.55M,technology
+TTAN,"ServiceTitan, Inc.",9.00B,1.55%,134830,724.36M,technology
+LSCC,Lattice Semiconductor Corporation,8.89B,1.62%,1650269,509.40M,technology
+ONTO,Onto Innovation Inc.,8.72B,1.55%,1079843,987.32M,technology
+U,Unity Software Inc.,8.67B,3.71%,8660876,1.97B,technology
+ENPH,"Enphase Energy, Inc.",8.47B,2.16%,2399693,1.33B,technology
+SATS,EchoStar Corporation,8.37B,1.04%,918081,16.02B,technology
+PATH,UiPath Inc.,8.21B,-1.39%,6458869,1.41B,technology
+EXLS,"ExlService Holdings, Inc.",8.19B,-0.93%,603811,1.77B,technology
+CVLT,"Commvault Systems, Inc.",8.14B,0.74%,383863,943.87M,technology
+IONQ,"IonQ, Inc.",8.11B,-3.08%,8096906,37.47M,technology
+FN,Fabrinet,8.03B,4.21%,617109,3.12B,technology
+S,"SentinelOne, Inc.",7.97B,-0.68%,3200890,770.12M,technology
+APPF,"AppFolio, Inc.",7.91B,1.14%,183954,794.20M,technology
+PSN,Parsons Corporation,7.80B,0.08%,1399264,6.51B,technology
+NVMI,Nova Ltd.,7.78B,-0.38%,207122,672.40M,technology
+GDS,GDS Holdings Limited,7.61B,8.66%,5739854,1.56B,technology
+CACI,CACI International Inc,7.59B,-1.31%,566511,8.13B,technology
+OTEX,Open Text Corporation,7.38B,-1.08%,572408,5.41B,technology
+PEGA,Pegasystems Inc.,7.30B,-0.30%,2028531,1.50B,technology
+VERX,"Vertex, Inc.",7.25B,2.24%,1357207,643.23M,technology
+QRVO,"Qorvo, Inc.",7.11B,-1.72%,1410121,3.79B,technology
+CCCS,CCC Intelligent Solutions Holdings Inc.,7.05B,-1.74%,2537391,926.94M,technology
+HCP,"HashiCorp, Inc.",7.03B,0.09%,2255541,654.89M,technology
+MKSI,"MKS Instruments, Inc.",6.98B,-0.16%,865361,3.59B,technology
+NXT,Nextracker Inc.,6.89B,3.03%,2160037,2.77B,technology
+OLED,Universal Display Corporation,6.76B,-0.84%,750423,643.71M,technology
+RMBS,Rambus Inc.,6.71B,0.58%,872633,556.62M,technology
+CWAN,"Clearwater Analytics Holdings, Inc.",6.69B,-3.03%,1594550,424.36M,technology
+SRAD,Sportradar Group AG,6.63B,0.23%,383321,1.17B,technology
+BMI,"Badger Meter, Inc.",6.39B,-0.90%,176965,826.56M,technology
+WEX,WEX Inc.,6.15B,-0.28%,595239,2.63B,technology
+LFUS,"Littelfuse, Inc.",6.13B,-0.30%,159095,2.19B,technology
+BILL,"BILL Holdings, Inc.",6.10B,-1.74%,4681647,1.39B,technology
+OS,"OneStream, Inc.",6.07B,4.54%,2266940,489.41M,technology
+INFA,Informatica Inc.,5.99B,-21.53%,27833350,1.64B,technology
+VNT,Vontier Corporation,5.84B,2.27%,881308,2.98B,technology
+CRUS,"Cirrus Logic, Inc.",5.80B,1.97%,707258,1.84B,technology
+PONY,Pony AI Inc.,5.77B,11.31%,3465395,84.33M,technology
+INTA,"Intapp, Inc.",5.74B,-2.39%,615797,465.03M,technology
+ARW,"Arrow Electronics, Inc.",5.69B,0.83%,431226,27.92B,technology
+CGNX,Cognex Corporation,5.64B,-2.12%,2965604,914.52M,technology
+LYFT,"Lyft, Inc.",5.61B,-0.30%,22092500,5.79B,technology
+ZETA,Zeta Global Holdings Corp.,5.58B,0.43%,6797375,901.40M,technology
+INGM,Ingram Micro Holding Corporation,5.55B,1.50%,130657,47.66B,technology
+AMKR,"Amkor Technology, Inc.",5.55B,1.44%,1986264,6.32B,technology
+SPSC,"SPS Commerce, Inc.",5.55B,-1.54%,420594,637.77M,technology
+QTWO,"Q2 Holdings, Inc.",5.53B,-1.87%,787643,696.46M,technology
+ACIW,"ACI Worldwide, Inc.",5.51B,-0.06%,329277,1.62B,technology
+IDCC,"InterDigital, Inc.",5.50B,-0.32%,340227,868.52M,technology
+QXO,"QXO, Inc.",5.39B,-0.68%,1321774,56.84M,technology
+RELY,"Remitly Global, Inc.",5.38B,3.63%,2123226,1.18B,technology
+LITE,Lumentum Holdings Inc.,5.37B,-0.58%,1705916,1.41B,technology
+ASAN,"Asana, Inc.",5.32B,-4.16%,1903859,706.68M,technology
+TSEM,Tower Semiconductor Ltd.,5.31B,-1.20%,707590,1.44B,technology
+NSIT,"Insight Enterprises, Inc.",5.26B,-1.19%,208147,8.70B,technology
+QLYS,"Qualys, Inc.",5.26B,1.86%,329783,607.57M,technology
+FRSH,Freshworks Inc.,5.16B,-2.18%,3844308,720.42M,technology
+NOVT,Novanta Inc.,5.14B,-2.19%,196062,922.75M,technology
+BOX,"Box, Inc.",5.08B,-0.11%,1072134,1.07B,technology
+VRNS,"Varonis Systems, Inc.",4.96B,0.87%,1024426,550.95M,technology
+WK,Workiva Inc.,4.93B,-2.97%,345784,705.44M,technology
+SAIC,Science Applications International Corporation,4.93B,0.71%,785973,7.38B,technology
+SANM,Sanmina Corporation,4.87B,0.34%,283969,7.70B,technology
+SLAB,Silicon Laboratories Inc.,4.85B,-0.60%,266274,584.39M,technology
+KC,Kingsoft Cloud Holdings Limited,4.79B,19.94%,7587202,1.04B,technology
+ALGM,"Allegro MicroSystems, Inc.",4.74B,4.76%,3390037,772.76M,technology
+TENB,"Tenable Holdings, Inc.",4.67B,-1.27%,566338,900.02M,technology
+BDC,Belden Inc.,4.63B,0.45%,349314,2.46B,technology
+EEFT,"Euronet Worldwide, Inc.",4.60B,0.70%,522875,3.99B,technology
+CLBT,Cellebrite DI Ltd.,4.47B,-5.53%,2965908,401.20M,technology
+FROG,JFrog Ltd.,4.44B,5.54%,4716583,428.49M,technology
+AVT,"Avnet, Inc.",4.43B,1.37%,721471,22.48B,technology
+ST,Sensata Technologies Holding plc,4.42B,2.39%,2151953,3.93B,technology
+ITRI,"Itron, Inc.",4.37B,-1.69%,554965,2.41B,technology
+BRZE,"Braze, Inc.",4.30B,-0.65%,753350,563.97M,technology
+GBTG,"Global Business Travel Group, Inc.",4.21B,-0.22%,461097,2.38B,technology
+SITM,SiTime Corporation,4.19B,4.61%,248551,202.70M,technology
+ESE,ESCO Technologies Inc.,4.15B,-2.15%,88278,1.06B,technology
+DOCN,"DigitalOcean Holdings, Inc.",4.11B,-2.90%,885766,756.56M,technology
+AI,"C3.ai, Inc.",4.07B,-4.10%,4226309,346.54M,technology
+SOUN,"SoundHound AI, Inc.",4.05B,-28.10%,176137393,67.30M,technology
+PYCR,"Paycor HCM, Inc.",4.03B,-,1352769,699.73M,technology
+NCNO,"nCino, Inc.",3.97B,-0.44%,1107439,522.98M,technology
+BLKB,"Blackbaud, Inc.",3.96B,-1.13%,124003,1.15B,technology
+CAMT,Camtek Ltd.,3.95B,-1.89%,370667,429.23M,technology
+PAY,"Paymentus Holdings, Inc.",3.88B,1.07%,213533,778.67M,technology
+DLO,DLocal Limited,3.82B,2.21%,1120057,729.49M,technology
+DV,"DoubleVerify Holdings, Inc.",3.82B,-1.91%,966357,638.46M,technology
+PAYO,Payoneer Global Inc.,3.77B,0.76%,2152119,940.30M,technology
+PLXS,Plexus Corp.,3.76B,-0.47%,158781,3.95B,technology
+DXC,DXC Technology Company,3.69B,-1.02%,587830,13.09B,technology
+RUM,Rumble Inc.,3.66B,1.95%,2582780,85.65M,technology
+AVPT,"AvePoint, Inc.",3.65B,-1.79%,1507453,315.92M,technology
+ALIT,"Alight, Inc.",3.60B,0.45%,3834612,3.36B,technology
+LIF,"Life360, Inc.",3.56B,0.13%,156721,342.92M,technology
+OSIS,"OSI Systems, Inc.",3.56B,0.43%,79371,1.65B,technology
+ZI,ZoomInfo Technologies Inc.,3.52B,0.69%,2478770,1.22B,technology
+CORZ,"Core Scientific, Inc.",3.49B,-0.24%,3860754,557.68M,technology
+CLVT,Clarivate Plc,3.48B,-0.81%,4265949,2.58B,technology
+POWI,"Power Integrations, Inc.",3.39B,-0.32%,256438,418.97M,technology
+BB,BlackBerry Limited,3.36B,-3.72%,23001379,638.00M,technology
+ASGN,ASGN Incorporated,3.33B,-2.38%,709540,4.10B,technology
+RGTI,"Rigetti Computing, Inc.",3.31B,-3.59%,47861280,11.89M,technology
+ALKT,"Alkami Technology, Inc.",3.31B,0.34%,614600,315.56M,technology
+LPL,"LG Display Co., Ltd.",3.30B,0.89%,91849,18.02B,technology
+AMBA,"Ambarella, Inc.",3.24B,1.91%,387761,252.47M,technology
+GRND,Grindr Inc.,3.22B,-1.93%,789487,319.10M,technology
+SMTC,Semtech Corporation,3.22B,1.77%,2182050,851.23M,technology
+BL,"BlackLine, Inc.",3.21B,-1.70%,835129,653.34M,technology
+BTDR,Bitdeer Technologies Group,3.18B,-0.48%,2877600,395.61M,technology
+YOU,"Clear Secure, Inc.",3.14B,-6.01%,1943619,735.18M,technology
+SWI,SolarWinds Corporation,3.14B,-0.27%,744592,796.90M,technology
+ALRM,"Alarm.com Holdings, Inc.",3.11B,-1.33%,409511,923.82M,technology
+CNXC,Concentrix Corporation,3.10B,-0.80%,513640,9.62B,technology
+VNET,"VNET Group, Inc.",3.08B,-1.79%,16822346,1.13B,technology
+RNG,"RingCentral, Inc.",3.04B,-4.09%,1295333,2.36B,technology
+FIVN,"Five9, Inc.",3.02B,-3.35%,866976,1.00B,technology
+PI,"Impinj, Inc.",2.96B,0.27%,353162,366.09M,technology
+FORM,"FormFactor, Inc.",2.93B,2.89%,963464,763.60M,technology
+STNE,StoneCo Ltd.,2.90B,4.38%,8575904,2.27B,technology
+SYNA,Synaptics Incorporated,2.82B,-0.98%,360200,1.01B,technology
+IPGP,IPG Photonics Corporation,2.70B,1.03%,271336,977.13M,technology
+VIAV,Viavi Solutions Inc.,2.70B,-0.65%,970035,1.01B,technology
+TTMI,"TTM Technologies, Inc.",2.70B,1.11%,532402,2.44B,technology
+CALX,"Calix, Inc.",2.64B,-2.11%,399948,831.52M,technology
+PAR,PAR Technology Corporation,2.63B,-0.54%,226745,453.99M,technology
+SEMR,"Semrush Holdings, Inc.",2.61B,0.22%,311074,357.57M,technology
+WNS,WNS (Holdings) Limited,2.54B,-0.83%,356762,1.32B,technology
+VSH,"Vishay Intertechnology, Inc.",2.53B,4.96%,2104768,2.94B,technology
+PAGS,PagSeguro Digital Ltd.,2.51B,3.88%,2456527,3.23B,technology
+PRGS,Progress Software Corporation,2.49B,-1.02%,834609,753.41M,technology
+DIOD,Diodes Incorporated,2.48B,0.85%,322465,1.31B,technology
+ODD,Oddity Tech Ltd.,2.46B,-1.51%,242245,620.65M,technology
+FLYW,Flywire Corporation,2.43B,-2.40%,1331665,475.14M,technology
+AGYS,"Agilysys, Inc.",2.42B,2.71%,343783,263.57M,technology
+TDC,Teradata Corporation,2.37B,-0.12%,1501215,1.75B,technology
+APPN,Appian Corporation,2.30B,-5.49%,541934,595.66M,technology
+CXM,"Sprinklr, Inc.",2.28B,-2.18%,761167,788.06M,technology
+BBAI,"BigBear.ai Holdings, Inc.",2.27B,-7.77%,82935539,154.97M,technology
+IBTA,"Ibotta, Inc.",2.26B,0.27%,204547,368.55M,technology
+VICR,Vicor Corporation,2.26B,0.60%,170199,355.54M,technology
+RPD,"Rapid7, Inc.",2.25B,2.10%,1462223,844.01M,technology
+RAMP,"LiveRamp Holdings, Inc.",2.21B,-1.23%,293926,728.71M,technology
+NATL,NCR Atleos Corporation,2.21B,0.26%,245473,4.31B,technology
+KLIC,"Kulicke and Soffa Industries, Inc.",2.20B,-0.58%,242161,701.17M,technology
+EXTR,"Extreme Networks, Inc.",2.17B,2.82%,1223197,1.02B,technology
+EVTC,"EVERTEC, Inc.",2.16B,0.62%,231337,823.71M,technology
+LSPD,Lightspeed Commerce Inc.,2.07B,1.12%,1177922,1.05B,technology
+AVDX,"AvidXchange Holdings, Inc.",2.07B,0.10%,588208,427.57M,technology
+DAVA,Endava plc,2.03B,-0.78%,177282,1.00B,technology
+APLD,Applied Digital Corporation,2.03B,15.17%,42555988,211.62M,technology
+JAMF,Jamf Holding Corp.,2.01B,-1.88%,379109,615.07M,technology
+ACLS,"Axcelis Technologies, Inc.",1.98B,-1.48%,554212,1.02B,technology
+RUN,Sunrun Inc.,1.98B,2.80%,7483636,2.04B,technology
+EVCM,EverCommerce Inc.,1.97B,-1.38%,63803,693.21M,technology
+SIMO,Silicon Motion Technology Corporation,1.90B,2.15%,334169,803.55M,technology
+HIMX,"Himax Technologies, Inc.",1.90B,9.68%,6203081,906.80M,technology
+DFIN,"Donnelley Financial Solutions, Inc.",1.90B,-1.04%,153361,802.10M,technology
+GDYN,"Grid Dynamics Holdings, Inc.",1.88B,-1.40%,347054,328.36M,technology
+QBTS,D-Wave Quantum Inc.,1.85B,-2.00%,51103416,9.42M,technology
+PLUS,ePlus inc.,1.85B,0.77%,113578,2.13B,technology
+NABL,"N-able, Inc.",1.84B,-2.26%,580588,458.05M,technology
+MQ,"Marqeta, Inc.",1.80B,-0.97%,4386141,490.03M,technology
+VYX,NCR Voyix Corporation,1.79B,2.16%,1140852,3.59B,technology
+SPT,"Sprout Social, Inc.",1.78B,-1.43%,380467,392.40M,technology
+CSGS,"CSG Systems International, Inc.",1.77B,0.90%,416668,1.20B,technology
+TUYA,Tuya Inc.,1.76B,-3.25%,5556811,280.97M,technology
+DBD,"Diebold Nixdorf, Incorporated",1.75B,-0.85%,81589,3.75B,technology
+PD,"PagerDuty, Inc.",1.74B,-1.03%,837666,457.17M,technology
+NTCT,"NetScout Systems, Inc.",1.74B,-1.10%,290845,821.14M,technology
+CNXN,"PC Connection, Inc.",1.73B,0.63%,58467,2.80B,technology
+UPBD,"Upbound Group, Inc.",1.69B,-1.14%,217763,4.26B,technology
+MTTR,"Matterport, Inc.",1.68B,0.77%,5943325,165.43M,technology
+ROG,Rogers Corporation,1.67B,0.20%,182716,842.50M,technology
+UCTT,"Ultra Clean Holdings, Inc.",1.66B,-2.04%,227064,1.98B,technology
+NN,NextNav Inc.,1.66B,4.01%,815081,4.96M,technology
+KN,Knowles Corporation,1.60B,0.22%,1607776,553.50M,technology
+VRNT,Verint Systems Inc.,1.60B,-1.98%,327022,920.75M,technology
+ATEN,"A10 Networks, Inc.",1.59B,-0.18%,618360,261.70M,technology
+SONO,"Sonos, Inc.",1.59B,1.21%,1298311,1.46B,technology
+INFN,Infinera Corporation,1.57B,-,1273116,1.46B,technology
+GB,Global Blue Group Holding AG,1.57B,-3.54%,68817,517.91M,technology
+INOD,Innodata Inc.,1.56B,2.96%,3018839,137.39M,technology
+AMPL,"Amplitude, Inc.",1.54B,-3.37%,688498,292.54M,technology
+FORTY,Formula Systems (1985) Ltd.,1.51B,3.04%,1826,2.71B,technology
+BHE,"Benchmark Electronics, Inc.",1.50B,-0.34%,142072,2.66B,technology
+DAVE,Dave Inc.,1.50B,6.71%,638787,319.36M,technology
+ACMR,"ACM Research, Inc.",1.49B,2.50%,1034177,728.97M,technology
+KARO,Karooooo Ltd.,1.48B,-0.44%,32241,245.97M,technology
+SPNS,Sapiens International Corporation N.V.,1.47B,-1.71%,106613,538.93M,technology
+ADEA,Adeia Inc.,1.45B,-3.75%,551071,343.72M,technology
+DSP,Viant Technology Inc.,1.45B,-2.62%,424378,263.59M,technology
+MLNK,"MeridianLink, Inc.",1.43B,-1.96%,100031,311.44M,technology
+DQ,Daqo New Energy Corp.,1.43B,-0.14%,771470,1.31B,technology
+NYAX,Nayax Ltd.,1.42B,-1.22%,1133,291.65M,technology
+TASK,"TaskUs, Inc.",1.42B,1.92%,222060,955.01M,technology
+ENFN,"Enfusion, Inc.",1.42B,-1.35%,818175,195.16M,technology
+PLAB,"Photronics, Inc.",1.41B,-1.11%,237981,866.95M,technology
+EXOD,"Exodus Movement, Inc.",1.41B,-,21790,89.94M,technology
+VECO,Veeco Instruments Inc.,1.40B,1.65%,841757,717.30M,technology
+CTS,CTS Corporation,1.39B,-0.58%,110447,515.77M,technology
+MXL,"MaxLinear, Inc.",1.37B,-1.34%,668645,360.53M,technology
+SABR,Sabre Corporation,1.37B,0.57%,1930659,3.00B,technology
+CRSR,"Corsair Gaming, Inc.",1.30B,-0.72%,1829564,1.32B,technology
+PRO,"PROS Holdings, Inc.",1.28B,-1.10%,232396,330.37M,technology
+CRCT,"Cricut, Inc.",1.28B,3.28%,233465,734.48M,technology
+AAOI,"Applied Optoelectronics, Inc.",1.28B,-4.22%,2038748,209.55M,technology
+DCBO,Docebo Inc.,1.28B,-0.52%,51213,209.17M,technology
+DGII,Digi International Inc.,1.27B,-0.83%,138768,421.82M,technology
+JKS,"JinkoSolar Holding Co., Ltd.",1.22B,5.81%,823565,14.89B,technology
+PSFE,Paysafe Limited,1.19B,-1.11%,350547,1.70B,technology
+OLO,Olo Inc.,1.19B,-1.23%,1056224,271.87M,technology
+VSAT,"Viasat, Inc.",1.18B,-0.65%,3061027,4.52B,technology
+VTEX,VTEX,1.18B,0.63%,402922,225.91M,technology
+HLIT,Harmonic Inc.,1.18B,2.76%,2578418,678.72M,technology
+PENG,"Penguin Solutions, Inc.",1.15B,4.46%,800334,1.24B,technology
+FSLY,"Fastly, Inc.",1.13B,1.25%,4887461,543.68M,technology
+PGY,Pagaya Technologies Ltd.,1.13B,4.99%,3913432,1.03B,technology
+TTGT,"TechTarget, Inc.",1.13B,-5.22%,183726,260.75M,technology
+VMEO,"Vimeo, Inc.",1.11B,0.60%,944271,419.39M,technology
+COMM,"CommScope Holding Company, Inc.",1.10B,-1.55%,1745968,5.18B,technology
+AIOT,"PowerFleet, Inc.",1.07B,0.37%,1604610,292.95M,technology
+ICHR,"Ichor Holdings, Ltd.",1.07B,-4.21%,350774,849.04M,technology
+ARRY,"Array Technologies, Inc.",1.03B,2.72%,4250245,982.19M,technology
+TIXT,TELUS International (Cda) Inc.,1.03B,-3.86%,375758,2.66B,technology
+BELFB,Bel Fuse Inc.,1.03B,-0.74%,63847,524.94M,technology
+QUBT,Quantum Computing Inc.,1.03B,-3.99%,12481260,386.00K,technology
+AOSL,Alpha and Omega Semiconductor Limited,1.02B,0.55%,358161,666.40M,technology
+BELFA,Bel Fuse Inc.,1.02B,-0.90%,3756,524.94M,technology
+DGNX,Diginex Limited,1.01B,-13.79%,149374,1.18M,technology
+RDWR,Radware Ltd.,1.01B,-0.29%,159184,274.88M,technology
+XRX,Xerox Holdings Corporation,994.24M,-0.37%,1879255,6.22B,technology
+COHU,"Cohu, Inc.",984.48M,-1.63%,957638,401.78M,technology
+ML,MoneyLion Inc.,979.49M,0.55%,99138,500.28M,technology
+BASE,"Couchbase, Inc.",967.39M,-1.70%,184615,204.63M,technology
+RSKD,Riskified Ltd.,963.01M,-0.51%,281213,318.05M,technology
+CINT,CI&T Inc.,961.47M,-1.09%,139958,410.25M,technology
+IIIV,"i3 Verticals, Inc.",961.46M,1.01%,368165,236.56M,technology
+WOLF,"Wolfspeed, Inc.",961.43M,4.92%,15035571,776.60M,technology
+BLND,"Blend Labs, Inc.",959.74M,-3.60%,2191441,156.72M,technology
+SEDG,"SolarEdge Technologies, Inc.",948.06M,10.17%,3793812,1.05B,technology
+ADTN,"ADTRAN Holdings, Inc.",920.15M,-1.52%,1016745,905.35M,technology
+ETWO,"E2open Parent Holdings, Inc.",904.03M,-4.66%,547538,613.46M,technology
+PDFS,"PDF Solutions, Inc.",891.00M,-18.16%,808991,179.47M,technology
+SMWB,Similarweb Ltd.,888.98M,1.61%,1108329,249.91M,technology
+HCKT,"The Hackett Group, Inc.",881.34M,0.22%,117859,300.74M,technology
+PRTH,"Priority Technology Holdings, Inc.",880.38M,2.70%,344831,851.91M,technology
+SCSC,"ScanSource, Inc.",878.01M,0.21%,119578,3.02B,technology
+SSYS,Stratasys Ltd.,855.91M,1.87%,379484,578.44M,technology
+YEXT,"Yext, Inc.",852.51M,-2.05%,448760,408.97M,technology
+GCT,GigaCloud Technology Inc.,838.28M,1.44%,659505,1.11B,technology
+NTGR,"NETGEAR, Inc.",821.61M,-3.26%,310526,673.76M,technology
+CEVA,"CEVA, Inc.",819.14M,-0.83%,229898,106.94M,technology
+MLAB,"Mesa Laboratories, Inc.",791.89M,0.08%,15163,237.75M,technology
+INDI,"indie Semiconductor, Inc.",779.40M,-0.77%,2128529,228.81M,technology
+CTLP,"Cantaloupe, Inc.",779.28M,-3.61%,375389,285.11M,technology
+OSPN,OneSpan Inc.,767.42M,-0.15%,417206,244.94M,technology
+DAKT,"Daktronics, Inc.",756.75M,1.26%,204401,820.60M,technology
+DMRC,Digimarc Corporation,751.59M,1.33%,137459,39.04M,technology
+PUBM,"PubMatic, Inc.",749.94M,-0.63%,234562,290.35M,technology
+CGNT,Cognyte Software Ltd.,744.48M,-3.72%,311223,339.82M,technology
+IMOS,ChipMOS TECHNOLOGIES INC.,736.93M,0.93%,26207,724.84M,technology
+RCAT,"Red Cat Holdings, Inc.",715.03M,-5.41%,6534149,16.47M,technology
+ITRN,Ituran Location and Control Ltd.,707.81M,2.89%,156105,331.18M,technology
+CSIQ,Canadian Solar Inc.,703.32M,5.56%,1921966,6.17B,technology
+RPAY,Repay Holdings Corporation,692.76M,1.51%,504395,310.76M,technology
+RZLV,Rezolve AI Limited,690.10M,0.34%,6146442,151.69K,technology
+CNDT,Conduent Incorporated,679.68M,-0.71%,638352,3.36B,technology
+YALA,Yalla Group Limited,673.60M,1.68%,339085,329.77M,technology
+SHLS,"Shoals Technologies Group, Inc.",660.13M,-1.98%,3961415,422.66M,technology
+RXT,"Rackspace Technology, Inc.",653.12M,-3.04%,426517,2.77B,technology
+APPS,"Digital Turbine, Inc.",649.99M,-5.06%,5725954,483.58M,technology
+DDD,3D Systems Corporation,637.41M,0.64%,2290545,443.95M,technology
+MGIC,Magic Software Enterprises Ltd.,627.98M,-0.16%,32279,535.48M,technology
+LYTS,LSI Industries Inc.,600.53M,3.54%,150160,523.02M,technology
+DJCO,Daily Journal Corporation,597.16M,1.55%,37792,69.93M,technology
+RDVT,"Red Violet, Inc.",595.25M,1.91%,155958,70.69M,technology
+CRNC,Cerence Inc.,593.55M,-5.37%,2142911,244.07M,technology
+CLMB,"Climb Global Solutions, Inc.",579.32M,0.35%,27165,410.63M,technology
+IMXI,"International Money Express, Inc.",573.15M,-0.75%,157972,665.67M,technology
+MTLS,Materialise NV,568.23M,2.23%,341962,297.10M,technology
+CAN,Canaan Inc.,567.88M,2.29%,12021849,229.63M,technology
+NVTS,Navitas Semiconductor Corporation,560.39M,3.45%,3195833,91.38M,technology
+CCSI,"Consensus Cloud Solutions, Inc.",556.14M,-1.47%,72990,351.15M,technology
+API,"Agora, Inc.",549.24M,-7.59%,2218512,134.84M,technology
+NNDM,Nano Dimension Ltd.,545.90M,-0.80%,1497061,57.66M,technology
+BIGC,"BigCommerce Holdings, Inc.",545.52M,-1.28%,760250,330.05M,technology
+FARO,"FARO Technologies, Inc.",538.01M,-3.03%,91635,347.73M,technology
+HKD,AMTD Digital Inc.,528.39M,0.36%,216482,27.78M,technology
+BAND,Bandwidth Inc.,514.71M,-4.59%,296701,703.90M,technology
+BKSY,BlackSky Technology Inc.,513.01M,-5.24%,1037897,107.23M,technology
+GRRR,Gorilla Technology Group Inc.,490.61M,-12.43%,4787557,78.94M,technology
+OUST,"Ouster, Inc.",489.25M,-2.58%,881739,105.45M,technology
+PRCH,"Porch Group, Inc.",486.92M,-2.04%,647730,452.10M,technology
+LASR,"nLIGHT, Inc.",483.81M,-3.66%,372984,203.06M,technology
+SKYT,"SkyWater Technology, Inc.",477.51M,3.30%,652235,345.94M,technology
+LGTY,"Logility Supply Chain Solutions, Inc.",474.89M,0.14%,444486,102.40M,technology
+UIS,Unisys Corporation,466.12M,-2.75%,189231,2.02B,technology
+CLFD,"Clearfield, Inc.",460.55M,-1.18%,98545,167.95M,technology
+KULR,"KULR Technology Group, Inc.",456.03M,-5.33%,10691709,9.70M,technology
+MITK,"Mitek Systems, Inc.",452.89M,-1.18%,490076,172.42M,technology
+ALNT,Allient Inc.,447.24M,-0.52%,96387,548.96M,technology
+ATGL,Alpha Technology Group Limited,437.41M,11.13%,20542,1.59M,technology
+OOMA,"Ooma, Inc.",413.18M,0.78%,73541,253.43M,technology
+XPER,Xperi Inc.,411.54M,0.33%,267714,508.56M,technology
+EGHT,"8x8, Inc.",410.23M,-10.23%,1366935,717.44M,technology
+TRAK,"ReposiTrak, Inc.",400.15M,-2.23%,37161,21.20M,technology
+AIP,"Arteris, Inc.",392.13M,0.83%,129429,54.74M,technology
+KLTR,"Kaltura, Inc.",390.70M,-6.12%,239078,177.59M,technology
+GILT,Gilat Satellite Networks Ltd.,386.58M,-0.95%,552052,305.45M,technology
+TSSI,"TSS, Inc.",382.03M,10.61%,2373612,122.53M,technology
+LSAK,"Lesaka Technologies, Inc.",378.06M,1.85%,42637,576.60M,technology
+TBCH,Turtle Beach Corporation,377.89M,1.95%,137358,326.23M,technology
+POET,POET Technologies Inc.,376.83M,-4.28%,1665344,119.95K,technology
+MEI,"Methode Electronics, Inc.",369.76M,-1.80%,168895,1.09B,technology
+BLZE,"Backblaze, Inc.",367.21M,-3.07%,269951,122.58M,technology
+IBEX,IBEX Limited,360.14M,0.22%,331971,521.73M,technology
+NVEC,NVE Corporation,359.50M,1.88%,15883,25.69M,technology
+AUDC,AudioCodes Ltd.,356.19M,-1.34%,58996,242.18M,technology
+DOMO,"Domo, Inc.",353.92M,-1.09%,306618,318.46M,technology
+NRDY,"Nerdy, Inc.",351.74M,-1.02%,909902,197.33M,technology
+LAES,SEALSQ Corp,351.37M,-9.07%,11411122,20.14M,technology
+EXFY,"Expensify, Inc.",341.62M,-2.29%,343076,137.44M,technology
+VPG,"Vishay Precision Group, Inc.",331.23M,0.56%,126425,306.52M,technology
+EB,"Eventbrite, Inc.",324.55M,-3.74%,394207,336.37M,technology
+VUZI,Vuzix Corporation,322.44M,2.34%,1681589,5.55M,technology
+AEHR,"Aehr Test Systems, Inc.",318.51M,2.10%,670808,50.74M,technology
+LAW,"CS Disco, Inc.",318.12M,-3.28%,133752,143.58M,technology
+ASUR,"Asure Software, Inc.",311.21M,-1.60%,48975,115.26M,technology
+RMNI,"Rimini Street, Inc.",310.68M,1.18%,316669,426.65M,technology
+TSAT,Telesat Corporation,302.82M,-5.62%,91655,450.76M,technology
+CRNT,Ceragon Networks Ltd.,297.11M,-2.26%,1998714,394.19M,technology
+MVIS,"MicroVision, Inc.",293.48M,-1.47%,3196067,8.15M,technology
+VLN,Valens Semiconductor Ltd.,288.04M,7.54%,1417510,63.13M,technology
+ONTF,"ON24, Inc.",287.81M,-0.29%,50023,150.74M,technology
+SMRT,"SmartRent, Inc.",286.93M,-1.32%,647722,199.77M,technology
+ILLR,Triller Group Inc.,284.97M,1.74%,451149,45.24M,technology
+ALLT,Allot Ltd.,283.74M,0.13%,564070,91.63M,technology
+AVNW,"Aviat Networks, Inc.",281.08M,-1.25%,132381,434.11M,technology
+PDYN,Palladyne AI Corp.,280.65M,-11.41%,5367039,7.77M,technology
+IMMR,Immersion Corporation,278.22M,0.70%,309367,163.13M,technology
+ARBE,Arbe Robotics Ltd.,257.58M,-6.25%,6510280,1.02M,technology
+ARBEW,Arbe Robotics Ltd.,257.58M,-7.89%,25022,1.02M,technology
+KOPN,Kopin Corporation,254.46M,1.84%,2282881,44.27M,technology
+TLS,Telos Corporation,252.61M,-4.64%,273678,122.96M,technology
+ICG,Intchains Group Limited,249.34M,-0.72%,18580,34.65M,technology
+PERF,Perfect Corp.,248.51M,-5.43%,204959,58.45M,technology
+NOVA,Sunnova Energy International Inc.,237.41M,-,11236901,809.98M,technology
+HPAI,Helport AI Limited,236.82M,6.30%,6106,29.58M,technology
+NOTE,"FiscalNote Holdings, Inc.",235.83M,-13.47%,6637965,125.06M,technology
+MAPS,"WM Technology, Inc.",231.21M,-0.72%,690316,183.31M,technology
+AEVA,"Aeva Technologies, Inc.",227.92M,0.95%,272065,7.98M,technology
+XNET,Xunlei Limited,225.04M,13.06%,601797,359.61M,technology
+SANG,Sangoma Technologies Corporation,216.47M,1.83%,1707,241.24M,technology
+TCX,Tucows Inc.,210.74M,26.57%,224018,362.28M,technology
+AEYE,"AudioEye, Inc.",210.07M,-3.85%,195207,33.35M,technology
+AISPW,"Airship AI Holdings, Inc.",209.31M,3.86%,308718,24.05M,technology
+AISP,"Airship AI Holdings, Inc.",209.31M,2.25%,3828194,24.05M,technology
+ARQQ,Arqit Quantum Inc.,206.69M,-8.17%,437928,293.00K,technology
+BKKT,"Bakkt Holdings, Inc.",202.34M,-0.27%,259871,1.91B,technology
+AZ,A2Z Cust2Mate Solutions Corp.,198.39M,2.90%,126790,6.63M,technology
+SVCO,"Silvaco Group, Inc.",198.10M,-2.11%,144207,54.31M,technology
+GAUZ,Gauzy Ltd.,197.03M,-3.21%,19210,94.35M,technology
+INSG,Inseego Corp.,193.13M,-1.60%,63309,207.48M,technology
+RELL,"Richardson Electronics, Ltd.",192.07M,1.68%,34491,202.97M,technology
+CSPI,CSP Inc.,190.99M,2.11%,46212,55.51M,technology
+ATOM,Atomera Incorporated,186.60M,-8.12%,840736,135.00K,technology
+PCLA,PicoCELA Inc.,185.38M,-6.48%,3431400,4.76M,technology
+CCRD,CoreCard Corporation,182.12M,-3.31%,12575,54.73M,technology
+MRT,"Marti Technologies, Inc.",181.78M,-2.45%,47767,18.95M,technology
+REKR,"Rekor Systems, Inc.",180.14M,-9.00%,6787490,43.82M,technology
+SSTI,"SoundThinking, Inc.",170.70M,1.27%,17993,104.67M,technology
+TTEC,"TTEC Holdings, Inc.",169.44M,1.14%,243488,2.27B,technology
+VOXX,VOXX International Corporation,168.28M,0.13%,150198,397.41M,technology
+FEIM,"Frequency Electronics, Inc.",167.91M,1.33%,41877,60.19M,technology
+MX,Magnachip Semiconductor Corporation,167.78M,-0.22%,52562,219.52M,technology
+TROO,"TROOPS, Inc.",166.52M,-1.35%,185301,4.34M,technology
+NEON,Neonode Inc.,163.47M,-1.62%,114511,3.80M,technology
+III,"Information Services Group, Inc.",156.54M,-0.93%,48996,255.99M,technology
+ONDS,Ondas Holdings Inc.,156.37M,-4.69%,1908560,8.02M,technology
+PSQH,"PSQ Holdings, Inc.",154.98M,-5.70%,1255337,18.74M,technology
+VERI,"Veritone, Inc.",153.85M,-7.63%,1084205,124.88M,technology
+GNSS,Genasys Inc.,151.87M,-5.06%,226009,26.59M,technology
+OCFT,"OneConnect Financial Technology Co., Ltd.",146.98M,7.82%,107933,407.83M,technology
+TOYO,"TOYO Co., Ltd.",144.53M,-3.85%,6182,200.46M,technology
+EGAN,eGain Corporation,144.31M,-18.18%,275231,89.00M,technology
+MPTI,"M-tron Industries, Inc.",143.69M,-0.71%,35683,46.98M,technology
+NTCL,NetClass Technology Inc,140.68M,1.15%,14000,11.60M,technology
+PAYS,"Paysign, Inc.",140.30M,-3.68%,223558,56.47M,technology
+DHX,"DHI Group, Inc.",137.82M,-9.15%,197195,141.93M,technology
+UEIC,Universal Electronics Inc.,127.54M,0.31%,37477,382.02M,technology
+MRAM,"Everspin Technologies, Inc.",125.90M,0.17%,27676,53.87M,technology
+QUIK,QuickLogic Corporation,125.19M,13.79%,566306,21.89M,technology
+WBX,Wallbox N.V.,124.07M,4.91%,339114,179.62M,technology
+GPRO,"GoPro, Inc.",123.31M,-4.00%,3273280,801.47M,technology
+CSLR,"Complete Solaria, Inc.",123.19M,0.60%,139454,40.80M,technology
+ZENV,Zenvia Inc.,121.89M,-0.84%,35411,173.59M,technology
+QH,Quhuo Limited,120.19M,1.52%,3127,493.47M,technology
+KVHI,"KVH Industries, Inc.",119.98M,1.00%,13300,118.37M,technology
+UPLD,"Upland Software, Inc.",119.37M,2.11%,128378,278.95M,technology
+YIBO,Planet Image International Limited,118.00M,3.30%,146546,153.28M,technology
+LTRX,"Lantronix, Inc.",114.82M,-2.95%,419490,155.84M,technology
+LPSN,"LivePerson, Inc.",112.65M,-6.77%,2806794,334.74M,technology
+BKTI,BK Technologies Corporation,112.53M,9.01%,17530,74.97M,technology
+,Nano Labs Ltd,111.71M,6.16%,9173,6.99M,technology
+CGTL,Creative Global Technology Holdings Limited,111.69M,-1.70%,5362,35.61M,technology
+RSSS,"Research Solutions, Inc.",110.45M,-7.42%,252241,48.21M,technology
+SNCR,"Synchronoss Technologies, Inc.",107.95M,0.39%,36206,170.79M,technology
+YXT,YXT.COM Group Holding Limited,107.54M,2.87%,10212,48.03M,technology
+ZEO,Zeo Energy Corp.,106.41M,1.41%,18389,77.58M,technology
+LPTH,"LightPath Technologies, Inc.",106.02M,-7.37%,579082,32.16M,technology
+ODYS,Odysight.ai Inc.,103.18M,-,47495,4.61M,technology
+GCTS,"GCT Semiconductor Holding, Inc.",102.63M,-2.71%,90258,11.53M,technology
+SILC,Silicom Ltd.,102.58M,3.19%,5349,58.11M,technology
+RDZN,"Roadzen, Inc.",102.38M,-7.38%,174240,42.89M,technology
+INTT,inTEST Corporation,102.09M,-0.24%,16899,121.97M,technology
+SATX,Satixfy Communications Ltd.,101.78M,-10.45%,114857,10.35M,technology
+YAAS,Youxin Technology Ltd,101.42M,-0.89%,181612,521.24K,technology
+VEEA,Veea Inc.,100.99M,-4.39%,19033,140.04K,technology
+QMCO,Quantum Corporation,100.17M,-13.68%,1773741,285.87M,technology
+WRAP,"Wrap Technologies, Inc.",97.73M,-,182705,4.23M,technology
+ALTS,ALT5 Sigma Corporation,97.08M,10.58%,417284,7.11M,technology
+AXTI,"AXT, Inc.",97.00M,5.19%,320047,94.69M,technology
+MAXN,"Maxeon Solar Technologies, Ltd.",95.92M,3.24%,228921,689.01M,technology
+NVNI,Nvni Group Limited,95.89M,4.36%,342977,23.56M,technology
+ZENA,"ZenaTech, Inc.",91.21M,-4.18%,223234,1.48M,technology
+SOL,Emeren Group Ltd,89.70M,4.17%,216197,102.49M,technology
+ALOT,"AstroNova, Inc.",88.84M,-0.76%,1971,153.52M,technology
+GSIT,"GSI Technology, Inc.",88.58M,1.47%,319180,19.79M,technology
+DM,"Desktop Metal, Inc.",85.35M,-1.54%,143234,168.28M,technology
+ASYS,"Amtech Systems, Inc.",83.45M,19.18%,205856,100.68M,technology
+AIRG,"Airgain, Inc.",81.11M,-0.42%,27155,55.59M,technology
+OSS,"One Stop Systems, Inc.",79.39M,-8.29%,449011,52.71M,technology
+SMXT,"SolarMax Technology, Inc.",78.57M,-6.22%,178149,28.79M,technology
+PHUN,"Phunware, Inc.",76.77M,-1.40%,392835,3.54M,technology
+ELTK,Eltek Ltd.,76.18M,1.52%,22990,48.09M,technology
+MIND,"MIND Technology, Inc.",74.91M,2.40%,203202,45.20M,technology
+AUID,authID Inc.,74.70M,1.33%,16886,758.64K,technology
+FKWL,Franklin Wireless Corp.,73.12M,2.06%,57676,43.44M,technology
+BRK.B,Berkshire Hathaway Inc.,"1,034.06B",-0.19%,2026859,369.89B,financials
+JPM,JPMorgan Chase & Co.,773.37B,0.10%,4311648,166.78B,financials
+V,Visa Inc.,691.19B,-0.51%,4218894,36.80B,financials
+MA,Mastercard Incorporated,516.09B,-0.27%,1347961,28.17B,financials
+BAC,Bank of America Corporation,357.41B,1.36%,20474425,96.07B,financials
+WFC,Wells Fargo & Company,263.05B,1.43%,17515959,77.96B,financials
+MS,Morgan Stanley,223.29B,1.54%,5042680,61.50B,financials
+AXP,American Express Company,218.52B,1.15%,1358328,60.76B,financials
+GS,"The Goldman Sachs Group, Inc.",216.23B,1.79%,1995887,52.16B,financials
+BX,Blackstone Inc.,201.30B,2.72%,3664970,12.66B,financials
+HSBC,HSBC Holdings plc,192.72B,-0.18%,1123371,57.97B,financials
+RY,Royal Bank of Canada,168.45B,-0.23%,1492665,38.83B,financials
+SPGI,S&P Global Inc.,166.12B,-0.48%,973324,14.21B,financials
+C,Citigroup Inc.,158.82B,3.06%,12682260,71.36B,financials
+PGR,The Progressive Corporation,153.83B,0.18%,2852098,75.34B,financials
+BLK,"BlackRock, Inc.",150.84B,-0.65%,964065,20.41B,financials
+MUFG,"Mitsubishi UFJ Financial Group, Inc.",150.83B,1.75%,2101186,39.43B,financials
+HDB,HDFC Bank Limited,149.67B,0.10%,2208645,31.58B,financials
+SCHW,The Charles Schwab Corporation,147.19B,-1.51%,9582784,19.61B,financials
+KKR,KKR & Co. Inc.,124.85B,0.90%,1792447,26.57B,financials
+MMC,"Marsh & McLennan Companies, Inc.",112.39B,-0.98%,1691910,24.46B,financials
+UBS,UBS Group AG,106.71B,0.18%,1296219,48.06B,financials
+CB,Chubb Limited,105.99B,-1.20%,1919719,56.72B,financials
+TD,The Toronto-Dominion Bank,104.56B,-0.30%,1148728,38.21B,financials
+IBN,ICICI Bank Limited,102.74B,0.03%,3987351,20.51B,financials
+SMFG,"Sumitomo Mitsui Financial Group, Inc.",98.78B,2.02%,1617928,27.00B,financials
+BAM,Brookfield Asset Management Ltd.,96.57B,3.93%,1928730,-,financials
+ICE,"Intercontinental Exchange, Inc.",95.79B,-1.10%,1776136,9.28B,financials
+MCO,Moody's Corporation,94.27B,-0.88%,757389,7.09B,financials
+APO,"Apollo Global Management, Inc.",92.11B,3.10%,2642806,25.89B,financials
+SAN,"Banco Santander, S.A.",91.91B,1.69%,3632333,52.59B,financials
+BN,Brookfield Corporation,91.83B,0.89%,2338876,88.74B,financials
+CME,CME Group Inc.,88.46B,-1.85%,1311025,6.13B,financials
+AON,Aon plc,83.69B,-0.85%,629478,15.70B,financials
+AJG,Arthur J. Gallagher & Co.,80.31B,-2.15%,2079519,10.93B,financials
+PYPL,"PayPal Holdings, Inc.",77.13B,1.80%,10466902,31.80B,financials
+COF,Capital One Financial Corporation,77.06B,2.46%,2480471,27.40B,financials
+PNC,"The PNC Financial Services Group, Inc.",76.78B,-0.78%,2356612,20.77B,financials
+USB,U.S. Bancorp,74.49B,0.76%,5340982,25.10B,financials
+BMO,Bank of Montreal,73.78B,0.58%,388130,20.84B,financials
+BBVA,"Banco Bilbao Vizcaya Argentaria, S.A.",72.95B,1.36%,1458908,32.26B,financials
+MFG,"Mizuho Financial Group, Inc.",71.91B,2.50%,1264951,24.39B,financials
+COIN,"Coinbase Global, Inc.",69.64B,-7.98%,18992572,6.29B,financials
+NU,Nu Holdings Ltd.,65.85B,-0.65%,46850482,5.46B,financials
+BK,The Bank of New York Mellon Corporation,63.04B,1.10%,5046414,18.55B,financials
+BNS,The Bank of Nova Scotia,63.00B,0.12%,943485,21.16B,financials
+TFC,Truist Financial Corporation,61.60B,0.75%,5374213,11.41B,financials
+CM,Canadian Imperial Bank of Commerce,58.54B,0.10%,546550,16.94B,financials
+ARES,Ares Management Corporation,58.28B,0.97%,784859,3.88B,financials
+HOOD,"Robinhood Markets, Inc.",57.74B,2.32%,38615988,2.95B,financials
+AFL,Aflac Incorporated,56.83B,-0.71%,1110074,18.93B,financials
+MET,"MetLife, Inc.",56.31B,-0.78%,3550735,70.99B,financials
+ITUB,Itaú Unibanco Holding S.A.,56.27B,3.57%,23186304,21.95B,financials
+TRV,"The Travelers Companies, Inc.",54.03B,-1.94%,1344051,46.42B,financials
+BCS,Barclays PLC,53.50B,2.34%,18505319,30.36B,financials
+ING,ING Groep N.V.,53.05B,1.72%,2622010,22.18B,financials
+AMP,"Ameriprise Financial, Inc.",52.52B,1.15%,1037725,17.45B,financials
+MFC,Manulife Financial Corporation,51.17B,0.17%,1150853,22.27B,financials
+ALL,The Allstate Corporation,49.72B,-2.67%,3917170,64.11B,financials
+DFS,Discover Financial Services,49.23B,3.08%,1228300,15.96B,financials
+LYG,Lloyds Banking Group plc,48.97B,0.63%,9601920,24.87B,financials
+NDAQ,"Nasdaq, Inc.",46.50B,-0.95%,1948406,7.40B,financials
+AIG,"American International Group, Inc.",46.37B,-2.70%,4241110,27.02B,financials
+MSCI,MSCI Inc.,44.47B,0.06%,453851,2.86B,financials
+NWG,NatWest Group plc,43.44B,-2.34%,3097948,17.96B,financials
+PRU,"Prudential Financial, Inc.",39.49B,-0.31%,918756,70.41B,financials
+DB,Deutsche Bank Aktiengesellschaft,39.31B,1.25%,1287981,29.26B,financials
+OWL,Blue Owl Capital Inc.,35.75B,1.79%,3497926,2.30B,financials
+ACGL,Arch Capital Group Ltd.,33.06B,-2.17%,1793043,17.44B,financials
+MTB,M&T Bank Corporation,32.91B,0.85%,1197277,8.67B,financials
+RJF,"Raymond James Financial, Inc.",32.75B,-0.34%,1699104,13.24B,financials
+HIG,"The Hartford Insurance Group, Inc.",32.21B,-0.27%,1848544,26.54B,financials
+WTW,Willis Towers Watson Public Limited Company,31.98B,-0.58%,536398,9.93B,financials
+BRO,"Brown & Brown, Inc.",31.62B,-0.30%,1454035,4.71B,financials
+SLF,Sun Life Financial Inc.,31.62B,-0.27%,836668,23.01B,financials
+TW,Tradeweb Markets Inc.,30.00B,-1.03%,963472,1.72B,financials
+FITB,Fifth Third Bancorp,29.51B,1.10%,4490225,7.95B,financials
+FCNCA,"First Citizens BancShares, Inc.",29.38B,1.64%,32141,9.33B,financials
+FCNCO,"First Citizens BancShares, Inc.",29.00B,0.80%,9199,9.33B,financials
+STT,State Street Corporation,28.60B,0.14%,1520675,12.93B,financials
+LPLA,LPL Financial Holdings Inc.,27.92B,0.44%,569561,12.11B,financials
+RKT,"Rocket Companies, Inc.",26.13B,1.87%,2524977,4.30B,financials
+IBKR,"Interactive Brokers Group, Inc.",25.49B,-0.31%,1461485,5.19B,financials
+SYF,Synchrony Financial,25.35B,1.76%,2028323,9.39B,financials
+HBAN,Huntington Bancshares Incorporated,24.32B,0.72%,15045590,6.95B,financials
+PUK,Prudential plc,24.15B,-0.05%,792080,10.94B,financials
+MKL,Markel Group Inc.,24.03B,-1.53%,66277,16.62B,financials
+TROW,"T. Rowe Price Group, Inc.",23.86B,-0.07%,1141820,7.09B,financials
+IX,ORIX Corporation,23.10B,0.10%,31723,18.61B,financials
+WRB,W. R. Berkley Corporation,22.94B,-1.85%,1432742,13.64B,financials
+RF,Regions Financial Corporation,22.10B,1.12%,8444767,6.60B,financials
+NTRS,Northern Trust Corporation,21.71B,-0.65%,1348993,8.29B,financials
+TPG,TPG Inc.,21.67B,1.52%,1043083,3.50B,financials
+BBD,Banco Bradesco S.A.,21.58B,3.83%,34579074,12.75B,financials
+CINF,Cincinnati Financial Corporation,21.42B,-0.16%,693466,11.34B,financials
+CBOE,"Cboe Global Markets, Inc.",21.18B,-2.83%,679647,4.09B,financials
+KB,KB Financial Group Inc.,21.03B,-0.91%,254837,10.14B,financials
+ERIE,Erie Indemnity Company,20.34B,-0.93%,74482,3.69B,financials
+CFG,"Citizens Financial Group, Inc.",20.26B,0.65%,2287799,7.12B,financials
+NMR,"Nomura Holdings, Inc.",20.05B,-0.15%,335243,11.99B,financials
+KEY,KeyCorp,19.61B,1.37%,8283918,4.24B,financials
+TRU,TransUnion,19.46B,-0.51%,2402790,4.18B,financials
+PFG,"Principal Financial Group, Inc.",19.37B,-1.50%,1620566,16.13B,financials
+CG,The Carlyle Group Inc.,18.52B,1.45%,3233071,4.74B,financials
+CRBG,"Corebridge Financial, Inc.",18.45B,3.62%,4309912,18.64B,financials
+RYAN,"Ryan Specialty Holdings, Inc.",18.00B,0.19%,933210,2.32B,financials
+SOFI,"SoFi Technologies, Inc.",17.76B,6.71%,63077517,2.64B,financials
+L,Loews Corporation,17.67B,-1.32%,736566,17.51B,financials
+FDS,FactSet Research Systems Inc.,17.35B,-0.72%,190431,2.23B,financials
+BSBR,Banco Santander (Brasil) S.A.,17.28B,5.12%,806996,9.40B,financials
+EQH,"Equitable Holdings, Inc.",17.15B,2.98%,4520810,12.44B,financials
+FUTU,Futu Holdings Limited,16.80B,3.31%,5552066,1.31B,financials
+SHG,"Shinhan Financial Group Co., Ltd.",16.69B,-0.56%,556970,11.37B,financials
+FNF,"Fidelity National Financial, Inc.",15.86B,0.43%,852795,13.53B,financials
+ARCC,Ares Capital Corporation,15.63B,0.82%,3784487,2.99B,financials
+BAP,Credicorp Ltd.,14.78B,1.27%,234111,4.67B,financials
+JEF,Jefferies Financial Group Inc.,14.73B,0.82%,1110271,7.01B,financials
+EG,"Everest Group, Ltd.",14.30B,-0.81%,398901,17.16B,financials
+MORN,"Morningstar, Inc.",13.94B,-1.15%,87677,2.22B,financials
+BCH,Banco de Chile,13.71B,1.90%,262906,2.68B,financials
+EWBC,"East West Bancorp, Inc.",13.65B,0.93%,616216,2.39B,financials
+UNM,Unum Group,13.28B,-1.43%,1150116,12.89B,financials
+CNA,CNA Financial Corporation,13.18B,-1.44%,351160,14.27B,financials
+RGA,"Reinsurance Group of America, Incorporated",13.16B,-2.27%,868948,22.11B,financials
+HLI,"Houlihan Lokey, Inc.",12.50B,-0.12%,356432,2.24B,financials
+ALLY,Ally Financial Inc.,11.72B,2.90%,1925159,6.82B,financials
+FHN,First Horizon Corporation,11.58B,0.50%,2753128,3.04B,financials
+RNR,RenaissanceRe Holdings Ltd.,11.37B,-1.06%,297953,11.77B,financials
+SF,Stifel Financial Corp.,11.28B,1.46%,428895,4.97B,financials
+EVR,Evercore Inc.,10.88B,0.74%,567697,2.98B,financials
+BSAC,Banco Santander-Chile,10.83B,0.98%,232371,2.11B,financials
+BEN,"Franklin Resources, Inc.",10.78B,1.43%,3246070,8.74B,financials
+GGAL,Grupo Financiero Galicia S.A.,10.69B,-0.41%,903176,4.43B,financials
+AEG,Aegon Ltd.,10.64B,-0.60%,3454498,13.64B,financials
+KNSL,"Kinsale Capital Group, Inc.",10.46B,-7.75%,821607,1.59B,financials
+BNT,Brookfield Wealth Solutions Ltd.,10.46B,0.78%,4272,14.10B,financials
+SEIC,SEI Investments Company,10.44B,-0.41%,481247,2.13B,financials
+AIZ,"Assurant, Inc.",10.41B,-2.43%,400419,11.88B,financials
+AFG,"American Financial Group, Inc.",10.35B,-0.84%,546466,7.99B,financials
+SSB,SouthState Corporation,10.35B,-0.42%,640497,1.70B,financials
+CIB,Bancolombia S.A.,10.29B,0.97%,277632,5.14B,financials
+GL,Globe Life Inc.,10.23B,-1.38%,526009,5.78B,financials
+UWMC,UWM Holdings Corporation,10.21B,1.11%,1485440,2.73B,financials
+WBS,Webster Financial Corporation,10.13B,0.27%,480316,2.37B,financials
+WAL,Western Alliance Bancorporation,9.68B,1.60%,651829,3.02B,financials
+FRHC,Freedom Holding Corp.,9.52B,-2.45%,97321,1.58B,financials
+PRI,"Primerica, Inc.",9.38B,-1.04%,127790,3.09B,financials
+CFR,"Cullen/Frost Bankers, Inc.",9.23B,-0.02%,564412,2.00B,financials
+PNFP,"Pinnacle Financial Partners, Inc.",9.20B,0.33%,360359,1.62B,financials
+ORI,Old Republic International Corporation,9.17B,-0.27%,1001077,8.23B,financials
+WF,Woori Financial Group Inc.,8.84B,-0.71%,70083,7.75B,financials
+CBSH,"Commerce Bancshares, Inc.",8.82B,-1.05%,426586,1.63B,financials
+CMA,Comerica Incorporated,8.82B,0.49%,1640521,3.20B,financials
+HLNE,Hamilton Lane Incorporated,8.75B,2.87%,381157,691.66M,financials
+WTFC,Wintrust Financial Corporation,8.62B,-0.23%,451510,2.35B,financials
+IVZ,Invesco Ltd.,8.29B,0.43%,2258570,6.07B,financials
+ZION,"Zions Bancorporation, National Association",8.24B,0.52%,1298012,3.06B,financials
+UMBF,UMB Financial Corporation,8.14B,-0.62%,419268,1.57B,financials
+XP,XP Inc.,7.92B,2.79%,8481765,2.92B,financials
+OBDC,Blue Owl Capital Corporation,7.86B,0.59%,2583922,1.61B,financials
+SNV,Synovus Financial Corp.,7.80B,1.38%,1128943,1.85B,financials
+UPST,"Upstart Holdings, Inc.",7.72B,-2.07%,8994338,676.96M,financials
+ONB,Old National Bancorp,7.62B,0.13%,2080754,1.76B,financials
+AXS,AXIS Capital Holdings Limited,7.53B,-1.32%,621598,5.96B,financials
+STEP,StepStone Group Inc.,7.46B,2.51%,352588,1.15B,financials
+PB,"Prosperity Bancshares, Inc.",7.42B,-0.21%,337868,1.18B,financials
+BPOP,"Popular, Inc.",7.32B,1.37%,438489,2.68B,financials
+MKTX,MarketAxess Holdings Inc.,7.30B,1.08%,633656,817.10M,financials
+PJT,PJT Partners Inc.,7.24B,-0.10%,347382,1.49B,financials
+VOYA,"Voya Financial, Inc.",7.21B,1.00%,1037346,8.05B,financials
+JXN,Jackson Financial Inc.,7.09B,4.05%,638184,4.06B,financials
+BOKF,BOK Financial Corporation,7.09B,-0.11%,142426,2.03B,financials
+JHG,Janus Henderson Group plc,6.96B,0.75%,552301,2.47B,financials
+RLI,RLI Corp.,6.89B,-1.20%,479211,1.77B,financials
+QFIN,"Qifu Technology, Inc.",6.87B,0.57%,1854833,2.45B,financials
+COOP,Mr. Cooper Group Inc.,6.86B,-0.74%,392071,1.98B,financials
+OMF,"OneMain Holdings, Inc.",6.80B,3.17%,790068,2.50B,financials
+LNC,Lincoln National Corporation,6.66B,-0.36%,1772153,18.44B,financials
+BMA,Banco Macro S.A.,6.66B,-0.02%,263496,3.38B,financials
+FSK,FS KKR Capital Corp.,6.65B,1.58%,1237429,1.76B,financials
+SLM,SLM Corporation,6.61B,4.70%,2775578,1.44B,financials
+FAF,First American Financial Corporation,6.56B,1.06%,777626,6.13B,financials
+CADE,Cadence Bank,6.33B,-1.51%,1189790,1.72B,financials
+CACC,Credit Acceptance Corporation,6.26B,1.70%,35753,928.20M,financials
+MTG,MGIC Investment Corporation,6.13B,0.65%,2342155,1.21B,financials
+CRVL,CorVel Corporation,6.03B,-1.51%,41415,871.31M,financials
+HOMB,"Home Bancshares, Inc. (Conway, AR)",5.96B,-1.71%,1018621,969.28M,financials
+FG,"F&G Annuities & Life, Inc.",5.93B,1.31%,55140,5.83B,financials
+ESNT,Essent Group Ltd.,5.92B,-2.59%,1784852,1.24B,financials
+OZK,Bank OZK,5.88B,-1.44%,1112579,1.48B,financials
+THG,"The Hanover Insurance Group, Inc.",5.86B,-0.76%,263243,6.24B,financials
+MC,Moelis & Company,5.82B,0.25%,490206,1.19B,financials
+MAIN,Main Street Capital Corporation,5.81B,0.97%,492483,529.90M,financials
+COLB,"Columbia Banking System, Inc.",5.74B,-0.22%,934585,1.82B,financials
+MARA,"MARA Holdings, Inc.",5.74B,-0.06%,24750581,598.75M,financials
+VIRT,"Virtu Financial, Inc.",5.69B,-0.19%,537367,2.22B,financials
+GBCI,"Glacier Bancorp, Inc.",5.65B,-1.23%,358375,804.77M,financials
+VLY,Valley National Bancorp,5.57B,0.50%,4585722,1.52B,financials
+FNB,F.N.B. Corporation,5.55B,0.13%,1185848,1.52B,financials
+FLG,"Flagstar Financial, Inc.",5.49B,5.68%,8364265,1.62B,financials
+FFIN,"First Financial Bankshares, Inc.",5.32B,-0.83%,202961,536.91M,financials
+FCFS,"FirstCash Holdings, Inc.",5.25B,-0.42%,275249,3.39B,financials
+PFSI,"PennyMac Financial Services, Inc.",5.23B,0.72%,229485,2.03B,financials
+HWC,Hancock Whitney Corporation,5.16B,-0.33%,571572,1.39B,financials
+ACT,"Enact Holdings, Inc.",5.16B,0.30%,162374,1.20B,financials
+UBSI,"United Bankshares, Inc.",5.12B,-0.89%,316109,1.01B,financials
+LAZ,"Lazard, Inc.",5.00B,2.35%,730312,3.05B,financials
+SIGI,"Selective Insurance Group, Inc.",5.00B,-1.24%,575849,4.86B,financials
+AMG,"Affiliated Managers Group, Inc.",4.98B,0.95%,180198,2.04B,financials
+PIPR,Piper Sandler Companies,4.93B,1.79%,79372,1.53B,financials
+BWIN,"The Baldwin Insurance Group, Inc.",4.90B,0.22%,507452,1.34B,financials
+ESGR,Enstar Group Limited,4.85B,0.14%,123617,1.07B,financials
+SFBS,"ServisFirst Bancshares, Inc.",4.83B,-0.64%,119444,460.13M,financials
+RDN,Radian Group Inc.,4.75B,1.33%,1708389,1.29B,financials
+BBAR,Banco BBVA Argentina S.A.,4.74B,0.50%,525169,2.19B,financials
+DNB,"Dun & Bradstreet Holdings, Inc.",4.70B,-0.47%,2285440,2.38B,financials
+WTM,"White Mountains Insurance Group, Ltd.",4.63B,-0.44%,9382,2.35B,financials
+AGO,Assured Guaranty Ltd.,4.61B,-1.76%,320374,867.00M,financials
+ABCB,Ameris Bancorp,4.55B,-0.93%,264347,1.08B,financials
+BGC,"BGC Group, Inc.",4.52B,-1.58%,3523992,2.17B,financials
+VCTR,"Victory Capital Holdings, Inc.",4.40B,0.92%,186063,893.48M,financials
+KMPR,Kemper Corporation,4.31B,-0.63%,326889,4.64B,financials
+CNS,"Cohen & Steers, Inc.",4.31B,1.02%,82018,517.42M,financials
+GSHD,"Goosehead Insurance, Inc",4.27B,-0.17%,157260,282.56M,financials
+GBDC,"Golub Capital BDC, Inc.",4.23B,0.06%,1559142,780.61M,financials
+CNO,"CNO Financial Group, Inc.",4.21B,-0.19%,837643,4.45B,financials
+ASB,Associated Banc-Corp,4.11B,0.24%,796029,952.86M,financials
+AB,AllianceBernstein Holding L.P.,4.10B,3.14%,746636,-,financials
+NNI,"Nelnet, Inc.",4.10B,0.28%,41545,1.26B,financials
+RIOT,"Riot Platforms, Inc.",4.08B,0.33%,21337588,312.91M,financials
+IBOC,International Bancshares Corporation,4.03B,-0.49%,245461,799.36M,financials
+AX,"Axos Financial, Inc.",4.00B,-0.54%,172614,1.18B,financials
+UCB,"United Community Banks, Inc.",4.00B,-,454550,901.17M,financials
+BANF,BancFirst Corporation,3.97B,-0.43%,57014,622.45M,financials
+TFSL,TFS Financial Corporation,3.78B,-1.31%,272263,304.58M,financials
+EBC,"Eastern Bankshares, Inc.",3.76B,0.92%,877256,664.13M,financials
+SNEX,StoneX Group Inc.,3.76B,0.85%,169780,106.99B,financials
+IFS,Intercorp Financial Services Inc.,3.74B,1.12%,217599,1.19B,financials
+FULT,Fulton Financial Corporation,3.74B,-0.48%,565865,1.13B,financials
+TCBI,"Texas Capital Bancshares, Inc.",3.73B,-1.63%,327100,865.35M,financials
+BHF,"Brighthouse Financial, Inc.",3.64B,5.79%,1223612,4.72B,financials
+HTGC,"Hercules Capital, Inc.",3.64B,1.05%,1933445,493.59M,financials
+WU,The Western Union Company,3.55B,1.45%,4343492,4.21B,financials
+APAM,Artisan Partners Asset Management Inc.,3.50B,-1.76%,388144,1.11B,financials
+HGTY,"Hagerty, Inc.",3.43B,-2.61%,37857,1.15B,financials
+FHB,"First Hawaiian, Inc.",3.43B,-1.02%,475840,793.79M,financials
+CBU,"Community Financial System, Inc.",3.43B,-0.23%,83621,723.53M,financials
+FIBK,"First Interstate BancSystem, Inc.",3.42B,0.12%,726836,931.90M,financials
+PLMR,"Palomar Holdings, Inc.",3.37B,1.50%,254696,553.86M,financials
+AUB,Atlantic Union Bankshares Corporation,3.36B,-1.37%,494325,767.33M,financials
+BUR,Burford Capital Limited,3.35B,0.92%,538203,1.28B,financials
+FBP,First BanCorp.,3.32B,-0.20%,578818,878.28M,financials
+CATY,Cathay General Bancorp,3.30B,-0.02%,172326,692.22M,financials
+WSFS,WSFS Financial Corporation,3.29B,-0.76%,129787,984.95M,financials
+AVAL,Grupo Aval Acciones y Valores S.A.,3.24B,-1.74%,82894,2.75B,financials
+GNW,"Genworth Financial, Inc.",3.11B,0.28%,3668630,7.43B,financials
+BFH,"Bread Financial Holdings, Inc.",3.06B,1.86%,512178,2.44B,financials
+BKU,"BankUnited, Inc.",3.04B,0.69%,358279,958.35M,financials
+MCY,Mercury General Corporation,3.04B,-3.09%,765136,5.48B,financials
+FHI,"Federated Hermes, Inc.",3.01B,0.49%,390477,1.63B,financials
+CLSK,"CleanSpark, Inc.",2.95B,-1.59%,18782973,467.49M,financials
+WD,"Walker & Dunlop, Inc.",2.92B,0.32%,255576,1.05B,financials
+INDB,Independent Bank Corp.,2.91B,-0.70%,193608,653.49M,financials
+BOH,Bank of Hawaii Corporation,2.90B,0.29%,199854,627.96M,financials
+TBBK,"The Bancorp, Inc.",2.89B,-1.67%,422630,495.38M,financials
+ENVA,"Enova International, Inc.",2.86B,0.02%,156470,1.24B,financials
+IREN,IREN Limited,2.85B,-0.54%,13993609,285.77M,financials
+CVBF,CVB Financial Corp.,2.83B,-0.44%,359900,504.82M,financials
+SFNC,Simmons First National Corporation,2.83B,-1.01%,393736,701.26M,financials
+NMIH,"NMI Holdings, Inc.",2.79B,-0.06%,419037,650.97M,financials
+TOWN,TowneBank,2.73B,-0.24%,160833,694.30M,financials
+PRK,Park National Corporation,2.71B,-1.19%,23391,506.06M,financials
+FFBC,First Financial Bancorp.,2.67B,-0.36%,149055,787.92M,financials
+MRX,Marex Group plc,2.64B,1.77%,273070,1.54B,financials
+BANC,"Banc of California, Inc.",2.63B,-1.64%,2990406,960.39M,financials
+GCMG,GCM Grosvenor Inc.,2.62B,0.73%,394722,514.01M,financials
+FRME,First Merchants Corporation,2.59B,-0.31%,185935,610.99M,financials
+LMND,"Lemonade, Inc.",2.58B,-2.80%,1750058,492.50M,financials
+LION,Lionsgate Studios Corp.,2.57B,-1.22%,107089,3.01B,financials
+LU,Lufax Holding Ltd,2.50B,5.11%,5424368,4.67B,financials
+SBCF,Seacoast Banking Corporation of Florida,2.48B,-0.34%,200895,499.14M,financials
+RNST,Renasant Corporation,2.44B,0.13%,449254,706.53M,financials
+WSBC,"WesBanco, Inc.",2.44B,-0.38%,328737,586.99M,financials
+PFS,"Provident Financial Services, Inc.",2.43B,-1.48%,414466,607.16M,financials
+WAFD,"WaFd, Inc.",2.43B,-0.60%,278548,708.75M,financials
+PPBI,"Pacific Premier Bancorp, Inc.",2.43B,-0.08%,334584,615.00M,financials
+FBK,FB Financial Corporation,2.42B,-0.54%,113222,443.57M,financials
+INTR,"Inter & Co, Inc.",2.41B,1.86%,2771949,743.86M,financials
+BANR,Banner Corporation,2.37B,0.19%,148436,601.02M,financials
+TRMK,Trustmark Corporation,2.30B,-0.79%,145871,532.32M,financials
+SPNT,SiriusPoint Ltd.,2.30B,-0.63%,289526,2.61B,financials
+NBTB,NBT Bancorp Inc.,2.27B,0.02%,88817,557.34M,financials
+EFSC,Enterprise Financial Services Corp,2.25B,-1.04%,118717,607.34M,financials
+SYBT,"Stock Yards Bancorp, Inc.",2.21B,-0.25%,54015,342.55M,financials
+FINV,FinVolution Group,2.17B,0.48%,1153697,1.84B,financials
+AGM,Federal Agricultural Mortgage Corporation,2.17B,-0.03%,18251,347.66M,financials
+TSLX,"Sixth Street Specialty Lending, Inc.",2.15B,2.18%,729066,482.53M,financials
+CIFR,Cipher Mining Inc.,2.13B,1.34%,6703660,152.47M,financials
+AGM.A,Federal Agricultural Mortgage Corporation,2.12B,-0.87%,274,347.66M,financials
+PWP,Perella Weinberg Partners,2.10B,4.66%,578352,878.04M,financials
+TRUP,"Trupanion, Inc.",2.10B,1.22%,375453,1.24B,financials
+HTH,Hilltop Holdings Inc.,2.05B,-1.10%,227243,1.19B,financials
+SKWD,"Skyward Specialty Insurance Group, Inc.",2.00B,-1.89%,317839,1.09B,financials
+MBIN,Merchants Bancorp,1.98B,1.22%,84913,646.45M,financials
+PAX,Patria Investments Limited,1.96B,-0.24%,608567,374.20M,financials
+ROOT,"Root, Inc.",1.95B,-6.53%,541111,1.04B,financials
+PSEC,Prospect Capital Corporation,1.93B,0.23%,1366493,796.25M,financials
+BBUC,Brookfield Business Corporation,1.93B,2.04%,36187,8.21B,financials
+OFG,OFG Bancorp,1.92B,-3.55%,580362,629.44M,financials
+HUT,Hut 8 Corp.,1.92B,-,2146915,194.02M,financials
+CASH,"Pathward Financial, Inc.",1.91B,-,125379,719.62M,financials
+SEZL,Sezzle Inc.,1.91B,1.54%,186568,221.81M,financials
+STC,Stewart Information Services Corporation,1.90B,0.10%,114956,2.49B,financials
+DBRG,"DigitalBridge Group, Inc.",1.90B,-0.49%,1415546,876.65M,financials
+HG,"Hamilton Insurance Group, Ltd.",1.89B,-1.43%,413662,2.27B,financials
+WULF,TeraWulf Inc.,1.87B,-0.41%,28090862,128.35M,financials
+NIC,"Nicolet Bankshares, Inc.",1.82B,-0.59%,41959,346.48M,financials
+FIHL,Fidelis Insurance Holdings Limited,1.81B,-2.41%,713635,2.30B,financials
+CUBI,"Customers Bancorp, Inc.",1.79B,1.03%,185735,641.39M,financials
+FBNC,First Bancorp,1.79B,-0.28%,80679,333.72M,financials
+NTB,The Bank of N.T. Butterfield & Son Limited,1.78B,-0.42%,139445,579.90M,financials
+CHCO,City Holding Company,1.75B,-0.37%,36365,291.75M,financials
+LKFN,Lakeland Financial Corporation,1.72B,-0.87%,60279,236.77M,financials
+TWFG,"TWFG, Inc.",1.70B,-2.66%,76354,194.21M,financials
+TFIN,"Triumph Financial, Inc.",1.70B,-0.85%,96808,397.10M,financials
+HMN,Horace Mann Educators Corporation,1.68B,-0.27%,243449,1.60B,financials
+FCF,First Commonwealth Financial Corporation,1.67B,-0.60%,290993,448.50M,financials
+CLBK,"Columbia Financial, Inc.",1.67B,-1.12%,80319,165.43M,financials
+NWBI,"Northwest Bancshares, Inc.",1.66B,-0.38%,499487,498.08M,financials
+TIGR,UP Fintech Holding Limited,1.66B,4.72%,16013458,277.35M,financials
+NBHC,National Bank Holdings Corporation,1.64B,0.23%,152661,399.86M,financials
+SRCE,1st Source Corporation,1.63B,-0.67%,50739,374.66M,financials
+LC,LendingClub Corporation,1.60B,7.15%,2116933,1.16B,financials
+STEL,"Stellar Bancorp, Inc.",1.56B,-0.03%,115717,433.92M,financials
+LOB,"Live Oak Bancshares, Inc.",1.54B,-2.84%,278988,402.94M,financials
+STBA,"S&T Bancorp, Inc.",1.54B,1.29%,131884,383.76M,financials
+GSBD,"Goldman Sachs BDC, Inc.",1.52B,0.70%,470869,445.94M,financials
+SASR,"Sandy Spring Bancorp, Inc.",1.52B,-0.36%,151064,392.25M,financials
+TCBK,TriCo Bancshares,1.48B,1.33%,120084,389.19M,financials
+SUPV,Grupo Supervielle S.A.,1.46B,0.41%,952216,435.66M,financials
+VBTX,"Veritex Holdings, Inc.",1.45B,-0.49%,223073,405.54M,financials
+NAVI,Navient Corporation,1.43B,2.13%,472526,848.00M,financials
+PX,"P10, Inc.",1.42B,-0.79%,978496,296.45M,financials
+BLX,"Banco Latinoamericano de Comercio Exterior, S. A.",1.40B,-0.08%,51244,279.78M,financials
+BUSE,First Busey Corporation,1.40B,-2.08%,188905,453.70M,financials
+CET,Central Securities Corporation,1.39B,0.19%,13730,23.70M,financials
+WT,"WisdomTree, Inc.",1.38B,-0.41%,1020583,427.74M,financials
+DCOM,"Dime Community Bancshares, Inc.",1.37B,0.58%,163823,277.99M,financials
+HOPE,"Hope Bancorp, Inc.",1.37B,-0.44%,472779,457.65M,financials
+BHLB,"Berkshire Hills Bancorp, Inc.",1.36B,-0.68%,174333,376.00M,financials
+MFIC,MidCap Financial Investment Corporation,1.36B,0.28%,229579,291.58M,financials
+LX,LexinFintech Holdings Ltd.,1.35B,-4.98%,3454768,2.00B,financials
+CCB,Coastal Financial Corporation,1.34B,0.75%,45671,284.12M,financials
+WABC,Westamerica Bancorporation,1.33B,0.32%,77982,293.25M,financials
+BY,"Byline Bancorp, Inc.",1.31B,-0.44%,63280,379.86M,financials
+VRTS,"Virtus Investment Partners, Inc.",1.31B,1.54%,38030,906.95M,financials
+QCRH,"QCR Holdings, Inc.",1.31B,-0.41%,39832,330.22M,financials
+RBCAA,"Republic Bancorp, Inc.",1.30B,-0.27%,11358,330.43M,financials
+OCSL,Oaktree Specialty Lending Corporation,1.30B,0.64%,502292,370.33M,financials
+NMFC,New Mountain Finance Corporation,1.29B,0.42%,208553,373.51M,financials
+OBK,"Origin Bancorp, Inc.",1.25B,-1.45%,113483,348.30M,financials
+HCI,"HCI Group, Inc.",1.25B,-1.40%,52365,750.85M,financials
+EIG,"Employers Holdings, Inc.",1.21B,-0.35%,115590,889.80M,financials
+GABC,"German American Bancorp, Inc.",1.20B,-0.49%,57560,250.48M,financials
+FSUN,FirstSun Capital Bancorp,1.19B,0.07%,46360,359.15M,financials
+FBMS,"The First Bancshares, Inc.",1.19B,0.11%,108628,280.24M,financials
+IGIC,International General Insurance Holdings Ltd.,1.19B,0.30%,46666,506.16M,financials
+CSWC,Capital Southwest Corporation,1.19B,0.64%,463493,198.46M,financials
+PFBC,Preferred Bank,1.19B,-1.54%,53983,274.09M,financials
+ECPG,"Encore Capital Group, Inc.",1.18B,0.50%,201264,1.33B,financials
+BCSF,"Bain Capital Specialty Finance, Inc.",1.18B,0.71%,179540,294.26M,financials
+SAFT,"Safety Insurance Group, Inc.",1.16B,-1.04%,20963,1.09B,financials
+PEBO,Peoples Bancorp Inc.,1.14B,-0.34%,87954,423.28M,financials
+OPFI,OppFi Inc.,1.13B,0.61%,1662523,260.66M,financials
+AMAL,Amalgamated Financial Corp.,1.13B,0.99%,267684,304.29M,financials
+SII,Sprott Inc.,1.09B,-2.23%,91010,194.38M,financials
+BRKL,"Brookline Bancorp, Inc.",1.09B,-1.14%,239340,333.56M,financials
+BBDC,"Barings BDC, Inc.",1.08B,-0.68%,566193,291.39M,financials
+OCFC,OceanFirst Financial Corp.,1.07B,1.00%,171398,375.23M,financials
+BOW,Bowhead Specialty Holdings Inc.,1.05B,-2.38%,91147,389.14M,financials
+PFC,Premier Financial Corp.,1.05B,-0.07%,104817,249.70M,financials
+SLQT,"SelectQuote, Inc.",1.03B,1.52%,2236707,1.46B,financials
+CNOB,"ConnectOne Bancorp, Inc.",1.03B,-0.44%,108800,250.27M,financials
+BFC,Bank First Corporation,1.02B,-1.18%,7050,158.25M,financials
+CTBI,"Community Trust Bancorp, Inc.",1.00B,-0.32%,27586,237.61M,financials
+AMTB,Amerant Bancorp Inc.,1.00B,0.59%,117680,273.79M,financials
+TMP,Tompkins Financial Corporation,999.11M,-1.48%,20496,292.62M,financials
+PFLT,PennantPark Floating Rate Capital Ltd.,984.23M,-0.53%,2675609,215.39M,financials
+BRDG,Bridge Investment Group Holdings Inc.,968.67M,3.49%,106497,404.93M,financials
+SLRC,SLR Investment Corp.,960.16M,1.21%,157553,236.64M,financials
+BHRB,Burke & Herbert Financial Services Corp.,959.37M,-0.54%,22224,237.73M,financials
+NCDL,Nuveen Churchill Direct Lending Corp.,959.28M,0.23%,257436,-,financials
+AAMI,Acadian Asset Management Inc.,958.70M,0.23%,110600,505.60M,financials
+SBSI,"Southside Bancshares, Inc.",950.26M,-1.17%,68683,254.51M,financials
+AMSF,"AMERISAFE, Inc.",942.49M,-0.91%,34681,315.18M,financials
+MTAL,MAC Copper Limited,935.95M,0.35%,223807,322.58M,financials
+TRIN,Trinity Capital Inc.,933.66M,0.57%,352075,205.16M,financials
+PRAA,"PRA Group, Inc.",933.23M,0.77%,117647,1.04B,financials
+FMBH,"First Mid Bancshares, Inc.",923.10M,0.18%,39946,319.38M,financials
+UVSP,Univest Financial Corporation,912.24M,0.58%,121963,293.29M,financials
+CGBD,"Carlyle Secured Lending, Inc.",900.02M,1.26%,228170,238.92M,financials
+ATLC,Atlanticus Holdings Corporation,881.68M,0.59%,26821,374.09M,financials
+NBN,Northeast Bank,875.61M,-1.17%,41057,172.13M,financials
+OSBC,"Old Second Bancorp, Inc.",843.25M,-0.32%,96962,272.70M,financials
+AC,"Associated Capital Group, Inc.",830.86M,-1.80%,10944,13.18M,financials
+HFWA,Heritage Financial Corporation,824.28M,-0.90%,94443,210.56M,financials
+NBBK,"NB Bancorp, Inc.",823.37M,-0.16%,173170,146.99M,financials
+WRLD,World Acceptance Corporation,821.25M,1.44%,31313,558.62M,financials
+BFST,"Business First Bancshares, Inc.",810.92M,-0.22%,56668,260.70M,financials
+TCPC,BlackRock TCP Capital Corp.,805.41M,1.29%,561587,249.04M,financials
+CFB,"CrossFirst Bankshares, Inc.",804.92M,-2.33%,219055,250.66M,financials
+CFFN,"Capitol Federal Financial, Inc.",802.36M,-0.32%,454950,181.72M,financials
+MCBS,"MetroCity Bankshares, Inc.",800.44M,-0.10%,13220,140.69M,financials
+CPF,Central Pacific Financial Corp.,800.03M,-,87098,240.63M,financials
+HBT,"HBT Financial, Inc.",796.87M,0.44%,49400,221.39M,financials
+FUFU,BitFuFu Inc.,794.96M,-2.40%,121068,452.74M,financials
+FDUS,Fidus Investment Corporation,792.59M,1.21%,124575,145.01M,financials
+MBWM,Mercantile Bank Corporation,784.98M,-1.34%,60112,224.08M,financials
+TYG,Tortoise Energy Infrastructure Corporation,783.56M,1.22%,81973,13.68M,financials
+GHLD,Guild Holdings Company,780.38M,2.94%,2928,829.86M,financials
+EGBN,"Eagle Bancorp, Inc.",774.68M,0.87%,130964,242.06M,financials
+EZPW,"EZCORP, Inc.",771.89M,-2.29%,394647,1.18B,financials
+FCBC,"First Community Bankshares, Inc.",760.35M,-5.79%,35563,162.26M,financials
+NOAH,Noah Holdings Limited,759.34M,-1.79%,178203,391.84M,financials
+EQBK,"Equity Bancshares, Inc.",755.33M,-0.25%,23431,220.31M,financials
+CAC,Camden National Corporation,752.31M,-0.34%,47309,177.40M,financials
+HBNC,"Horizon Bancorp, Inc.",752.02M,-0.75%,76381,183.72M,financials
+PRA,ProAssurance Corporation,740.74M,-0.69%,358366,1.16B,financials
+CCAP,"Crescent Capital BDC, Inc.",739.19M,-0.10%,87945,200.90M,financials
+IBCP,Independent Bank Corporation,733.65M,-1.76%,70046,218.14M,financials
+HIPO,Hippo Holdings Inc.,733.47M,-2.59%,74780,334.70M,financials
+TIPT,Tiptree Inc.,729.26M,-0.81%,41990,1.99B,financials
+HAFC,Hanmi Financial Corporation,728.69M,-0.37%,90123,229.94M,financials
+ABL,"Abacus Life, Inc.",720.16M,-1.29%,82894,102.41M,financials
+VINP,Vinci Partners Investments Ltd.,701.85M,2.66%,124528,88.22M,financials
+GSBC,"Great Southern Bancorp, Inc.",700.25M,-0.32%,16961,216.99M,financials
+MCB,Metropolitan Bank Holding Corp.,693.02M,-1.34%,33318,270.66M,financials
+AACT,Ares Acquisition Corporation II,690.31M,-0.05%,10273,-,financials
+LPRO,Open Lending Corporation,682.68M,-0.17%,219240,95.89M,financials
+SMBC,"Southern Missouri Bancorp, Inc.",677.53M,-0.69%,14736,166.91M,financials
+OPY,Oppenheimer Holdings Inc.,676.81M,2.62%,22017,1.34B,financials
+UFCS,"United Fire Group, Inc.",671.57M,-1.01%,221235,1.25B,financials
+BITF,Bitfarms Ltd.,667.06M,1.43%,23491961,182.96M,financials
+MOFG,"MidWestOne Financial Group, Inc.",666.33M,-1.32%,140871,60.51M,financials
+FSBC,Five Star Bancorp,666.22M,0.39%,27338,119.21M,financials
+ESQ,"Esquire Financial Holdings, Inc.",658.54M,-1.79%,54620,120.12M,financials
+HTBK,Heritage Commerce Corp,652.88M,0.57%,364415,170.26M,financials
+GLAD,Gladstone Capital Corporation,652.48M,2.89%,78421,95.36M,financials
+ORRF,"Orrstown Financial Services, Inc.",652.28M,-0.77%,157101,176.14M,financials
+CION,CION Investment Corporation,649.02M,1.67%,397454,254.54M,financials
+HTBI,"HomeTrust Bancshares, Inc.",646.14M,-0.40%,17700,193.44M,financials
+TRST,TrustCo Bank Corp NY,634.89M,-0.45%,61082,169.77M,financials
+AMRK,"A-Mark Precious Metals, Inc.",634.87M,-4.90%,308576,10.59B,financials
+WASH,"Washington Trust Bancorp, Inc.",630.07M,-,92243,98.25M,financials
+TREE,"LendingTree, Inc.",627.61M,1.71%,140551,773.05M,financials
+CCBG,"Capital City Bank Group, Inc.",626.78M,-0.54%,9541,230.88M,financials
+QD,Qudian Inc.,621.24M,10.07%,1035707,32.50M,financials
+THFF,First Financial Corporation,615.46M,-0.29%,29801,201.59M,financials
+VEL,"Velocity Financial, Inc.",614.61M,-0.11%,12875,161.83M,financials
+SMBK,"SmartFinancial, Inc.",603.23M,-0.89%,34327,166.35M,financials
+PGC,Peapack-Gladstone Financial Corporation,602.94M,-1.71%,68174,220.63M,financials
+HIFS,Hingham Institution for Savings,600.72M,-0.68%,7036,65.53M,financials
+ACIC,American Coastal Insurance Corporation,595.33M,2.07%,117465,290.78M,financials
+CRD.A,Crawford & Company,588.96M,0.75%,36985,1.24B,financials
+SPFI,"South Plains Financial, Inc.",584.18M,-0.42%,26918,190.87M,financials
+CRD.B,Crawford & Company,580.29M,1.63%,8108,1.24B,financials
+FISI,"Financial Institutions, Inc.",580.02M,1.55%,152434,110.76M,financials
+UVE,"Universal Insurance Holdings, Inc.",577.60M,0.49%,116397,1.51B,financials
+YRD,Yiren Digital Ltd.,574.64M,0.92%,196812,802.34M,financials
+MPB,"Mid Penn Bancorp, Inc.",572.42M,0.34%,46455,173.42M,financials
+AMBC,"Ambac Financial Group, Inc.",553.19M,-0.09%,244487,398.00M,financials
+INV,"Innventure, Inc.",548.99M,-0.45%,24658,988.00K,financials
+SHBI,"Shore Bancshares, Inc.",547.98M,-0.36%,103986,196.96M,financials
+CCNE,CNB Financial Corporation,543.57M,-0.65%,41196,217.36M,financials
+ALRS,Alerus Financial Corporation,542.89M,-0.28%,36809,203.84M,financials
+LDI,"loanDepot, Inc.",539.55M,2.48%,625043,1.01B,financials
+FMNB,Farmers National Banc Corp.,538.23M,0.07%,67604,162.12M,financials
+EBTC,"Enterprise Bancorp, Inc.",528.13M,0.07%,17933,168.76M,financials
+CBNK,"Capital Bancorp, Inc.",527.69M,-0.65%,22365,168.05M,financials
+BCAL,California BanCorp.,527.55M,-0.79%,94443,106.05M,financials
+PFIS,Peoples Financial Services Corp.,524.31M,1.18%,13509,115.19M,financials
+TCBX,"Third Coast Bancshares, Inc.",523.94M,0.55%,43934,165.68M,financials
+BZAI,"Blaize Holdings, Inc.",523.18M,28.75%,4179595,1.97M,financials
+DGICA,Donegal Group Inc.,515.55M,-0.72%,45195,979.12M,financials
+PSBD,Palmer Square Capital BDC Inc.,515.49M,0.64%,13249,-,financials
+GAIN,Gladstone Investment Corporation,514.62M,0.94%,129502,89.18M,financials
+GDOT,Green Dot Corporation,511.51M,1.06%,988450,1.63B,financials
+DGICB,Donegal Group Inc.,508.81M,-2.98%,115,979.12M,financials
+NFBK,"Northfield Bancorp, Inc. (Staten Island, NY)",507.12M,-,69188,127.03M,financials
+FFIC,Flushing Financial Corporation,504.89M,0.74%,219490,115.17M,financials
+BHB,Bar Harbor Bankshares,501.64M,-0.30%,30090,148.79M,financials
+NPB,"Northpointe Bancshares, Inc.",497.49M,-,2706961,175.55M,financials
+HONE,"HarborOne Bancorp, Inc.",497.42M,-0.91%,172708,164.29M,financials
+GBLI,"Global Indemnity Group, LLC",496.73M,0.80%,45,442.50M,financials
+WDH,Waterdrop Inc.,494.38M,5.93%,484150,391.24M,financials
+ALTI,"AlTi Global, Inc.",485.20M,5.79%,207930,246.97M,financials
+UNTY,"Unity Bancorp, Inc.",484.16M,0.54%,15475,103.13M,financials
+ASA,ASA Gold and Precious Metals Limited,482.99M,-3.02%,51694,2.14M,financials
+PNNT,PennantPark Investment Corporation,471.44M,0.42%,527167,143.69M,financials
+GLRE,"Greenlight Capital Re, Ltd.",470.94M,0.52%,60430,702.25M,financials
+GNTY,"Guaranty Bancshares, Inc.",470.29M,-0.60%,13614,120.82M,financials
+GCBC,"Greene County Bancorp, Inc.",466.54M,2.28%,10804,65.85M,financials
+NRIM,"Northrim BanCorp, Inc.",463.53M,-4.31%,30969,151.93M,financials
+BTBT,"Bit Digital, Inc.",460.71M,-0.95%,9826551,98.00M,financials
+ANSC,Agriculture & Natural Solutions Acquisition Corporation,455.40M,-0.09%,7010,-,financials
+AROW,Arrow Financial Corporation,451.56M,-0.63%,17035,134.63M,financials
+KRNY,Kearny Financial Corp.,448.91M,-0.97%,117892,148.07M,financials
+AAM,AA Mission Acquisition Corp.,446.78M,-0.10%,2023,-,financials
+EQV,EQV Ventures Acquisition Corp.,446.62M,0.10%,22197,-,financials
+VBNK,VersaBank,446.10M,-0.15%,37754,80.30M,financials
+HIVE,HIVE Digital Technologies Ltd.,439.83M,-0.35%,6206097,121.00M,financials
+GOCO,"GoHealth, Inc.",438.64M,6.27%,84503,686.46M,financials
+FBIZ,"First Business Financial Services, Inc.",437.55M,-1.63%,16532,144.63M,financials
+MFH,Mercurity Fintech Holding Inc.,436.08M,6.38%,62273,716.86K,financials
+FFWM,First Foundation Inc.,434.89M,0.96%,394362,96.07M,financials
+BSRR,Sierra Bancorp,430.50M,-0.65%,32231,146.76M,financials
+ITIC,Investors Title Company,428.69M,-1.83%,5695,258.30M,financials
+RWAY,Runway Growth Finance Corp.,428.37M,0.53%,184960,150.08M,financials
+NETD,Nabors Energy Transition Corp. II,417.85M,-0.09%,96609,-,financials
+MSBI,"Midland States Bancorp, Inc.",415.49M,-1.68%,94415,170.13M,financials
+CARE,"Carter Bankshares, Inc.",415.01M,0.56%,55558,140.87M,financials
+SCM,Stellus Capital Investment Corporation,414.52M,1.46%,234986,107.14M,financials
+XYF,X Financial,410.11M,2.25%,218841,763.52M,financials
+BWB,"Bridgewater Bancshares, Inc.",409.70M,0.81%,63476,106.04M,financials
+BSVN,Bank7 Corp.,405.38M,-0.07%,8151,97.45M,financials
+DHIL,"Diamond Hill Investment Group, Inc.",402.52M,0.61%,13665,145.80M,financials
+HBCP,"Home Bancorp, Inc.",400.37M,-0.74%,8121,130.22M,financials
+BMRC,Bank of Marin Bancorp,399.71M,1.67%,69382,67.98M,financials
+HRZN,Horizon Technology Finance Corporation,393.18M,1.44%,588558,104.55M,financials
+RRBI,"Red River Bancshares, Inc.",387.52M,-0.75%,3236,108.54M,financials
+CCIX,Churchill Capital Corp IX,384.96M,0.29%,2,-,financials
+FRBA,First Bank,381.53M,-0.13%,24192,128.68M,financials
+WALD,Waldencast plc,377.15M,-4.06%,46128,240.38M,financials
+WTBA,"West Bancorporation, Inc.",373.68M,-0.13%,12424,78.80M,financials
+USCB,"USCB Financial Holdings, Inc.",372.19M,-2.96%,5912,79.52M,financials
+GPAT,GP-Act III Acquisition Corp.,369.80M,-0.10%,3509,-,financials
+HRTG,"Heritage Insurance Holdings, Inc.",369.13M,3.09%,188539,793.69M,financials
+MBI,MBIA Inc.,367.42M,0.42%,252297,-13.00M,financials
+ALF,Centurion Acquisition Corp.,365.84M,-0.10%,753,-,financials
+MBAV,M3-Brigade Acquisition V Corp.,365.13M,0.10%,328,-,financials
+SAR,Saratoga Investment Corp.,364.25M,0.36%,128263,154.79M,financials
+RM,Regional Management Corp.,362.46M,0.86%,29024,569.59M,financials
+CWBC,Community West Bancshares,361.66M,0.58%,22088,105.70M,financials
+CCIR,Cohen Circle Acquisition Corp. I,360.15M,1.82%,254290,-,financials
+FMAO,"Farmers & Merchants Bancorp, Inc.",355.37M,-0.68%,10508,101.19M,financials
+ACNB,ACNB Corporation,355.24M,1.10%,12998,111.10M,financials
+KFII,K&F Growth Acquisition Corp. II,341.96M,0.05%,17089,-,financials
+NEWT,"NewtekOne, Inc.",339.60M,1.18%,189131,316.41M,financials
+GIG,GigCapital7 Corp.,335.50M,0.10%,52,-,financials
+CIVB,"Civista Bancshares, Inc.",332.54M,-1.58%,34673,149.09M,financials
+CZNC,Citizens & Northern Corporation,330.28M,-0.65%,31971,106.13M,financials
+EHTH,"eHealth, Inc.",330.12M,6.60%,498427,464.89M,financials
+PMTS,CPI Card Group Inc.,324.52M,-0.34%,9198,458.38M,financials
+VALU,"Value Line, Inc.",323.59M,-0.26%,6033,35.86M,financials
+HIT,"Health In Tech, Inc.",322.79M,0.51%,2914930,19.80M,financials
+BRBS,"Blue Ridge Bankshares, Inc.",322.05M,-,234897,97.33M,financials
+SSBK,"Southern States Bancshares, Inc.",321.90M,-1.45%,5749,94.14M,financials
+HYAC,Haymaker Acquisition Corp. 4,320.89M,-,4115,-,financials
+VACH,Voyager Acquisition Corp.,320.68M,-0.43%,1,-,financials
+TPVG,TriplePoint Venture Growth BDC Corp.,314.79M,1.03%,185659,115.27M,financials
+BEAG,Bold Eagle Acquisition Corp.,313.81M,-,2155,-,financials
+RBB,RBB Bancorp,313.47M,0.40%,42050,104.84M,financials
+CUB,Lionheart Holdings,311.57M,-,100604,-,financials
+SIMA,SIM Acquisition Corp. I,310.04M,0.10%,100061,-,financials
+BCML,BayCom Corp,309.29M,-0.64%,10273,96.25M,financials
+CZFS,"Citizens Financial Services, Inc.",308.90M,2.85%,14256,99.27M,financials
+FLIC,The First of Long Island Corporation,308.20M,-1.09%,88226,84.93M,financials
+SNFCA,Security National Financial Corporation,306.85M,0.61%,31109,330.16M,financials
+CBAN,"Colony Bankcorp, Inc.",306.78M,0.52%,55247,112.40M,financials
+DRDB,Roman DBDR Acquisition Corp. II,304.52M,-,4916,-,financials
+OBT,"Orange County Bancorp, Inc.",302.82M,0.26%,6277,100.03M,financials
+PDLB,"Ponce Financial Group, Inc.",302.76M,-,35904,82.36M,financials
+FSBW,"FS Bancorp, Inc.",301.78M,-,14438,139.15M,financials
+GHI,Greystone Housing Impact Investors LP,300.45M,-0.23%,24636,34.31M,financials
+NODK,"NI Holdings, Inc.",300.44M,0.62%,5466,391.66M,financials
+PBFS,"Pioneer Bancorp, Inc.",299.70M,-1.00%,26762,79.73M,financials
+ALDF,Aldel Financial II Inc.,298.68M,-,2620,-,financials
+POLE,Andretti Acquisition Corp. II,297.17M,-,4034,-,financials
+VCIC,Vine Hill Capital Investment Corp.,296.56M,2.01%,4579,-,financials
+JACS,Jackson Acquisition Company II,296.20M,-0.10%,171625,-,financials
+COFS,"ChoiceOne Financial Services, Inc.",291.65M,-0.70%,56449,91.81M,financials
+GRAF,Graf Global Corp.,291.53M,-0.10%,4145,-,financials
+LPAA,Launch One Acquisition Corp.,291.24M,0.10%,661,-,financials
+SFST,"Southern First Bancshares, Inc.",291.14M,-1.35%,10847,93.24M,financials
+GSRT,GSR III Acquisition Corp.,290.56M,0.49%,211,-,financials
+HOND,HCM II Acquisition Corp.,290.40M,-,1300,-,financials
+PCB,PCB Bancorp,289.39M,-0.93%,8274,96.31M,financials
+LPBB,Launch Two Acquisition Corp.,288.08M,-,2912,-,financials
+FNLC,"The First Bancorp, Inc.",286.92M,0.08%,13478,79.74M,financials
+INBK,First Internet Bancorp,284.74M,-1.11%,11254,117.65M,financials
+MLAC,Mountain Lake Acquisition Corp.,282.48M,-0.20%,160,-,financials
+ONIT,Onity Group Inc.,280.59M,-0.92%,54942,976.00M,financials
+JMSB,"John Marshall Bancorp, Inc.",279.75M,-0.96%,6031,53.69M,financials
+LIEN,"Chicago Atlantic BDC, Inc.",279.09M,1.24%,2887,12.68M,financials
+LNKB,"LINKBANCORP, Inc.",278.79M,0.67%,41952,108.50M,financials
+NECB,"Northeast Community Bancorp, Inc.",277.93M,-1.81%,60887,105.84M,financials
+FRST,Primis Financial Corp.,273.43M,-,25104,107.70M,financials
+OPRT,Oportun Financial Corporation,272.34M,18.28%,1729719,763.60M,financials
+CFFI,C&F Financial Corporation,271.08M,-1.43%,3794,114.06M,financials
+WSBF,"Waterstone Financial, Inc.",269.52M,2.23%,63166,135.64M,financials
+LLY,Eli Lilly and Company,760.21B,-3.16%,2627936,45.04B,healthcare
+UNH,UnitedHealth Group Incorporated,481.78B,-1.44%,1960922,400.28B,healthcare
+JNJ,Johnson & Johnson,375.95B,-0.70%,6374257,88.82B,healthcare
+NVO,Novo Nordisk A/S,348.50B,-1.22%,9860416,40.31B,healthcare
+ABBV,AbbVie Inc.,340.48B,-0.30%,3973852,56.33B,healthcare
+AZN,AstraZeneca PLC,228.92B,-1.17%,5192073,54.07B,healthcare
+ABT,Abbott Laboratories,226.54B,-0.90%,3719680,41.95B,healthcare
+ISRG,"Intuitive Surgical, Inc.",212.41B,0.70%,1172775,8.35B,healthcare
+MRK,"Merck & Co., Inc.",209.99B,-1.67%,21457625,64.17B,healthcare
+NVS,Novartis AG,209.79B,-2.12%,1267793,51.72B,healthcare
+TMO,Thermo Fisher Scientific Inc.,203.43B,-0.15%,1511339,42.88B,healthcare
+AMGN,Amgen Inc.,156.41B,-1.96%,2161239,33.42B,healthcare
+BSX,Boston Scientific Corporation,156.39B,-0.03%,2970587,16.75B,healthcare
+DHR,Danaher Corporation,148.35B,1.33%,4265379,23.88B,healthcare
+SYK,Stryker Corporation,146.98B,-0.82%,1267645,22.60B,healthcare
+PFE,Pfizer Inc.,144.68B,-0.43%,32681900,63.63B,healthcare
+SNY,Sanofi,136.55B,0.94%,1288339,45.85B,healthcare
+GILD,"Gilead Sciences, Inc.",129.71B,-1.77%,6302156,28.75B,healthcare
+MDT,Medtronic plc,119.01B,0.66%,10694601,33.00B,healthcare
+VRTX,Vertex Pharmaceuticals Incorporated,117.87B,-0.77%,881205,11.02B,healthcare
+BMY,Bristol-Myers Squibb Company,109.38B,-3.70%,10636425,48.30B,healthcare
+ELV,"Elevance Health, Inc.",90.28B,-0.60%,963263,176.81B,healthcare
+CVS,CVS Health Corporation,83.00B,-0.81%,8900698,370.66B,healthcare
+CI,The Cigna Group,81.31B,-2.50%,1506083,247.12B,healthcare
+HCA,"HCA Healthcare, Inc.",78.53B,-1.77%,1190695,70.60B,healthcare
+MCK,McKesson Corporation,74.41B,-1.46%,497254,344.58B,healthcare
+GSK,GSK plc,73.85B,-1.04%,4266797,39.28B,healthcare
+REGN,"Regeneron Pharmaceuticals, Inc.",72.09B,-0.10%,596873,14.20B,healthcare
+ZTS,Zoetis Inc.,70.54B,-4.49%,7612519,9.26B,healthcare
+BDX,"Becton, Dickinson and Company",64.55B,-0.09%,1131385,20.64B,healthcare
+COR,"Cencora, Inc.",47.05B,-0.78%,844160,303.19B,healthcare
+EW,Edwards Lifesciences Corporation,44.94B,0.25%,3147682,5.44B,healthcare
+ALC,Alcon Inc.,44.77B,-0.21%,1710914,9.76B,healthcare
+TAK,Takeda Pharmaceutical Company Limited,43.89B,-0.59%,867606,29.12B,healthcare
+HLN,Haleon plc,43.88B,-2.41%,5836820,15.07B,healthcare
+GEHC,GE HealthCare Technologies Inc.,42.17B,-1.36%,3365716,19.67B,healthcare
+ARGX,argenx SE,38.79B,-1.83%,266791,1.91B,healthcare
+A,"Agilent Technologies, Inc.",38.42B,-1.30%,1018206,6.51B,healthcare
+VEEV,Veeva Systems Inc.,37.99B,-0.06%,853305,2.66B,healthcare
+IDXX,"IDEXX Laboratories, Inc.",36.40B,-3.31%,553503,3.90B,healthcare
+DXCM,"DexCom, Inc.",34.80B,5.92%,7554280,4.03B,healthcare
+RMD,ResMed Inc.,34.22B,-2.71%,1018811,4.93B,healthcare
+IQV,IQVIA Holdings Inc.,34.06B,-1.33%,1527451,15.41B,healthcare
+ALNY,"Alnylam Pharmaceuticals, Inc.",33.20B,-3.19%,728306,2.25B,healthcare
+HUM,Humana Inc.,30.62B,0.38%,2378654,117.76B,healthcare
+CAH,"Cardinal Health, Inc.",30.49B,-0.45%,1606162,222.28B,healthcare
+BNTX,BioNTech SE,28.73B,-2.40%,651286,3.39B,healthcare
+CNC,Centene Corporation,28.20B,0.09%,3407479,147.29B,healthcare
+MTD,Mettler-Toledo International Inc.,26.60B,-1.95%,120954,3.87B,healthcare
+PHG,Koninklijke Philips N.V.,26.51B,-1.47%,867344,20.12B,healthcare
+ONC,"BeiGene, Ltd.",24.63B,2.38%,474675,3.35B,healthcare
+NTRA,"Natera, Inc.",22.89B,1.56%,1565647,1.53B,healthcare
+WAT,Waters Corporation,21.95B,-2.47%,471598,2.96B,healthcare
+STE,STERIS plc,21.55B,0.05%,298464,5.40B,healthcare
+LH,Labcorp Holdings Inc.,20.56B,0.66%,565887,13.01B,healthcare
+BIIB,Biogen Inc.,20.10B,-0.81%,1635834,9.68B,healthcare
+ZBH,"Zimmer Biomet Holdings, Inc.",20.01B,0.61%,1974540,7.68B,healthcare
+PODD,Insulet Corporation,19.68B,-0.55%,449081,1.98B,healthcare
+DGX,Quest Diagnostics Incorporated,18.73B,0.03%,1327120,9.87B,healthcare
+RPRX,Royalty Pharma plc,18.65B,-0.31%,4025136,2.26B,healthcare
+TEVA,Teva Pharmaceutical Industries Limited,18.42B,-2.29%,11870182,16.54B,healthcare
+COO,"The Cooper Companies, Inc.",17.58B,-5.96%,2994872,3.90B,healthcare
+UTHR,United Therapeutics Corporation,16.54B,0.04%,201029,2.76B,healthcare
+ILMN,"Illumina, Inc.",15.88B,-1.51%,3106963,4.37B,healthcare
+SMMT,Summit Therapeutics Inc.,15.76B,-2.06%,2333931,-,healthcare
+BAX,Baxter International Inc.,15.74B,0.65%,3855412,15.06B,healthcare
+WST,"West Pharmaceutical Services, Inc.",15.55B,7.84%,5011783,2.89B,healthcare
+ALGN,"Align Technology, Inc.",15.44B,0.92%,786959,4.00B,healthcare
+ICLR,ICON Public Limited Company,15.37B,1.95%,1631237,8.31B,healthcare
+MOH,"Molina Healthcare, Inc.",15.11B,0.59%,626283,39.16B,healthcare
+DOCS,"Doximity, Inc.",14.46B,0.10%,2885374,550.17M,healthcare
+HOLX,"Hologic, Inc.",14.19B,-0.60%,1966089,4.04B,healthcare
+INSM,Insmed Incorporated,14.19B,0.81%,1107856,342.96M,healthcare
+TEM,"Tempus AI, Inc.",14.08B,6.79%,24855790,640.44M,healthcare
+FMS,Fresenius Medical Care AG,13.73B,-3.34%,348953,21.46B,healthcare
+RVTY,"Revvity, Inc.",13.66B,-0.55%,793480,2.76B,healthcare
+INCY,Incyte Corporation,13.63B,0.59%,1530099,4.24B,healthcare
+ITCI,"Intra-Cellular Therapies, Inc.",13.58B,-0.19%,1372571,613.73M,healthcare
+GMAB,Genmab A/S,13.46B,1.82%,1197878,2.99B,healthcare
+VTRS,Viatris Inc.,12.89B,-,9299858,15.05B,healthcare
+SOLV,Solventum Corporation,12.83B,-0.09%,1060979,8.22B,healthcare
+MRNA,"Moderna, Inc.",12.70B,3.35%,25131466,3.24B,healthcare
+THC,Tenet Healthcare Corporation,12.68B,-0.19%,1782042,20.67B,healthcare
+DVA,DaVita Inc.,12.59B,-11.09%,5099069,12.82B,healthcare
+BMRN,BioMarin Pharmaceutical Inc.,12.36B,0.67%,985927,2.75B,healthcare
+AVTR,"Avantor, Inc.",12.17B,-1.27%,2502394,6.78B,healthcare
+UHS,"Universal Health Services, Inc.",11.98B,-0.69%,392294,15.42B,healthcare
+RDY,Dr. Reddy's Laboratories Limited,11.50B,-2.79%,1802042,3.64B,healthcare
+NBIX,"Neurocrine Biosciences, Inc.",11.47B,-1.58%,1349342,2.36B,healthcare
+GMED,"Globus Medical, Inc.",11.43B,-0.24%,671661,2.48B,healthcare
+SNN,Smith & Nephew plc,11.28B,-0.04%,627300,5.64B,healthcare
+PCVX,"Vaxcyte, Inc.",10.47B,0.19%,841767,-,healthcare
+TECH,Bio-Techne Corporation,10.42B,-1.24%,1092571,1.20B,healthcare
+MEDP,"Medpace Holdings, Inc.",10.36B,-0.65%,278414,2.11B,healthcare
+SRPT,"Sarepta Therapeutics, Inc.",10.31B,-1.38%,610771,1.64B,healthcare
+PEN,"Penumbra, Inc.",10.31B,-1.55%,400890,1.16B,healthcare
+EHC,Encompass Health Corporation,10.16B,0.72%,588630,5.37B,healthcare
+EXEL,"Exelixis, Inc.",9.80B,1.48%,2757058,2.17B,healthcare
+HQY,"HealthEquity, Inc.",9.77B,-1.10%,455842,1.15B,healthcare
+MASI,Masimo Corporation,9.71B,0.96%,403562,2.04B,healthcare
+ATR,"AptarGroup, Inc.",9.63B,1.41%,512842,3.58B,healthcare
+HSIC,"Henry Schein, Inc.",9.48B,-2.09%,1404406,12.50B,healthcare
+EXAS,Exact Sciences Corporation,9.13B,-2.53%,2246678,2.69B,healthcare
+ASND,Ascendis Pharma A/S,8.62B,1.12%,430650,376.48M,healthcare
+QGEN,Qiagen N.V.,8.62B,-0.47%,1358294,1.98B,healthcare
+GKOS,Glaukos Corporation,8.44B,4.66%,747249,360.35M,healthcare
+WBA,"Walgreens Boots Alliance, Inc.",8.38B,-0.51%,12187317,150.41B,healthcare
+CHE,Chemed Corporation,8.26B,-1.25%,41026,2.38B,healthcare
+RGEN,Repligen Corporation,8.23B,0.51%,399506,633.51M,healthcare
+JAZZ,Jazz Pharmaceuticals plc,8.10B,-2.09%,779342,3.99B,healthcare
+BIO.B,"Bio-Rad Laboratories, Inc.",7.94B,-2.29%,42,2.57B,healthcare
+WAY,Waystar Holding Corp.,7.80B,1.45%,1790178,906.14M,healthcare
+TFX,Teleflex Incorporated,7.78B,-0.11%,518347,3.03B,healthcare
+CRL,"Charles River Laboratories International, Inc.",7.77B,-0.77%,841026,4.06B,healthcare
+BIO,"Bio-Rad Laboratories, Inc.",7.76B,-9.53%,1065491,2.57B,healthcare
+CORT,Corcept Therapeutics Incorporated,7.62B,-1.21%,806375,628.56M,healthcare
+BRKR,Bruker Corporation,7.59B,-2.17%,2044190,3.37B,healthcare
+ROIV,Roivant Sciences Ltd.,7.54B,1.05%,3086719,122.59M,healthcare
+RVMD,"Revolution Medicines, Inc.",7.52B,-1.57%,1436077,742.00K,healthcare
+HALO,"Halozyme Therapeutics, Inc.",7.42B,-0.55%,736512,947.36M,healthcare
+MDGL,"Madrigal Pharmaceuticals, Inc.",7.35B,-4.13%,362319,76.81M,healthcare
+ENSG,"The Ensign Group, Inc.",7.30B,-1.20%,416089,4.26B,healthcare
+LEGN,Legend Biotech Corporation,6.68B,0.08%,785458,520.18M,healthcare
+BBIO,"BridgeBio Pharma, Inc.",6.60B,10.58%,3369146,217.77M,healthcare
+AXSM,"Axsome Therapeutics, Inc.",6.36B,-0.40%,1036238,338.46M,healthcare
+MMSI,"Merit Medical Systems, Inc.",6.30B,-0.20%,260312,1.33B,healthcare
+BPMC,Blueprint Medicines Corporation,6.00B,-1.31%,1242465,508.82M,healthcare
+GRFS,"Grifols, S.A.",5.98B,-2.01%,377038,7.81B,healthcare
+GH,"Guardant Health, Inc.",5.95B,2.43%,1999383,692.26M,healthcare
+TLX,Telix Pharmaceuticals Limited,5.86B,-0.58%,24036,430.80M,healthcare
+ALKS,Alkermes plc,5.84B,-0.31%,2547405,1.56B,healthcare
+BLCO,Bausch + Lomb Corporation,5.78B,-1.38%,341072,4.68B,healthcare
+ELAN,Elanco Animal Health Incorporated,5.56B,-3.52%,6988006,4.45B,healthcare
+LNTH,"Lantheus Holdings, Inc.",5.56B,-2.46%,717279,1.50B,healthcare
+NUVL,"Nuvalent, Inc.",5.54B,-3.73%,488926,-,healthcare
+INSP,"Inspire Medical Systems, Inc.",5.51B,-0.82%,679146,802.80M,healthcare
+CYTK,"Cytokinetics, Incorporated",5.45B,10.91%,4819928,3.22M,healthcare
+OPCH,"Option Care Health, Inc.",5.35B,-1.07%,1052849,4.78B,healthcare
+STVN,Stevanato Group S.p.A.,5.33B,2.46%,550561,1.22B,healthcare
+VRNA,Verona Pharma plc,5.25B,4.12%,1872587,5.62M,healthcare
+IONS,"Ionis Pharmaceuticals, Inc.",4.90B,2.27%,1421485,803.07M,healthcare
+ITGR,Integer Holdings Corporation,4.73B,1.68%,201506,1.71B,healthcare
+NARI,"Inari Medical, Inc.",4.69B,-,1003313,574.50M,healthcare
+RDNT,"RadNet, Inc.",4.54B,-1.90%,343217,1.77B,healthcare
+TGTX,"TG Therapeutics, Inc.",4.41B,-0.07%,1136356,264.79M,healthcare
+KRYS,"Krystal Biotech, Inc.",4.41B,-1.61%,125420,241.52M,healthcare
+SWTX,"SpringWorks Therapeutics, Inc.",4.27B,-1.98%,2729370,135.49M,healthcare
+CRSP,CRISPR Therapeutics AG,4.26B,14.33%,7724891,37.31M,healthcare
+PBH,Prestige Consumer Healthcare Inc.,4.26B,0.37%,276586,1.12B,healthcare
+BHVN,Biohaven Ltd.,4.19B,-0.86%,480365,-,healthcare
+RXRX,"Recursion Pharmaceuticals, Inc.",4.15B,23.88%,81429911,65.18M,healthcare
+PTCT,"PTC Therapeutics, Inc.",4.00B,4.33%,725436,900.66M,healthcare
+OGN,Organon & Co.,3.94B,-6.37%,4395611,6.40B,healthcare
+ICUI,"ICU Medical, Inc.",3.92B,1.16%,83227,2.34B,healthcare
+RARE,Ultragenyx Pharmaceutical Inc.,3.92B,-2.37%,1179760,560.23M,healthcare
+ALVO,Alvotech,3.92B,1.64%,119240,393.92M,healthcare
+RNA,"Avidity Biosciences, Inc.",3.85B,-2.15%,1190232,10.12M,healthcare
+AKRO,"Akero Therapeutics, Inc.",3.85B,2.62%,853085,-,healthcare
+BTSG,"BrightSpring Health Services, Inc.",3.84B,-0.14%,590098,10.59B,healthcare
+SHC,Sotera Health Company,3.82B,0.37%,493568,1.12B,healthcare
+ACHC,"Acadia Healthcare Company, Inc.",3.81B,-1.65%,716557,3.12B,healthcare
+ADMA,"ADMA Biologics, Inc.",3.76B,-1.12%,1468443,382.81M,healthcare
+NVST,Envista Holdings Corporation,3.72B,0.51%,957228,2.51B,healthcare
+PRCT,PROCEPT BioRobotics Corporation,3.66B,-2.40%,751652,199.84M,healthcare
+XRAY,DENTSPLY SIRONA Inc.,3.64B,-2.40%,2462030,3.90B,healthcare
+ACLX,"Arcellx, Inc.",3.53B,2.39%,393088,155.82M,healthcare
+IRTC,"iRhythm Technologies, Inc.",3.51B,-0.07%,217613,560.03M,healthcare
+RYTM,"Rhythm Pharmaceuticals, Inc.",3.48B,-1.51%,276668,112.53M,healthcare
+SRRK,Scholar Rock Holding Corporation,3.47B,-1.49%,464013,-,healthcare
+IMVT,"Immunovant, Inc.",3.45B,2.37%,1108987,-,healthcare
+APLS,"Apellis Pharmaceuticals, Inc.",3.41B,-0.22%,1238616,715.22M,healthcare
+VKTX,"Viking Therapeutics, Inc.",3.40B,3.32%,3184339,-,healthcare
+OSCR,"Oscar Health, Inc.",3.37B,3.06%,3230420,9.18B,healthcare
+PRGO,Perrigo Company plc,3.34B,-1.25%,893542,4.39B,healthcare
+ACAD,ACADIA Pharmaceuticals Inc.,3.33B,1.37%,1130957,929.24M,healthcare
+SGRY,"Surgery Partners, Inc.",3.27B,0.31%,805041,2.99B,healthcare
+CRNX,"Crinetics Pharmaceuticals, Inc.",3.27B,-0.14%,615776,1.04M,healthcare
+VCYT,"Veracyte, Inc.",3.19B,3.84%,818609,425.33M,healthcare
+ZLAB,Zai Lab Limited,3.16B,0.62%,547884,355.75M,healthcare
+MTSR,"Metsera, Inc.",3.15B,1.83%,294298,-,healthcare
+HAE,Haemonetics Corporation,3.13B,0.11%,1263742,1.37B,healthcare
+WRBY,Warby Parker Inc.,3.09B,-2.73%,806281,742.53M,healthcare
+DNLI,Denali Therapeutics Inc.,3.08B,0.28%,554514,-,healthcare
+LFST,"LifeStance Health Group, Inc.",3.05B,-0.25%,485435,1.21B,healthcare
+AMED,"Amedisys, Inc.",3.03B,-0.19%,105412,2.32B,healthcare
+PRVA,"Privia Health Group, Inc.",3.03B,1.49%,728809,1.72B,healthcare
+XENE,Xenon Pharmaceuticals Inc.,2.97B,-0.89%,407572,-,healthcare
+FOLD,"Amicus Therapeutics, Inc.",2.92B,1.35%,1936133,493.67M,healthcare
+CON,"Concentra Group Holdings Parent, Inc.",2.89B,-0.48%,518307,1.88B,healthcare
+TWST,Twist Bioscience Corporation,2.84B,1.54%,800173,330.19M,healthcare
+VCEL,Vericel Corporation,2.82B,0.49%,309233,226.84M,healthcare
+CPRX,"Catalyst Pharmaceuticals, Inc.",2.78B,0.04%,834481,460.48M,healthcare
+MRUS,Merus N.V.,2.75B,-0.25%,362699,35.93M,healthcare
+PDCO,"Patterson Companies, Inc.",2.74B,-0.03%,738296,6.55B,healthcare
+QDEL,QuidelOrtho Corporation,2.73B,-2.59%,1426711,2.78B,healthcare
+MLTX,MoonLake Immunotherapeutics,2.72B,-0.89%,231542,-,healthcare
+IBRX,"ImmunityBio, Inc.",2.64B,9.04%,9669219,7.33M,healthcare
+ALHC,"Alignment Healthcare, Inc.",2.62B,-1.37%,1135879,2.47B,healthcare
+LIVN,LivaNova PLC,2.59B,0.13%,253167,1.24B,healthcare
+BEAM,Beam Therapeutics Inc.,2.58B,13.25%,3370047,349.64M,healthcare
+ARWR,"Arrowhead Pharmaceuticals, Inc.",2.52B,4.40%,869007,2.50M,healthcare
+TDOC,"Teladoc Health, Inc.",2.47B,6.07%,20319284,2.59B,healthcare
+NVCR,NovoCure Limited,2.43B,3.55%,714787,577.74M,healthcare
+TMDX,"TransMedics Group, Inc.",2.42B,1.35%,1013574,401.09M,healthcare
+SEM,Select Medical Holdings Corporation,2.41B,-0.53%,492206,6.97B,healthcare
+EWTX,"Edgewise Therapeutics, Inc.",2.40B,-2.42%,1215387,-,healthcare
+MIRM,"Mirum Pharmaceuticals, Inc.",2.40B,-1.30%,386379,307.03M,healthcare
+AMRX,"Amneal Pharmaceuticals, Inc.",2.40B,-2.28%,438486,2.68B,healthcare
+KYMR,"Kymera Therapeutics, Inc.",2.39B,0.68%,457904,87.56M,healthcare
+HCM,HUTCHMED (China) Limited,2.35B,4.39%,77646,610.81M,healthcare
+PTGX,"Protagonist Therapeutics, Inc.",2.30B,-0.03%,351432,323.80M,healthcare
+MESO,Mesoblast Limited,2.30B,-2.88%,251485,5.90M,healthcare
+CERT,"Certara, Inc.",2.28B,-0.42%,2074054,372.80M,healthcare
+LGND,Ligand Pharmaceuticals Incorporated,2.27B,5.33%,115768,152.42M,healthcare
+BHC,Bausch Health Companies Inc.,2.27B,-3.45%,2935985,9.47B,healthcare
+CNTA,Centessa Pharmaceuticals plc,2.25B,-3.12%,1940866,6.85M,healthcare
+CLOV,"Clover Health Investments, Corp.",2.23B,-1.76%,2948574,2.12B,healthcare
+HRMY,"Harmony Biosciences Holdings, Inc.",2.22B,-0.24%,396790,681.88M,healthcare
+LMAT,"LeMaitre Vascular, Inc.",2.22B,1.71%,217948,213.03M,healthcare
+TNDM,"Tandem Diabetes Care, Inc.",2.20B,2.64%,957927,854.35M,healthcare
+CGON,"CG Oncology, Inc.",2.17B,0.07%,371885,684.00K,healthcare
+SUPN,"Supernus Pharmaceuticals, Inc.",2.16B,-1.06%,276118,651.97M,healthcare
+NEOG,Neogen Corporation,2.13B,-0.91%,1872700,913.83M,healthcare
+NAMS,NewAmsterdam Pharma Company N.V.,2.13B,2.63%,734873,33.59M,healthcare
+SLNO,"Soleno Therapeutics, Inc.",2.12B,-4.21%,513154,-,healthcare
+ARDT,"Ardent Health Partners, Inc.",2.11B,-1.86%,214030,5.71B,healthcare
+WGSWW,GeneDx Holdings Corp.,2.10B,4.35%,22370,267.23M,healthcare
+WGS,GeneDx Holdings Corp.,2.10B,-2.12%,1234417,267.23M,healthcare
+JANX,"Janux Therapeutics, Inc.",2.10B,-2.15%,1121296,13.05M,healthcare
+APGE,"Apogee Therapeutics, Inc.",2.08B,0.77%,262217,-,healthcare
+PACS,"PACS Group, Inc.",2.08B,-4.29%,505783,3.56B,healthcare
+AZTA,"Azenta, Inc.",2.08B,0.68%,403927,662.11M,healthcare
+ADUS,Addus HomeCare Corporation,2.03B,-1.97%,144106,1.13B,healthcare
+ATRC,"AtriCure, Inc.",2.00B,3.41%,572451,465.31M,healthcare
+TVTX,"Travere Therapeutics, Inc.",1.99B,-3.41%,1247622,203.45M,healthcare
+UFPT,"UFP Technologies, Inc.",1.98B,1.37%,64954,461.85M,healthcare
+CNMD,CONMED Corporation,1.95B,-1.90%,467875,1.31B,healthcare
+GDRX,"GoodRx Holdings, Inc.",1.94B,0.20%,585306,790.39M,healthcare
+TARS,"Tarsus Pharmaceuticals, Inc.",1.92B,-3.85%,276232,129.62M,healthcare
+ASTH,"Astrana Health, Inc.",1.91B,-0.61%,227764,1.72B,healthcare
+PGNY,"Progyny, Inc.",1.90B,1.87%,918667,1.14B,healthcare
+AGIO,"Agios Pharmaceuticals, Inc.",1.90B,-0.24%,667366,36.50M,healthcare
+BCRX,"BioCryst Pharmaceuticals, Inc.",1.87B,2.61%,5083981,412.58M,healthcare
+IART,Integra LifeSciences Holdings Corporation,1.87B,-0.33%,221823,1.56B,healthcare
+NEO,"NeoGenomics, Inc.",1.85B,3.67%,941133,644.12M,healthcare
+GRAL,"GRAIL, Inc.",1.85B,4.64%,3147998,117.67M,healthcare
+OMCL,"Omnicell, Inc.",1.83B,-1.53%,242687,1.11B,healthcare
+IRON,"Disc Medicine, Inc.",1.82B,-,182784,-,healthcare
+IDYA,"IDEAYA Biosciences, Inc.",1.82B,1.16%,1344106,7.00M,healthcare
+SDGR,"Schrödinger, Inc.",1.81B,1.72%,1583181,193.35M,healthcare
+PRAX,"Praxis Precision Medicines, Inc.",1.75B,4.74%,616328,1.61M,healthcare
+VERA,"Vera Therapeutics, Inc.",1.74B,-19.66%,6404309,-,healthcare
+PHR,"Phreesia, Inc.",1.73B,-0.57%,492773,405.14M,healthcare
+BLTE,"Belite Bio, Inc",1.73B,-1.01%,10002,-,healthcare
+IOVA,"Iovance Biotherapeutics, Inc.",1.70B,4.31%,8118413,90.86M,healthcare
+DVAX,Dynavax Technologies Corporation,1.69B,1.02%,843618,260.81M,healthcare
+GLPG,Galapagos NV,1.66B,-0.20%,282852,285.38M,healthcare
+WVE,Wave Life Sciences Ltd.,1.65B,0.09%,661607,53.61M,healthcare
+EVO,Evotec SE,1.62B,-0.22%,38267,866.67M,healthcare
+PINC,"Premier, Inc.",1.62B,-1.50%,716259,1.29B,healthcare
+NHC,National HealthCare Corporation,1.59B,-0.76%,61104,1.22B,healthcare
+AAPG,Ascentage Pharma Group International,1.56B,5.68%,213239,124.27M,healthcare
+GERN,Geron Corporation,1.55B,-8.24%,22603436,29.48M,healthcare
+ATEC,"Alphatec Holdings, Inc.",1.52B,-1.29%,695813,572.74M,healthcare
+TXG,"10x Genomics, Inc.",1.51B,3.14%,4220212,610.79M,healthcare
+CLDX,"Celldex Therapeutics, Inc.",1.51B,-1.56%,427035,9.98M,healthcare
+ARQT,"Arcutis Biotherapeutics, Inc.",1.50B,3.82%,1633656,138.71M,healthcare
+MNKD,MannKind Corporation,1.49B,-2.34%,2214858,267.20M,healthcare
+AMPH,"Amphastar Pharmaceuticals, Inc.",1.49B,-2.27%,535236,723.55M,healthcare
+IMCR,Immunocore Holdings plc,1.48B,-0.47%,87954,296.31M,healthcare
+ETNB,"89bio, Inc.",1.47B,-1.40%,1660544,-,healthcare
+KNSA,"Kiniksa Pharmaceuticals International, plc",1.43B,0.46%,633106,384.10M,healthcare
+DYN,"Dyne Therapeutics, Inc.",1.42B,-1.00%,950801,-,healthcare
+AGL,"agilon health, inc.",1.41B,-1.72%,4629136,5.59B,healthcare
+GPCR,Structure Therapeutics Inc.,1.40B,0.08%,415836,-,healthcare
+ARDX,"Ardelyx, Inc.",1.37B,2.30%,3090517,251.85M,healthcare
+LQDA,Liquidia Corporation,1.37B,0.37%,414880,15.61M,healthcare
+SYRE,"Spyre Therapeutics, Inc.",1.35B,1.06%,416061,-,healthcare
+FTRE,Fortrea Holdings Inc.,1.34B,-0.07%,607219,2.98B,healthcare
+NRIX,"Nurix Therapeutics, Inc.",1.33B,0.11%,565196,54.55M,healthcare
+VIR,"Vir Biotechnology, Inc.",1.33B,0.73%,700876,78.62M,healthcare
+MYGN,"Myriad Genetics, Inc.",1.33B,-0.61%,1092546,823.60M,healthcare
+CDNA,"CareDx, Inc",1.31B,-1.37%,763574,312.78M,healthcare
+USPH,"U.S. Physical Therapy, Inc.",1.31B,0.60%,77568,639.06M,healthcare
+NVAX,"Novavax, Inc.",1.31B,0.12%,2372294,885.19M,healthcare
+INMD,InMode Ltd.,1.31B,-1.26%,1086289,394.82M,healthcare
+VRDN,"Viridian Therapeutics, Inc.",1.30B,-3.64%,1012984,302.00K,healthcare
+PLSE,"Pulse Biosciences, Inc.",1.29B,-1.96%,135467,-,healthcare
+BLFS,"BioLife Solutions, Inc.",1.29B,2.32%,271497,146.96M,healthcare
+SNDX,"Syndax Pharmaceuticals, Inc.",1.27B,-1.06%,1142718,16.00M,healthcare
+WEAV,"Weave Communications, Inc.",1.26B,0.29%,826141,195.84M,healthcare
+AORT,"Artivion, Inc.",1.26B,-0.27%,141682,384.90M,healthcare
+ARVN,"Arvinas, Inc.",1.26B,3.62%,934540,263.40M,healthcare
+GRDN,"Guardian Pharmacy Services, Inc.",1.25B,-2.42%,58309,1.17B,healthcare
+INDV,Indivior PLC,1.24B,-2.48%,321964,1.18B,healthcare
+DAWN,"Day One Biopharmaceuticals, Inc.",1.24B,0.41%,579227,101.95M,healthcare
+MDXG,"MiMedx Group, Inc.",1.23B,1.45%,350065,342.80M,healthcare
+ADPT,Adaptive Biotechnologies Corporation,1.23B,-2.23%,2004951,178.96M,healthcare
+RXST,"RxSight, Inc.",1.20B,-6.46%,597665,128.29M,healthcare
+RCUS,"Arcus Biosciences, Inc.",1.20B,3.15%,390633,263.00M,healthcare
+MD,"Pediatrix Medical Group, Inc.",1.19B,-2.90%,409466,2.01B,healthcare
+PCRX,"Pacira BioSciences, Inc.",1.17B,-4.11%,615935,694.96M,healthcare
+SPRY,"ARS Pharmaceuticals, Inc.",1.17B,0.84%,1058594,2.57M,healthcare
+AHCO,AdaptHealth Corp.,1.16B,-1.68%,700706,3.26B,healthcare
+EVH,"Evolent Health, Inc.",1.15B,0.50%,1745560,2.46B,healthcare
+ANIP,"ANI Pharmaceuticals, Inc.",1.15B,-0.46%,125583,555.46M,healthcare
+OCUL,"Ocular Therapeutix, Inc.",1.14B,-2.67%,1229707,61.44M,healthcare
+XNCR,"Xencor, Inc.",1.14B,0.12%,328330,85.16M,healthcare
+INVA,"Innoviva, Inc.",1.13B,-0.77%,252746,352.75M,healthcare
+BFLY,"Butterfly Network, Inc.",1.13B,2.58%,4486368,76.22M,healthcare
+AUPH,Aurinia Pharmaceuticals Inc.,1.12B,-2.26%,985642,220.36M,healthcare
+OPK,"OPKO Health, Inc.",1.10B,-1.20%,1396188,711.41M,healthcare
+FNA,"Paragon 28, Inc.",1.10B,-,487319,245.00M,healthcare
+RCKT,"Rocket Pharmaceuticals, Inc.",1.09B,3.46%,832167,-,healthcare
+NTLA,"Intellia Therapeutics, Inc.",1.09B,11.00%,4516867,43.09M,healthcare
+REPL,"Replimune Group, Inc.",1.09B,-1.33%,395448,-,healthcare
+HROW,"Harrow, Inc.",1.08B,-4.67%,280822,169.14M,healthcare
+MRVI,"Maravai LifeSciences Holdings, Inc.",1.06B,1.94%,1567136,276.92M,healthcare
+ELVN,"Enliven Therapeutics, Inc.",1.06B,0.84%,378433,-,healthcare
+BKDT,Brookdale Senior Living Inc.,1.06B,0.33%,378,2.95B,healthcare
+BKD,Brookdale Senior Living Inc.,1.06B,-,1473024,2.95B,healthcare
+PAHC,Phibro Animal Health Corporation,1.04B,2.30%,299702,1.11B,healthcare
+ZYME,Zymeworks Inc.,1.03B,2.67%,242269,62.20M,healthcare
+HSTM,"HealthStream, Inc.",1.03B,0.06%,67195,287.99M,healthcare
+GYRE,"Gyre Therapeutics, Inc.",1.03B,1.70%,29399,105.03M,healthcare
+ESTA,Establishment Labs Holdings Inc.,1.01B,7.41%,597068,153.07M,healthcare
+BGM,BGM Group Ltd.,987.85M,-2.11%,2609,-,healthcare
+ABCL,AbCellera Biologics Inc.,965.85M,4.14%,5929201,32.96M,healthcare
+COLL,"Collegium Pharmaceutical, Inc.",956.54M,-4.26%,198007,599.25M,healthcare
+PHVS,Pharvaris N.V.,936.61M,-0.58%,65253,-,healthcare
+BBNX,"Beta Bionics, Inc.",934.76M,0.28%,280790,53.03M,healthcare
+EOLS,"Evolus, Inc.",933.36M,-1.99%,745981,248.33M,healthcare
+OCS,Oculis Holding AG,905.59M,-0.05%,101651,1.03M,healthcare
+AVBP,"ArriVent BioPharma, Inc.",896.34M,-0.93%,111623,-,healthcare
+AMN,"AMN Healthcare Services, Inc.",891.69M,0.21%,1242337,3.07B,healthcare
+PNTG,"The Pennant Group, Inc.",890.65M,-2.19%,101800,652.30M,healthcare
+AVAH,Aveanna Healthcare Holdings Inc.,888.84M,-4.17%,137893,1.98B,healthcare
+GHRS,GH Research PLC,887.62M,-,126069,-,healthcare
+COGT,"Cogent Biosciences, Inc.",887.01M,-1.83%,815639,-,healthcare
+TLRY,"Tilray Brands, Inc.",874.64M,-1.11%,25912246,829.22M,healthcare
+BCYC,Bicycle Therapeutics plc,866.53M,0.48%,146137,36.90M,healthcare
+EMBC,Embecta Corp.,863.30M,-8.05%,554639,1.11B,healthcare
+DH,Definitive Healthcare Corp.,859.79M,2.02%,706909,255.85M,healthcare
+SION,"Sionna Therapeutics, Inc.",851.69M,-1.23%,149273,-,healthcare
+IMNM,"Immunome, Inc.",850.43M,-0.29%,324009,10.13M,healthcare
+AVDL,Avadel Pharmaceuticals plc,829.67M,-4.23%,894840,138.16M,healthcare
+CVAC,CureVac N.V.,818.75M,-,419951,70.57M,healthcare
+OPT,Opthea Limited,798.80M,0.97%,13117,261.86K,healthcare
+AXGN,"Axogen, Inc.",797.87M,-0.06%,299159,180.86M,healthcare
+HCSG,"Healthcare Services Group, Inc.",796.61M,-4.16%,566505,1.72B,healthcare
+DNA,"Ginkgo Bioworks Holdings, Inc.",781.90M,8.71%,2865407,217.95M,healthcare
+CBLL,"CeriBell, Inc.",768.07M,-2.10%,294763,60.04M,healthcare
+CSTL,"Castle Biosciences, Inc.",765.16M,-1.05%,337552,311.88M,healthcare
+NUVB,Nuvation Bio Inc.,764.01M,-0.87%,1205072,2.16M,healthcare
+PRTA,Prothena Corporation plc,762.47M,2.02%,172720,133.35M,healthcare
+QURE,uniQure N.V.,757.74M,7.02%,583485,28.59M,healthcare
+STAA,STAAR Surgical Company,756.14M,-3.82%,1357550,313.90M,healthcare
+CRON,Cronos Group Inc.,755.52M,-1.50%,1034423,111.23M,healthcare
+SENS,"Senseonics Holdings, Inc.",738.21M,-5.34%,13170650,22.21M,healthcare
+BCAX,Bicara Therapeutics Inc.,733.52M,2.74%,177621,-,healthcare
+SLP,"Simulations Plus, Inc.",731.77M,-1.59%,105660,74.44M,healthcare
+VERV,"Verve Therapeutics, Inc.",726.42M,11.28%,1352068,24.40M,healthcare
+MNMD,Mind Medicine (MindMed) Inc.,725.25M,14.34%,9042555,-,healthcare
+CAPR,"Capricor Therapeutics, Inc.",725.25M,2.57%,1915746,23.23M,healthcare
+DNTH,"Dianthus Therapeutics, Inc.",724.83M,1.49%,330509,5.37M,healthcare
+AVXL,Anavex Life Sciences Corp.,724.75M,0.59%,823678,-,healthcare
+AVNS,"Avanos Medical, Inc.",715.18M,-0.36%,279290,681.50M,healthcare
+OFIX,Orthofix Medical Inc.,711.17M,1.58%,125576,784.25M,healthcare
+SANA,"Sana Biotechnology, Inc.",705.53M,12.46%,5171505,-,healthcare
+IRMD,IRADIMED CORPORATION,699.95M,-0.32%,50417,73.24M,healthcare
+TYRA,"Tyra Biosciences, Inc.",693.84M,7.67%,245385,-,healthcare
+LENZ,"LENZ Therapeutics, Inc.",693.57M,-0.24%,84190,-,healthcare
+TALK,"Talkspace, Inc.",689.20M,-2.16%,3116656,181.29M,healthcare
+SIBN,"SI-BONE, Inc.",687.37M,-0.06%,156818,157.04M,healthcare
+BVS,Bioventus Inc.,680.48M,-0.10%,123855,555.06M,healthcare
+CTKB,"Cytek Biosciences, Inc.",673.68M,0.19%,553749,201.21M,healthcare
+RLAY,"Relay Therapeutics, Inc.",669.53M,1.01%,1130157,10.01M,healthcare
+ABSI,Absci Corporation,668.46M,16.40%,9701329,4.21M,healthcare
+ANAB,"AnaptysBio, Inc.",645.70M,10.01%,1382377,57.17M,healthcare
+KURA,"Kura Oncology, Inc.",643.88M,-,611077,-,healthcare
+AUNA,Auna S.A.,638.65M,-0.92%,81603,1.17B,healthcare
+CRMD,CorMedix Inc.,635.90M,0.38%,420382,12.26M,healthcare
+TMCI,"Treace Medical Concepts, Inc.",627.95M,-,176191,202.86M,healthcare
+ABUS,Arbutus Biopharma Corporation,623.43M,-0.30%,360713,6.74M,healthcare
+PHAR,Pharming Group N.V.,610.63M,3.99%,3587,285.75M,healthcare
+IMTX,Immatics N.V.,602.75M,-0.79%,599200,128.82M,healthcare
+KIDS,OrthoPediatrics Corp.,596.20M,-1.76%,120903,189.67M,healthcare
+CCRN,"Cross Country Healthcare, Inc.",595.61M,-0.33%,249256,1.45B,healthcare
+SVRA,Savara Inc.,590.68M,-0.35%,650167,-,healthcare
+ORIC,"ORIC Pharmaceuticals, Inc.",589.94M,1.09%,2829617,-,healthcare
+RAPP,"Rapport Therapeutics, Inc.",581.57M,0.82%,74773,-,healthcare
+SEPN,"Septerna, Inc.",575.46M,12.21%,198813,981.00K,healthcare
+OMI,"Owens & Minor, Inc.",574.46M,-3.75%,1560009,10.66B,healthcare
+PGEN,"Precigen, Inc.",574.02M,-1.01%,2401654,3.96M,healthcare
+VALN,Valneva SE,571.36M,-14.38%,216153,176.82M,healthcare
+STOK,"Stoke Therapeutics, Inc.",565.69M,0.47%,331028,16.74M,healthcare
+ACCD,"Accolade, Inc.",562.94M,-,1195093,446.72M,healthcare
+DCGO,DocGo Inc.,562.46M,-0.36%,556695,694.97M,healthcare
+CGEM,"Cullinan Therapeutics, Inc.",554.91M,-0.63%,223087,-,healthcare
+VREX,Varex Imaging Corporation,547.14M,-2.50%,350041,820.80M,healthcare
+PACB,"Pacific Biosciences of California, Inc.",544.48M,25.00%,45556139,154.01M,healthcare
+AUTL,Autolus Therapeutics plc,542.89M,5.15%,1398801,10.09M,healthcare
+XERS,"Xeris Biopharma Holdings, Inc.",535.20M,-0.28%,1914420,187.36M,healthcare
+OMER,Omeros Corporation,531.98M,0.66%,414399,-,healthcare
+EBS,Emergent BioSolutions Inc.,526.67M,2.32%,695022,1.13B,healthcare
+MAZE,"Maze Therapeutics, Inc.",525.32M,6.01%,283010,167.50M,healthcare
+LAB,Standard BioTools Inc.,524.88M,6.02%,1227015,155.90M,healthcare
+TECX,"Tectonic Therapeutic, Inc.",524.75M,3.34%,265032,-,healthcare
+MGTX,MeiraGTx Holdings plc,523.63M,1.52%,191908,13.93M,healthcare
+DCTH,"Delcath Systems, Inc.",520.53M,-,245688,22.64M,healthcare
+FLGT,"Fulgent Genetics, Inc.",516.92M,0.24%,167009,277.76M,healthcare
+MLYS,"Mineralys Therapeutics, Inc.",510.32M,0.39%,242675,-,healthcare
+RNAC,"Cartesian Therapeutics, Inc.",506.02M,3.36%,51558,47.94M,healthcare
+CLPT,"ClearPoint Neuro, Inc.",505.35M,-0.33%,121949,30.43M,healthcare
+HUMA,"Humacyte, Inc.",503.09M,-0.26%,1478116,-,healthcare
+ARCT,Arcturus Therapeutics Holdings Inc.,488.93M,9.99%,764627,160.40M,healthcare
+SRDX,"Surmodics, Inc.",487.49M,-0.18%,98052,125.45M,healthcare
+KALV,"KalVista Pharmaceuticals, Inc.",482.32M,2.41%,186168,-,healthcare
+CELC,Celcuity Inc.,478.23M,2.06%,144768,-,healthcare
+TRDA,"Entrada Therapeutics, Inc.",475.85M,6.41%,99469,215.23M,healthcare
+TBPH,"Theravance Biopharma, Inc.",472.56M,1.37%,120265,63.19M,healthcare
+PROK,ProKidney Corp.,469.58M,0.63%,194593,-,healthcare
+SNDA,"Sonida Senior Living, Inc.",467.86M,-0.58%,17301,253.20M,healthcare
+ORGO,Organogenesis Holdings Inc.,465.19M,0.54%,210003,455.04M,healthcare
+CMPX,"Compass Therapeutics, Inc.",465.05M,-2.03%,592378,850.00K,healthcare
+AKBA,"Akebia Therapeutics, Inc.",464.73M,-0.47%,1289063,169.88M,healthcare
+OABI,"OmniAb, Inc.",461.06M,4.67%,240216,20.41M,healthcare
+SMLR,"Semler Scientific, Inc.",460.31M,0.44%,219358,58.94M,healthcare
+INNV,InnovAge Holding Corp.,458.48M,-2.02%,36727,806.61M,healthcare
+EYPT,"EyePoint Pharmaceuticals, Inc.",456.04M,3.01%,459953,45.71M,healthcare
+URGN,UroGen Pharma Ltd.,454.49M,2.18%,226183,89.36M,healthcare
+ABVX,ABIVAX Société Anonyme,453.20M,3.21%,58345,9.68M,healthcare
+ALT,"Altimmune, Inc.",453.06M,2.25%,2369294,52.00K,healthcare
+KMDA,Kamada Ltd.,448.50M,-2.08%,376923,158.38M,healthcare
+CYH,"Community Health Systems, Inc.",447.49M,-,2442216,12.55B,healthcare
+MPLN,MultiPlan Corporation,446.49M,5.87%,114886,942.61M,healthcare
+MREO,Mereo BioPharma Group plc,444.56M,-0.35%,901941,1.00M,healthcare
+ERAS,"Erasca, Inc.",443.88M,-3.68%,1796750,-,healthcare
+TKNO,"Alpha Teknova, Inc.",441.39M,0.98%,150322,36.35M,healthcare
+PRTC,PureTech Health plc,440.79M,4.38%,4147,468.00K,healthcare
+SAGE,"Sage Therapeutics, Inc.",438.97M,-0.56%,1850169,41.24M,healthcare
+SIGA,"SIGA Technologies, Inc.",438.42M,1.49%,559994,173.73M,healthcare
+EHAB,"Enhabit, Inc.",437.47M,1.28%,176185,1.04B,healthcare
+MXCT,"MaxCyte, Inc.",437.24M,2.46%,538476,45.60M,healthcare
+ZVRA,"Zevra Therapeutics, Inc.",430.74M,1.00%,340988,24.49M,healthcare
+ALLO,"Allogene Therapeutics, Inc.",427.73M,44.68%,42332240,43.00K,healthcare
+ETON,"Eton Pharmaceuticals, Inc.",424.10M,-2.35%,190110,34.68M,healthcare
+ANGO,"AngioDynamics, Inc.",418.42M,-1.80%,176100,286.50M,healthcare
+KROS,"Keros Therapeutics, Inc.",418.04M,1.67%,946294,651.00K,healthcare
+GLUE,"Monte Rosa Therapeutics, Inc.",416.54M,0.89%,258757,14.98M,healthcare
+TCMD,"Tactile Systems Technology, Inc.",415.87M,2.30%,151811,285.05M,healthcare
+NRC,National Research Corporation,408.57M,-0.95%,88581,143.06M,healthcare
+UPB,"Upstream Bio, Inc.",407.33M,3.68%,116518,2.21M,healthcare
+NYXH,Nyxoah S.A.,406.90M,-0.38%,98781,5.67M,healthcare
+TBRG,"TruBridge, Inc.",403.51M,0.14%,117525,337.67M,healthcare
+ATXS,"Astria Therapeutics, Inc.",398.43M,0.57%,193122,-,healthcare
+AURA,"Aura Biosciences, Inc.",397.11M,0.13%,314642,-,healthcare
+PHAT,"Phathom Pharmaceuticals, Inc.",394.54M,2.67%,1214433,26.27M,healthcare
+CMRX,"Chimerix, Inc.",393.92M,-3.95%,1215339,159.00K,healthcare
+NNOX,Nano-X Imaging Ltd.,393.27M,-10.99%,9324118,10.68M,healthcare
+PSNL,"Personalis, Inc.",391.32M,10.42%,2443637,87.49M,healthcare
+ALDX,"Aldeyra Therapeutics, Inc.",386.48M,0.31%,336364,-,healthcare
+ATAI,Atai Life Sciences N.V.,385.95M,1.32%,6578238,331.00K,healthcare
+CADL,"Candel Therapeutics, Inc.",384.40M,2.61%,761981,-,healthcare
+CVRX,"CVRx, Inc.",382.15M,4.14%,286497,51.29M,healthcare
+RIGL,"Rigel Pharmaceuticals, Inc.",379.96M,3.40%,135521,157.37M,healthcare
+AHG,Akso Health Group,372.99M,8.33%,6014,2.41M,healthcare
+OLMA,"Olema Pharmaceuticals, Inc.",368.79M,2.90%,592337,-,healthcare
+NPCE,"NeuroPace, Inc.",367.43M,1.82%,1959387,76.45M,healthcare
+ESPR,"Esperion Therapeutics, Inc.",366.49M,-0.53%,1896992,295.45M,healthcare
+TRVI,"Trevi Therapeutics, Inc.",363.72M,1.50%,664029,-,healthcare
+ZIMV,ZimVie Inc.,362.65M,-0.23%,83027,451.29M,healthcare
+PRME,"Prime Medicine, Inc.",362.37M,9.44%,1241365,800.00K,healthcare
+RGNX,REGENXBIO Inc.,361.68M,-0.27%,612859,84.33M,healthcare
+NUTX,Nutex Health Inc.,359.17M,-1.93%,36595,292.00M,healthcare
+TRML,"Tourmaline Bio, Inc.",354.64M,5.65%,229164,-,healthcare
+QSI,Quantum-Si incorporated,354.44M,-3.94%,6397648,2.27M,healthcare
+CDXS,"Codexis, Inc.",350.74M,5.12%,493405,64.45M,healthcare
+MBX,"MBX Biosciences, Inc.",347.88M,15.80%,229418,-,healthcare
+ACB,Aurora Cannabis Inc.,346.32M,-4.68%,3085611,222.96M,healthcare
+TERN,"Terns Pharmaceuticals, Inc.",344.85M,-0.49%,1000621,-,healthcare
+CERS,Cerus Corporation,343.57M,2.78%,1187094,176.23M,healthcare
+SPOK,"Spok Holdings, Inc.",343.01M,1.26%,92016,137.71M,healthcare
+FHTX,Foghorn Therapeutics Inc.,340.79M,-0.49%,176949,25.52M,healthcare
+TSHA,"Taysha Gene Therapies, Inc.",334.06M,0.62%,1169223,9.92M,healthcare
+AIRS,"AirSculpt Technologies, Inc.",333.69M,-3.92%,152209,188.78M,healthcare
+LFMD,"LifeMD, Inc.",331.77M,5.36%,1365031,193.06M,healthcare
+HCAT,"Health Catalyst, Inc.",329.79M,-2.34%,614977,302.06M,healthcare
+ANNX,"Annexon, Inc.",327.24M,1.99%,844547,-,healthcare
+XOMA,XOMA Royalty Corporation,315.31M,-1.11%,15469,21.61M,healthcare
+CRVS,"Corvus Pharmaceuticals, Inc.",313.58M,-0.81%,411072,-,healthcare
+CMPS,COMPASS Pathways plc,312.68M,3.39%,1040400,-,healthcare
+QTRX,Quanterix Corporation,310.49M,-0.12%,593369,133.81M,healthcare
+IMMP,Immutep Limited,310.15M,0.51%,94431,2.56M,healthcare
+IRWD,"Ironwood Pharmaceuticals, Inc.",307.25M,-4.48%,2145602,378.42M,healthcare
+SMTI,Sanara MedTech Inc.,306.12M,-0.65%,7423,78.06M,healthcare
+VMD,"Viemed Healthcare, Inc.",304.87M,-2.00%,47586,214.30M,healthcare
+AQST,"Aquestive Therapeutics, Inc.",302.71M,-4.32%,1506076,58.90M,healthcare
+DRUG,Bright Minds Biosciences Inc.,300.84M,-8.57%,79505,-,healthcare
+ENGN,enGene Holdings Inc.,300.76M,-5.60%,112760,-,healthcare
+ENGNW,enGene Holdings Inc.,300.76M,1.06%,281,-,healthcare
+GOSS,"Gossamer Bio, Inc.",296.85M,-,2101525,105.32M,healthcare
+OSUR,"OraSure Technologies, Inc.",293.16M,1.03%,342659,224.26M,healthcare
+AVR,Anteris Technologies Global Corp.,291.87M,1.91%,99914,2.83M,healthcare
+ZBIO,"Zenas BioPharma, Inc.",291.28M,-2.38%,114886,-,healthcare
+ATYR,"aTyr Pharma, Inc.",286.24M,-5.01%,1048807,235.00K,healthcare
+CRDF,"Cardiff Oncology, Inc.",285.39M,3.37%,467104,688.00K,healthcare
+AARD,"Aardvark Therapeutics, Inc.",284.41M,-7.06%,182655,-,healthcare
+LXRX,"Lexicon Pharmaceuticals, Inc.",283.74M,5.88%,2548526,5.23M,healthcare
+ALMS,Alumis Inc.,283.46M,2.16%,113914,-,healthcare
+KRRO,"Korro Bio, Inc.",281.24M,3.23%,50227,-,healthcare
+NMRA,"Neumora Therapeutics, Inc.",281.12M,2.96%,1190581,-,healthcare
+YMAB,"Y-mAbs Therapeutics, Inc.",279.48M,1.13%,703112,84.55M,healthcare
+RZLT,"Rezolute, Inc.",279.07M,-4.16%,346766,-,healthcare
+RCEL,"AVITA Medical, Inc.",278.60M,20.39%,949766,64.25M,healthcare
+CGC,Canopy Growth Corporation,278.29M,-,5834385,192.34M,healthcare
+TVGN,Tevogen Bio Holdings Inc.,276.58M,1.28%,1140584,-,healthcare
+KOD,Kodiak Sciences Inc.,276.16M,3.14%,185002,-,healthcare
+LUNG,Pulmonx Corporation,275.23M,-5.56%,193092,79.30M,healthcare
+VSTM,"Verastem, Inc.",274.16M,-2.29%,409006,10.00M,healthcare
+NGNE,Neurogene Inc.,273.62M,-1.86%,99697,925.00K,healthcare
+ELMD,"Electromed, Inc.",272.88M,-3.97%,123154,59.63M,healthcare
+ACIU,AC Immune SA,271.10M,2.24%,371162,48.51M,healthcare
+HRTX,"Heron Therapeutics, Inc.",270.73M,7.88%,1151359,137.74M,healthcare
+ELDN,"Eledon Pharmaceuticals, Inc.",270.62M,0.89%,111648,-,healthcare
+ITOS,"iTeos Therapeutics, Inc.",270.35M,1.79%,166703,35.00M,healthcare
+DMAC,DiaMedica Therapeutics Inc.,268.96M,0.64%,60901,-,healthcare
+SOPH,SOPHiA GENETICS SA,266.42M,1.78%,138452,64.49M,healthcare
+AVIR,"Atea Pharmaceuticals, Inc.",266.06M,1.29%,194655,-,healthcare
+TNGX,"Tango Therapeutics, Inc.",265.32M,-1.59%,650912,43.38M,healthcare
+BNTC,Benitec Biopharma Inc.,263.83M,15.98%,43045,-,healthcare
+MNPR,Monopar Therapeutics Inc.,262.84M,-3.54%,57487,-,healthcare
+CDTX,"Cidara Therapeutics, Inc.",261.88M,2.61%,106444,44.65M,healthcare
+ABEO,Abeona Therapeutics Inc.,261.70M,1.52%,336769,-,healthcare
+ANIK,"Anika Therapeutics, Inc.",261.57M,1.19%,29933,164.17M,healthcare
+VNDA,Vanda Pharmaceuticals Inc.,257.76M,-5.96%,1975820,198.77M,healthcare
+INGN,"Inogen, Inc.",253.43M,-0.19%,338918,331.52M,healthcare
+AMLX,"Amylyx Pharmaceuticals, Inc.",253.27M,3.62%,374325,196.49M,healthcare
+AMRN,Amarin Corporation plc,251.90M,1.16%,920112,241.02M,healthcare
+PRQR,ProQR Therapeutics N.V.,249.75M,6.61%,130583,20.51M,healthcare
+ACRS,"Aclaris Therapeutics, Inc.",249.35M,5.91%,467543,27.08M,healthcare
+SGMO,"Sangamo Therapeutics, Inc.",244.12M,-,2897079,52.29M,healthcare
+STIM,"Neuronetics, Inc.",242.64M,11.79%,3029612,72.71M,healthcare
+ZYXI,"Zynex, Inc.",240.12M,-0.40%,40471,193.67M,healthcare
+ZYBT,Zhengye Biotechnology Holding Limited,235.36M,1.01%,35378,26.11M,healthcare
+VYGR,"Voyager Therapeutics, Inc.",231.07M,-3.42%,434861,163.78M,healthcare
+DSGN,"Design Therapeutics, Inc.",231.01M,2.77%,129438,-,healthcare
+BDMD,Baird Medical Investment Holdings Limited,230.41M,3.04%,95712,33.05M,healthcare
+ARAY,Accuray Incorporated,229.31M,-2.19%,538004,453.14M,healthcare
+SLN,Silence Therapeutics plc,228.52M,7.56%,547912,21.77M,healthcare
+IVA,Inventiva S.A.,226.09M,1.21%,2546,20.65M,healthcare
+FDMT,"4D Molecular Therapeutics, Inc.",225.59M,3.39%,690698,17.00K,healthcare
+LFCR,"Lifecore Biomedical, Inc.",225.48M,2.53%,80596,130.86M,healthcare
+CCCC,"C4 Therapeutics, Inc.",224.47M,-0.63%,997079,33.67M,healthcare
+DRTS,Alpha Tau Medical Ltd.,220.12M,2.61%,31523,-,healthcare
+NVRO,Nevro Corp.,216.16M,-0.17%,890192,419.15M,healthcare
+OBIO,"Orchestra BioMed Holdings, Inc.",215.54M,1.25%,26356,2.65M,healthcare
+NAUT,"Nautilus Biotechnology, Inc.",214.71M,-0.58%,34439,-,healthcare
+SLRN,"Acelyrin, Inc.",213.69M,3.40%,2335526,-,healthcare
+LRMR,"Larimar Therapeutics, Inc.",213.11M,2.14%,329433,-,healthcare
+HITI,High Tide Inc.,212.41M,-1.49%,537559,374.82M,healthcare
+BWAY,BrainsWay Ltd.,210.56M,2.54%,108831,38.63M,healthcare
+OCGN,"Ocugen, Inc.",209.54M,2.16%,2503639,4.70M,healthcare
+UTMD,"Utah Medical Products, Inc.",207.06M,-1.17%,28373,40.90M,healthcare
+MYO,"Myomo, Inc.",206.78M,-1.43%,98872,25.24M,healthcare
+CATX,"Perspective Therapeutics, Inc.",204.11M,-2.89%,491349,1.56M,healthcare
+INMB,"INmune Bio, Inc.",203.54M,-1.29%,308225,42.00K,healthcare
+GNFT,Genfit S.A.,203.23M,-1.59%,4503,86.23M,healthcare
+PROF,Profound Medical Corp.,202.62M,6.52%,349680,8.98M,healthcare
+MDWD,MediWound Ltd.,202.42M,0.75%,47993,19.72M,healthcare
+CYBN,Cybin Inc.,200.47M,0.63%,806024,-,healthcare
+KRMD,"KORU Medical Systems, Inc.",200.31M,-8.00%,170763,31.99M,healthcare
+CTNM,"Contineum Therapeutics, Inc.",199.26M,0.52%,47202,-,healthcare
+FULC,"Fulcrum Therapeutics, Inc.",199.03M,-0.54%,842496,80.87M,healthcare
+CGEN,Compugen Ltd.,198.77M,1.37%,407362,59.85M,healthcare
+PLX,"Protalix BioTherapeutics, Inc.",198.07M,1.13%,252630,45.67M,healthcare
+INBX,"Inhibrx Biosciences, Inc.",193.83M,1.90%,54086,1.57M,healthcare
+NBTX,Nanobiotix S.A.,193.70M,-3.08%,18626,45.22M,healthcare
+IVVD,"Invivyd, Inc.",192.58M,16.67%,6926400,11.56M,healthcare
+STXS,"Stereotaxis, Inc.",191.49M,-0.44%,395464,25.14M,healthcare
+AMWL,American Well Corporation,189.33M,3.67%,239844,254.36M,healthcare
+NVCT,"Nuvectis Pharma, Inc.",186.45M,12.23%,220479,-,healthcare
+PLRX,"Pliant Therapeutics, Inc.",185.00M,-7.60%,3189458,-,healthcare
+SCPH,scPharmaceuticals Inc.,184.15M,-,295205,30.28M,healthcare
+FENC,Fennec Pharmaceuticals Inc.,183.50M,-0.89%,68579,49.35M,healthcare
+GNLX,Genelux Corporation,182.12M,-2.20%,261411,8.00K,healthcare
+NKTR,Nektar Therapeutics,181.25M,10.18%,6856268,93.14M,healthcare
+PHLT,"Performant Healthcare, Inc.",181.24M,-2.32%,43285,120.78M,healthcare
+LYEL,"Lyell Immunopharma, Inc.",178.25M,4.83%,1759881,63.00K,healthcare
+HURA,"TuHURA Biosciences, Inc.",177.33M,-8.52%,197922,-,healthcare
+MOLN,Molecular Partners AG,173.92M,-7.51%,2523,7.11M,healthcare
+ZNTL,"Zentalis Pharmaceuticals, Inc.",173.17M,-,838592,40.56M,healthcare
+JYNT,The Joint Corp.,172.76M,-1.62%,18398,120.80M,healthcare
+INFU,"InfuSystem Holdings, Inc.",172.66M,1.50%,80875,132.78M,healthcare
+TLSI,"TriSalus Life Sciences, Inc.",172.29M,2.17%,19262,26.89M,healthcare
+BIOA,"BioAge Labs, Inc.",171.72M,5.97%,112118,-,healthcare
+VOR,Vor Biopharma Inc.,170.63M,3.01%,255028,-,healthcare
+CRGX,"CARGO Therapeutics, Inc.",170.30M,0.27%,967925,-,healthcare
+VXRT,"Vaxart, Inc.",169.75M,-0.94%,629316,16.76M,healthcare
+IPHA,Innate Pharma S.A.,169.38M,-0.51%,6250,36.20M,healthcare

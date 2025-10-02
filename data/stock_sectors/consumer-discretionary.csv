@@ -1,0 +1,565 @@
+,Symbol,Company Name,Market Cap,% Change,Volume,Revenue
+0,AMZN,"Amazon.com, Inc.","2,423.49B",-0.73%,26365555,637.96B
+1,TSLA,"Tesla, Inc.","1,144.57B",-0.03%,67898313,97.69B
+2,HD,"The Home Depot, Inc.",406.78B,-0.71%,2023938,154.60B
+3,BABA,Alibaba Group Holding Limited,281.92B,4.34%,52086273,137.14B
+4,TM,Toyota Motor Corporation,241.24B,0.12%,231439,297.33B
+5,MCD,McDonald's Corporation,221.11B,-0.47%,1735802,25.92B
+6,PDD,PDD Holdings Inc.,172.43B,2.16%,11768903,53.05B
+7,BKNG,Booking Holdings Inc.,166.95B,0.71%,198753,23.05B
+8,LOW,"Lowe's Companies, Inc.",142.17B,-0.34%,1762881,83.72B
+9,TJX,"The TJX Companies, Inc.",139.78B,-1.20%,3426025,56.42B
+10,SBUX,Starbucks Corporation,127.85B,-0.40%,8722908,36.15B
+11,NKE,"NIKE, Inc.",108.04B,-0.23%,7411446,48.98B
+12,MELI,"MercadoLibre, Inc.",106.97B,2.12%,326430,18.49B
+13,ABNB,"Airbnb, Inc.",100.30B,14.45%,21543810,11.10B
+14,RACE,Ferrari N.V.,90.12B,2.73%,379544,6.91B
+15,MAR,"Marriott International, Inc.",78.17B,-1.64%,1639562,6.62B
+16,SE,Sea Limited,77.51B,1.37%,3355365,15.49B
+17,CMG,"Chipotle Mexican Grill, Inc.",77.36B,-1.81%,6116663,11.31B
+18,ORLY,"O'Reilly Automotive, Inc.",75.81B,-1.26%,277266,16.71B
+19,RCL,Royal Caribbean Cruises Ltd.,70.81B,1.15%,1132622,16.48B
+20,HLT,Hilton Worldwide Holdings Inc.,63.97B,-1.35%,1593017,4.75B
+21,CVNA,Carvana Co.,60.26B,4.75%,3935759,12.55B
+22,JD,"JD.com, Inc.",59.98B,4.52%,13302174,159.37B
+23,AZO,"AutoZone, Inc.",58.04B,-0.32%,77024,18.58B
+24,FLUT,Flutter Entertainment plc,53.20B,5.88%,3874942,13.57B
+25,GM,General Motors Company,48.13B,1.00%,4608594,187.44B
+26,ROST,"Ross Stores, Inc.",45.78B,-1.20%,2261750,21.24B
+27,CPNG,"Coupang, Inc.",45.58B,1.36%,8244684,28.86B
+28,TCOM,Trip.com Group Limited,45.09B,-0.70%,3980665,7.25B
+29,LULU,Lululemon Athletica Inc.,44.51B,-6.18%,3300224,10.18B
+30,HMC,"Honda Motor Co., Ltd.",43.66B,2.65%,1061229,138.39B
+31,YUM,"Yum! Brands, Inc.",41.28B,-0.56%,1956115,7.55B
+32,DHI,"D.R. Horton, Inc.",41.15B,0.95%,2477723,36.69B
+33,STLA,Stellantis N.V.,38.66B,3.84%,11962839,188.78B
+34,F,Ford Motor Company,37.57B,1.39%,42741289,184.99B
+35,CCL,Carnival Corporation & plc,34.34B,1.43%,9782503,25.02B
+36,EBAY,eBay Inc.,33.48B,0.92%,3394303,10.27B
+37,LEN,Lennar Corporation,32.88B,0.07%,1970393,35.44B
+38,LVS,Las Vegas Sands Corp.,31.05B,2.75%,5916131,11.30B
+39,TSCO,Tractor Supply Company,30.52B,0.26%,4038444,14.88B
+40,IP,International Paper Company,29.59B,1.23%,7630435,18.62B
+41,QSR,Restaurant Brands International Inc.,29.13B,-2.82%,2911077,8.41B
+42,SW,Smurfit Westrock Plc,27.81B,-1.83%,3550490,21.11B
+43,WSM,"Williams-Sonoma, Inc.",26.42B,3.64%,898945,7.53B
+44,DKNG,DraftKings Inc.,26.16B,15.16%,48198405,4.77B
+45,EXPE,"Expedia Group, Inc.",26.08B,-0.40%,1311315,13.69B
+46,LI,Li Auto Inc.,25.78B,2.54%,3960605,20.23B
+47,ROL,"Rollins, Inc.",24.56B,-2.29%,2818975,3.39B
+48,DECK,Deckers Outdoor Corporation,23.54B,-1.92%,2218764,4.92B
+49,DRI,"Darden Restaurants, Inc.",22.40B,-1.17%,1149021,11.58B
+50,VIK,Viking Holdings Ltd,22.21B,-1.70%,2440326,5.10B
+51,NVR,"NVR, Inc.",22.03B,0.33%,19348,10.69B
+52,PHM,"PulteGroup, Inc.",21.75B,0.68%,1519267,17.95B
+53,IHG,InterContinental Hotels Group PLC,20.93B,-0.99%,184165,3.82B
+54,BBY,"Best Buy Co., Inc.",19.48B,2.16%,2721192,42.23B
+55,DKS,"DICK'S Sporting Goods, Inc.",19.42B,-1.75%,860965,13.43B
+56,PKG,Packaging Corporation of America,18.95B,0.16%,806295,8.38B
+57,YUMC,"Yum China Holdings, Inc.",18.53B,1.74%,3252424,11.30B
+58,TPR,"Tapestry, Inc.",18.16B,1.22%,4819113,6.78B
+59,RL,Ralph Lauren Corporation,17.46B,1.47%,727122,6.95B
+60,GPC,Genuine Parts Company,17.37B,0.18%,1973729,23.30B
+61,ULTA,"Ulta Beauty, Inc.",16.93B,1.30%,1180844,11.36B
+62,AS,"Amer Sports, Inc.",16.93B,0.36%,1767761,4.84B
+63,ONON,On Holding AG,16.66B,-0.65%,4817806,2.56B
+64,DPZ,"Domino's Pizza, Inc.",16.46B,-0.67%,484281,4.67B
+65,CASY,"Casey's General Stores, Inc.",16.04B,-2.34%,265733,14.97B
+66,XPEV,XPeng Inc.,15.81B,4.45%,9372808,5.39B
+67,SN,"SharkNinja, Inc.",15.48B,-3.61%,1578201,5.53B
+68,CHWY,"Chewy, Inc.",15.40B,-0.76%,3049312,11.44B
+69,BURL,"Burlington Stores, Inc.",15.39B,-1.31%,790375,10.48B
+70,APTV,Aptiv PLC,15.37B,0.89%,2121446,19.71B
+71,CAVA,"CAVA Group, Inc.",15.02B,0.44%,1594774,913.49M
+72,BALL,Ball Corporation,14.88B,1.05%,2816069,11.80B
+73,BROS,Dutch Bros Inc.,14.59B,-1.88%,3966515,1.28B
+74,AVY,Avery Dennison Corporation,14.59B,-0.69%,526618,8.76B
+75,MBLY,Mobileye Global Inc.,14.57B,3.04%,2995949,1.65B
+76,AMCR,Amcor plc,14.54B,-0.30%,10328333,13.54B
+77,RIVN,"Rivian Automotive, Inc.",14.32B,5.49%,33452314,4.55B
+78,TPX,"Tempur Sealy International, Inc.",14.30B,0.50%,2937751,4.89B
+79,H,Hyatt Hotels Corporation,13.73B,-3.14%,1574919,3.30B
+80,KMX,"CarMax, Inc.",13.67B,1.48%,1671132,27.80B
+81,CART,Maplebear Inc.,13.09B,1.96%,2319281,3.30B
+82,TOL,"Toll Brothers, Inc.",12.35B,0.08%,1799546,10.85B
+83,GME,GameStop Corp.,12.06B,2.51%,12056302,4.33B
+84,MGM,MGM Resorts International,11.72B,-1.39%,6450209,17.24B
+85,PAG,"Penske Automotive Group, Inc.",11.65B,-0.82%,322215,30.46B
+86,NCLH,Norwegian Cruise Line Holdings Ltd.,11.60B,0.19%,5491034,9.36B
+87,TXRH,"Texas Roadhouse, Inc.",11.45B,0.16%,1015022,5.10B
+88,HTHT,H World Group Limited,11.42B,4.77%,4729951,3.34B
+89,MMYT,MakeMyTrip Limited,11.37B,-0.65%,872626,935.76M
+90,SCI,Service Corporation International,11.11B,-5.41%,2068933,4.19B
+91,MGA,Magna International Inc.,10.70B,-4.59%,4259894,42.84B
+92,GLBE,Global-E Online Ltd.,10.49B,0.16%,1094173,675.25M
+93,FND,"Floor & Decor Holdings, Inc.",10.47B,-0.29%,1711273,4.40B
+94,BIRK,Birkenstock Holding plc,10.38B,-2.93%,952344,2.01B
+95,CCK,"Crown Holdings, Inc.",10.30B,-0.44%,716116,11.80B
+96,LKQ,LKQ Corporation,10.17B,1.32%,1428974,14.50B
+97,LAD,"Lithia Motors, Inc.",10.11B,-1.32%,319405,36.24B
+98,VFC,V.F. Corporation,9.97B,0.20%,4161322,10.15B
+99,LCID,"Lucid Group, Inc.",9.97B,1.53%,78927443,730.51M
+100,MUSA,Murphy USA Inc.,9.75B,-1.18%,218877,17.91B
+101,SKX,"Skechers U.S.A., Inc.",9.68B,-0.31%,2256005,8.97B
+102,WYNN,"Wynn Resorts, Limited",9.36B,10.38%,8891770,7.13B
+103,NIO,NIO Inc.,9.33B,4.23%,53842322,9.00B
+104,CHDN,Churchill Downs Incorporated,8.97B,-0.80%,508769,2.67B
+105,ALSN,"Allison Transmission Holdings, Inc.",8.94B,2.90%,968145,3.23B
+106,WING,Wingstop Inc.,8.90B,-2.32%,637214,591.04M
+107,VFS,VinFast Auto Ltd.,8.82B,1.34%,392625,1.52B
+108,WRD,WeRide Inc.,8.65B,83.46%,20704499,52.05M
+109,GAP,"The Gap, Inc.",8.59B,-1.13%,3666437,15.24B
+110,PLNT,"Planet Fitness, Inc.",8.54B,-2.76%,1243854,1.05B
+111,WH,"Wyndham Hotels & Resorts, Inc.",8.50B,1.86%,1245158,1.40B
+112,HAS,"Hasbro, Inc.",8.48B,0.95%,1024854,4.32B
+113,CZR,"Caesars Entertainment, Inc.",8.45B,2.29%,3330396,11.27B
+114,LNW,"Light & Wonder, Inc.",8.25B,-0.81%,555341,3.16B
+115,BERY,"Berry Global Group, Inc.",8.13B,-0.24%,585434,12.31B
+116,GPK,Graphic Packaging Holding Company,8.01B,0.34%,1485463,8.81B
+117,VIPS,Vipshop Holdings Limited,7.90B,-0.65%,3495863,15.66B
+118,BBWI,"Bath & Body Works, Inc.",7.90B,0.11%,1834971,7.43B
+119,GIL,Gildan Activewear Inc.,7.85B,-0.22%,445180,3.23B
+120,DDS,"Dillard's, Inc.",7.84B,-1.08%,100727,6.70B
+121,AN,"AutoNation, Inc.",7.64B,0.36%,411201,26.89B
+122,MHK,"Mohawk Industries, Inc.",7.64B,1.10%,779165,10.84B
+123,ALV,"Autoliv, Inc.",7.63B,3.27%,962825,10.39B
+124,BFAM,Bright Horizons Family Solutions Inc.,7.50B,8.35%,1115353,2.69B
+125,MAT,"Mattel, Inc.",7.39B,0.09%,3674443,5.38B
+126,LEVI,Levi Strauss & Co.,7.23B,0.27%,1300514,6.36B
+127,RH,RH,7.11B,0.52%,411131,3.11B
+128,HRB,"H&R Block, Inc.",7.04B,0.52%,1219215,3.62B
+129,EAT,"Brinker International, Inc.",7.03B,-1.13%,860153,4.83B
+130,MNSO,MINISO Group Holding Limited,6.98B,0.04%,1035050,2.50B
+131,BYD,Boyd Gaming Corporation,6.94B,0.59%,951605,3.93B
+132,CHH,"Choice Hotels International, Inc.",6.79B,-0.70%,437000,779.01M
+133,LTH,"Life Time Group Holdings, Inc.",6.69B,-0.09%,1104497,2.52B
+134,TMHC,Taylor Morrison Home Corporation,6.64B,0.36%,1156444,8.17B
+135,BWA,BorgWarner Inc.,6.61B,2.79%,2915063,14.09B
+136,ZK,ZEEKR Intelligent Technology Holding Limited,6.52B,5.96%,1029720,9.91B
+137,ETSY,"Etsy, Inc.",6.43B,3.40%,3891017,2.80B
+138,GPI,"Group 1 Automotive, Inc.",6.26B,-0.57%,83473,19.93B
+139,W,Wayfair Inc.,6.19B,3.82%,3851955,11.84B
+140,MTN,"Vail Resorts, Inc.",6.17B,-0.69%,328081,2.89B
+141,SKY,"Champion Homes, Inc.",6.15B,-0.67%,332639,2.43B
+142,CROX,"Crocs, Inc.",6.08B,-1.47%,2465510,4.10B
+143,ABG,"Asbury Automotive Group, Inc.",5.94B,1.22%,121488,17.19B
+144,WHR,Whirlpool Corporation,5.75B,2.29%,975535,16.61B
+145,SLGN,Silgan Holdings Inc.,5.73B,0.90%,617177,5.85B
+146,ANF,Abercrombie & Fitch Co.,5.65B,1.79%,1248133,4.82B
+147,GNTX,Gentex Corporation,5.57B,0.49%,1539770,2.31B
+148,RRR,"Red Rock Resorts, Inc.",5.55B,1.32%,567195,1.94B
+149,THO,"THOR Industries, Inc.",5.53B,1.36%,667568,9.69B
+150,MTH,Meritage Homes Corporation,5.34B,0.38%,632167,6.40B
+151,LEA,Lear Corporation,5.24B,0.05%,489455,23.31B
+152,URBN,"Urban Outfitters, Inc.",5.17B,-0.57%,1519422,5.40B
+153,VVV,Valvoline Inc.,5.04B,-1.05%,2027706,1.66B
+154,REYN,Reynolds Consumer Products Inc.,5.03B,-2.88%,709136,3.70B
+155,IBP,"Installed Building Products, Inc.",4.98B,-0.13%,275180,2.91B
+156,SEE,Sealed Air Corporation,4.95B,-0.32%,662712,5.40B
+157,FIVE,"Five Below, Inc.",4.88B,-1.61%,1268851,3.82B
+158,MOD,Modine Manufacturing Company,4.87B,-0.38%,1770869,2.54B
+159,COLM,Columbia Sportswear Company,4.84B,2.41%,767400,3.37B
+160,RUSHA,"Rush Enterprises, Inc.",4.78B,1.65%,191626,7.82B
+161,RUSHB,"Rush Enterprises, Inc.",4.72B,-0.50%,18603,7.82B
+162,SON,Sonoco Products Company,4.69B,-0.91%,596953,6.57B
+163,KBH,KB Home,4.69B,1.28%,1009023,6.93B
+164,KTB,"Kontoor Brands, Inc.",4.62B,0.25%,398623,2.58B
+165,SHAK,Shake Shack Inc.,4.61B,-0.79%,1399446,1.21B
+166,FTDR,"Frontdoor, Inc.",4.51B,1.02%,423054,1.83B
+167,FUN,Six Flags Entertainment Corporation,4.34B,0.89%,743337,2.39B
+168,BC,Brunswick Corporation,4.33B,0.92%,434530,5.24B
+169,PVH,PVH Corp.,4.32B,0.27%,669735,8.77B
+170,CVCO,"Cavco Industries, Inc.",4.31B,0.56%,29451,1.93B
+171,ATAT,Atour Lifestyle Holdings Limited,4.24B,4.16%,1946312,950.76M
+172,HGV,Hilton Grand Vacations Inc.,4.21B,0.99%,527490,4.24B
+173,BOOT,"Boot Barn Holdings, Inc.",4.20B,1.86%,895944,1.85B
+174,SGHC,Super Group (SGHC) Limited,4.18B,0.36%,654247,1.74B
+175,M,"Macy's, Inc.",4.18B,-0.46%,4202199,23.37B
+176,CARG,"CarGurus, Inc.",4.12B,-0.87%,441423,888.97M
+177,GOLF,Acushnet Holdings Corp.,4.06B,-2.20%,445341,2.42B
+178,JWN,"Nordstrom, Inc.",4.02B,0.08%,845429,15.11B
+179,DORM,"Dorman Products, Inc.",3.87B,0.73%,54954,1.97B
+180,TNL,Travel + Leisure Co.,3.86B,0.57%,479043,3.83B
+181,PTON,"Peloton Interactive, Inc.",3.81B,-3.74%,35612088,2.62B
+182,RSI,"Rush Street Interactive, Inc.",3.77B,6.17%,2638930,863.77M
+183,ASO,"Academy Sports and Outdoors, Inc.",3.72B,-0.11%,841090,6.05B
+184,ACVA,ACV Auctions Inc.,3.62B,0.02%,869264,596.02M
+185,IGT,International Game Technology PLC,3.52B,1.75%,1740481,4.32B
+186,PENN,"PENN Entertainment, Inc.",3.40B,1.29%,3560059,6.30B
+187,TPH,"Tri Pointe Homes, Inc.",3.39B,0.67%,586401,4.50B
+188,HOG,"Harley-Davidson, Inc.",3.28B,-0.54%,1722111,5.19B
+189,MHO,"M/I Homes, Inc.",3.24B,1.18%,300475,4.50B
+190,YETI,"YETI Holdings, Inc.",3.23B,1.17%,2150861,1.83B
+191,PATK,"Patrick Industries, Inc.",3.22B,1.24%,253926,3.72B
+192,PTVE,Pactiv Evergreen Inc.,3.20B,0.17%,691973,5.20B
+193,DOOO,BRP Inc.,3.15B,1.15%,115297,6.28B
+194,SG,"Sweetgreen, Inc.",3.15B,0.11%,2822879,668.95M
+195,UAA,"Under Armour, Inc.",3.05B,-2.47%,8886471,5.32B
+196,VAC,Marriott Vacations Worldwide Corporation,3.02B,1.43%,416705,3.19B
+197,UA,"Under Armour, Inc.",2.95B,-1.49%,4127431,5.32B
+198,GEF.B,"Greif, Inc.",2.92B,0.58%,3706,5.45B
+199,WEN,The Wendy's Company,2.91B,-3.12%,8277821,2.25B
+200,PRKS,United Parks & Resorts Inc.,2.89B,-0.10%,404401,1.73B
+201,GEF,"Greif, Inc.",2.88B,0.56%,96180,5.45B
+202,SHOO,"Steven Madden, Ltd.",2.86B,-0.10%,715387,2.22B
+203,AAP,"Advance Auto Parts, Inc.",2.84B,-1.48%,901580,11.19B
+204,LCII,LCI Industries,2.81B,0.96%,232510,3.74B
+205,AEO,"American Eagle Outfitters, Inc.",2.76B,0.28%,2931910,5.40B
+206,GT,The Goodyear Tire & Rubber Company,2.73B,17.26%,21622031,18.88B
+207,CAKE,The Cheesecake Factory Incorporated,2.72B,1.58%,1473150,3.54B
+208,GRBK,"Green Brick Partners, Inc.",2.70B,0.71%,175441,1.98B
+209,QS,QuantumScape Corporation,2.68B,1.16%,14776173,-
+210,DRVN,Driven Brands Holdings Inc.,2.66B,-0.25%,483335,2.33B
+211,CPRI,Capri Holdings Limited,2.65B,-0.75%,2160306,4.63B
+212,MLCO,Melco Resorts & Entertainment Limited,2.63B,9.04%,10534836,4.54B
+213,VSCO,Victoria's Secret & Co.,2.58B,1.08%,1411124,6.21B
+214,MCW,"Mister Car Wash, Inc.",2.54B,-0.63%,673934,973.70M
+215,AIN,Albany International Corp.,2.53B,0.19%,126326,1.27B
+216,PII,Polaris Inc.,2.51B,1.53%,869979,7.27B
+217,SAH,"Sonic Automotive, Inc.",2.51B,-0.16%,174144,14.22B
+218,TRIP,"Tripadvisor, Inc.",2.48B,0.34%,1840500,1.81B
+219,DAN,Dana Incorporated,2.37B,1.62%,1128300,10.44B
+220,OSW,OneSpaWorld Holdings Limited,2.34B,0.13%,907615,872.62M
+221,SIG,Signet Jewelers Limited,2.34B,1.90%,1426602,6.85B
+222,PSNY,Polestar Automotive Holding UK PLC,2.32B,-0.90%,3580421,2.05B
+223,PSNYW,Polestar Automotive Holding UK PLC,2.32B,4.80%,157650,2.05B
+224,VC,Visteon Corporation,2.30B,1.95%,529266,3.92B
+225,CWH,"Camping World Holdings, Inc.",2.28B,-0.87%,911199,6.00B
+226,ZGN,Ermenegildo Zegna N.V.,2.25B,-1.87%,822787,2.10B
+227,HSAI,Hesai Group,2.25B,-2.00%,3648296,273.52M
+228,KAR,"OPENLANE, Inc.",2.20B,0.19%,445730,1.69B
+229,RVLV,"Revolve Group, Inc.",2.20B,-1.49%,1016099,1.09B
+230,BKE,"The Buckle, Inc.",2.16B,1.64%,469454,1.22B
+231,MBC,"MasterBrand, Inc.",2.15B,1.50%,567104,2.71B
+232,PHIN,PHINIA Inc.,2.11B,5.16%,631542,3.40B
+233,DFH,"Dream Finders Homes, Inc.",2.10B,1.90%,288082,4.03B
+234,HBI,Hanesbrands Inc.,2.08B,-5.92%,12677921,3.51B
+235,LGIH,"LGI Homes, Inc.",2.00B,0.32%,150445,2.25B
+236,GTX,Garrett Motion Inc.,1.96B,1.10%,554453,3.58B
+237,FL,"Foot Locker, Inc.",1.93B,2.42%,2802787,8.12B
+238,CRI,"Carter's, Inc.",1.91B,2.24%,1093974,2.84B
+239,LZB,La-Z-Boy Incorporated,1.89B,-1.75%,639120,2.07B
+240,MSGE,Madison Square Garden Entertainment Corp.,1.81B,-0.79%,298932,960.52M
+241,SVV,"Savers Value Village, Inc.",1.80B,-0.53%,279893,1.52B
+242,ARCO,Arcos Dorados Holdings Inc.,1.78B,0.95%,777210,4.50B
+243,OI,"O-I Glass, Inc.",1.78B,-1.11%,651893,6.53B
+244,ARHS,"Arhaus, Inc.",1.77B,1.12%,1709433,1.27B
+245,MCRI,"Monarch Casino & Resort, Inc.",1.74B,0.33%,133547,522.19M
+246,LOT,Lotus Technology Inc.,1.73B,6.69%,128312,1.01B
+247,PLYA,Playa Hotels & Resorts N.V.,1.62B,-0.15%,1976079,949.67M
+248,DESP,"Despegar.com, Corp.",1.62B,0.42%,942891,756.30M
+249,PZZA,"Papa John's International, Inc.",1.60B,-4.37%,3011265,2.10B
+250,AMBP,Ardagh Metal Packaging S.A.,1.57B,0.38%,405298,4.85B
+251,MLKN,"MillerKnoll, Inc.",1.55B,0.80%,232930,3.59B
+252,HDL,Super Hi International Holding Ltd.,1.53B,-3.69%,4677,759.89M
+253,SHCO,Soho House & Co Inc.,1.53B,-0.51%,145679,1.20B
+254,WWW,"Wolverine World Wide, Inc.",1.48B,-1.80%,1186685,1.79B
+255,ADNT,Adient plc,1.44B,-0.41%,632189,14.52B
+256,LEG,"Leggett & Platt, Incorporated",1.40B,4.50%,3408506,4.38B
+257,SCS,Steelcase Inc.,1.40B,-0.56%,446788,3.15B
+258,MODG,Topgolf Callaway Brands Corp.,1.34B,-4.09%,2241012,4.21B
+259,WINA,Winmark Corporation,1.33B,-0.79%,14156,81.78M
+260,KSS,Kohl's Corporation,1.30B,-1.18%,6698267,16.78B
+261,GIII,"G-III Apparel Group, Ltd.",1.30B,-1.91%,215510,3.11B
+262,WGO,"Winnebago Industries, Inc.",1.28B,1.53%,542145,2.84B
+263,FWRG,"First Watch Restaurant Group, Inc.",1.25B,0.54%,367130,997.25M
+264,CNNE,"Cannae Holdings, Inc.",1.24B,0.92%,234096,461.90M
+265,HEPS,D-Market Elektronik Hizmetler ve Ticaret A.S.,1.20B,1.10%,705337,1.17B
+266,EVRI,Everi Holdings Inc.,1.19B,-0.07%,242449,760.42M
+267,AMWD,American Woodmark Corporation,1.17B,0.95%,106499,1.79B
+268,OXM,"Oxford Industries, Inc.",1.16B,-1.89%,167893,1.53B
+269,XPEL,"XPEL, Inc.",1.15B,-0.26%,75188,418.41M
+270,CARS,Cars.com Inc.,1.14B,-1.35%,255346,718.33M
+271,LQDT,"Liquidity Services, Inc.",1.13B,2.16%,326476,414.32M
+272,PTLO,Portillo's Inc.,1.12B,-2.01%,1188053,713.80M
+273,THRM,Gentherm Incorporated,1.10B,0.17%,209510,1.47B
+274,FOXF,Fox Factory Holding Corp.,1.08B,0.39%,477954,1.37B
+275,CBRL,"Cracker Barrel Old Country Store, Inc.",1.05B,-4.21%,592671,3.49B
+276,ACEL,"Accel Entertainment, Inc.",1.01B,1.24%,417792,1.21B
+277,EYE,"National Vision Holdings, Inc.",978.86M,3.15%,2143274,2.18B
+278,GOOS,Canada Goose Holdings Inc.,977.07M,0.50%,587344,917.09M
+279,TRS,TriMas Corporation,968.85M,-0.46%,127995,906.52M
+280,OLPX,"Olaplex Holdings, Inc.",954.61M,-,913914,433.65M
+281,SBH,"Sally Beauty Holdings, Inc.",947.16M,-3.13%,3339481,3.72B
+282,MYTE,MYT Netherlands Parent B.V.,946.45M,-4.15%,174585,912.56M
+283,BLMN,"Bloomin' Brands, Inc.",941.76M,-0.98%,2039466,4.55B
+284,GDEN,"Golden Entertainment, Inc.",935.05M,0.56%,197491,733.31M
+285,KRUS,"Kura Sushi USA, Inc.",934.40M,1.79%,309643,250.84M
+286,FIGS,"FIGS, Inc.",933.96M,1.85%,1105438,548.64M
+287,EVGO,"EVgo, Inc.",919.58M,2.71%,2707145,239.31M
+288,UXIN,Uxin Limited,902.14M,1.91%,158565,232.10M
+289,ARKO,Arko Corp.,892.60M,3.35%,931168,8.97B
+290,REAL,"The RealReal, Inc.",876.43M,1.40%,3244696,579.86M
+291,XPOF,"Xponential Fitness, Inc.",837.09M,-6.17%,308374,326.72M
+292,WOOF,"Petco Health and Wellness Company, Inc.",813.19M,0.34%,4463562,6.24B
+293,HOV,"Hovnanian Enterprises, Inc.",804.39M,1.32%,50715,3.00B
+294,BJRI,"BJ's Restaurants, Inc.",797.67M,0.40%,236317,1.34B
+295,BZH,"Beazer Homes USA, Inc.",766.05M,2.12%,717476,2.41B
+296,ETD,Ethan Allen Interiors Inc.,750.95M,-1.37%,163754,626.65M
+297,MBUU,"Malibu Boats, Inc.",745.78M,3.18%,246971,733.99M
+298,BH,Biglari Holdings Inc.,744.12M,-0.43%,1985,361.66M
+299,ECX,ECARX Holdings Inc.,741.16M,4.85%,2402976,778.61M
+300,JACK,Jack in the Box Inc.,738.76M,-1.80%,521464,1.57B
+301,FNKO,"Funko, Inc.",735.44M,-2.65%,771067,1.05B
+302,MSC,Studio City International Holdings Limited,733.76M,1.60%,44344,627.53M
+303,MLR,"Miller Industries, Inc.",718.39M,-1.49%,65951,1.33B
+304,LIND,"Lindblad Expeditions Holdings, Inc.",717.60M,4.85%,463829,621.48M
+305,SFIX,"Stitch Fix, Inc.",686.22M,-1.10%,1263884,1.29B
+306,MVST,"Microvast Holdings, Inc.",673.25M,2.45%,7702982,370.99M
+307,RERE,ATRenew Inc.,671.62M,2.68%,707631,2.19B
+308,LEGH,Legacy Housing Corporation,671.36M,-2.46%,242178,163.72M
+309,SCVL,"Shoe Carnival, Inc.",667.96M,-0.61%,374672,1.22B
+310,SMP,"Standard Motor Products, Inc.",667.29M,-0.97%,71952,1.41B
+311,CURV,Torrid Holdings Inc.,661.01M,-0.47%,155832,1.12B
+312,KRT,Karat Packaging Inc.,644.38M,4.75%,36757,416.57M
+313,GES,"Guess?, Inc.",638.58M,0.65%,432549,2.95B
+314,PACK,Ranpak Holdings Corp.,637.00M,1.06%,194743,354.30M
+315,HZO,"MarineMax, Inc.",636.03M,-2.54%,170872,2.37B
+316,CSV,"Carriage Services, Inc.",627.19M,-2.37%,157778,405.33M
+317,ODP,The ODP Corporation,607.79M,-0.25%,205320,7.18B
+318,AXL,"American Axle & Manufacturing Holdings, Inc.",605.54M,8.42%,6301980,6.12B
+319,PLOW,"Douglas Dynamics, Inc.",592.59M,-0.43%,65421,559.20M
+320,MNRO,"Monro, Inc.",592.40M,3.51%,598710,1.21B
+321,GAMB,Gambling.com Group Limited,587.58M,1.89%,550353,124.40M
+322,CAL,"Caleres, Inc.",582.79M,-0.91%,518920,2.78B
+323,FLWS,"1-800-FLOWERS.COM, Inc.",578.13M,6.44%,831752,1.76B
+324,ZKH,ZKH Group Limited,563.82M,2.35%,106395,1.26B
+325,LVWR,"LiveWire Group, Inc.",530.48M,-,18958,26.63M
+326,JMIA,Jumia Technologies AG,508.22M,-0.24%,2561924,181.20M
+327,BBW,"Build-A-Bear Workshop, Inc.",499.83M,-,168808,495.24M
+328,SDA,SunCar Technology Group Inc.,495.46M,-2.70%,503277,425.99M
+329,AGS,"PlayAGS, Inc.",494.80M,-,164023,386.03M
+330,DADA,Dada Nexus Limited,488.43M,1.62%,1752000,1.42B
+331,CANG,Cango Inc.,480.08M,-0.65%,349156,38.02M
+332,RICK,"RCI Hospitality Holdings, Inc.",462.41M,2.09%,93008,293.18M
+333,GCO,Genesco Inc.,458.47M,1.94%,177340,2.32B
+334,MYE,"Myers Industries, Inc.",449.35M,0.17%,129214,823.48M
+335,CYD,China Yuchai International Limited,444.81M,5.44%,22672,2.64B
+336,MOV,"Movado Group, Inc.",431.82M,-1.91%,108830,658.33M
+337,BWMX,"Betterware de México, S.A.P.I. de C.V.",429.42M,2.04%,28969,700.82M
+338,DOGZ,Dogness (International) Corporation,420.75M,-2.05%,32864,14.85M
+339,CRMT,"America's Car-Mart, Inc.",414.78M,-1.74%,48117,1.36B
+340,SNBR,Sleep Number Corporation,411.63M,5.02%,214621,1.73B
+341,BYON,"Beyond, Inc.",405.49M,7.53%,2644387,1.48B
+342,NATH,"Nathan's Famous, Inc.",403.63M,-1.79%,37874,146.39M
+343,DIN,"Dine Brands Global, Inc.",395.95M,-2.73%,499777,813.84M
+344,JILL,"J.Jill, Inc.",394.40M,0.27%,66365,614.92M
+345,CDRO,"Codere Online Luxembourg, S.A.",375.30M,5.91%,106210,151.88M
+346,JAKK,"JAKKS Pacific, Inc.",374.44M,0.12%,130005,687.70M
+347,PBPB,Potbelly Corporation,370.92M,-2.44%,158497,471.72M
+348,LOCO,"El Pollo Loco Holdings, Inc.",370.05M,-1.28%,184020,470.97M
+349,LE,"Lands' End, Inc.",368.37M,1.97%,65951,1.44B
+350,HYLN,Hyliion Holdings Corp.,368.32M,-0.93%,488750,-
+351,SES,SES AI Corporation,367.80M,-1.92%,8411816,-
+352,LOVE,The Lovesac Company,362.98M,2.31%,189864,689.65M
+353,CHPT,"ChargePoint Holdings, Inc.",360.38M,3.64%,38390336,431.03M
+354,HVT,"Haverty Furniture Companies, Inc.",359.83M,-0.77%,96490,749.29M
+355,HVT.A,"Haverty Furniture Companies, Inc.",359.63M,-1.96%,116,749.29M
+356,BARK,"BARK, Inc.",344.58M,-1.99%,674730,490.26M
+357,WEYS,"Weyco Group, Inc.",343.43M,0.06%,4199,290.41M
+358,CVEO,Civeo Corporation,342.53M,-0.32%,54130,701.97M
+359,TTSH,"Tile Shop Holdings, Inc.",340.30M,0.79%,27628,352.08M
+360,HLLY,Holley Inc.,337.12M,-,103747,617.88M
+361,BNED,"Barnes & Noble Education, Inc.",335.07M,1.56%,253258,1.56B
+362,MCFT,"MasterCraft Boat Holdings, Inc.",320.98M,0.52%,44720,311.26M
+363,COOK,"Traeger, Inc.",319.97M,-0.41%,63684,598.91M
+364,ONEW,OneWater Marine Inc.,311.25M,-2.35%,78637,1.78B
+365,JOUT,Johnson Outdoors Inc.,309.20M,1.72%,22523,561.85M
+366,MPX,Marine Products Corporation,308.60M,-1.55%,20112,236.56M
+367,TDUP,ThredUp Inc.,302.60M,-0.37%,476416,313.76M
+368,ZUMZ,Zumiez Inc.,302.35M,-1.38%,122433,891.86M
+369,EM,Smart Share Global Limited,296.92M,-,413009,269.75M
+370,INSE,"Inspired Entertainment, Inc.",291.03M,0.18%,117721,297.90M
+371,IRBT,iRobot Corporation,290.00M,1.61%,2618439,817.36M
+372,GHG,GreenTree Hospitality Group Ltd.,289.40M,5.95%,18143,201.17M
+373,LESL,"Leslie's, Inc.",288.95M,-1.89%,6512895,1.33B
+374,FLXS,"Flexsteel Industries, Inc.",272.16M,-3.28%,31881,430.53M
+375,SLDP,"Solid Power, Inc.",250.74M,1.46%,2364128,18.03M
+376,DENN,Denny's Corporation,249.46M,-9.50%,3840070,452.33M
+377,DBI,Designer Brands Inc.,247.79M,1.37%,1299869,3.05B
+378,SGC,"Superior Group of Companies, Inc.",242.67M,-1.20%,16706,567.51M
+379,UHG,"United Homes Group, Inc.",239.60M,-3.54%,50875,445.73M
+380,UHGWW,"United Homes Group, Inc.",239.60M,2.53%,960,445.73M
+381,CTRN,"Citi Trends, Inc.",236.77M,1.04%,51921,757.09M
+382,CPS,Cooper-Standard Holdings Inc.,234.08M,-9.27%,989122,2.73B
+383,LAKE,"Lakeland Industries, Inc.",228.25M,-1.88%,20346,151.82M
+384,HBB,Hamilton Beach Brands Holding Company,226.68M,0.61%,15328,647.83M
+385,AOUT,"American Outdoor Brands, Inc.",219.54M,1.18%,55698,201.60M
+386,KFS,Kingsway Financial Services Inc.,217.00M,-0.38%,14301,108.63M
+387,BZUN,Baozun Inc.,216.46M,-1.57%,608399,1.31B
+388,LAZR,"Luminar Technologies, Inc.",214.76M,-2.27%,2155601,75.03M
+389,LANV,Lanvin Group Holdings Limited,211.18M,13.21%,64009,409.96M
+390,ESCA,"Escalade, Incorporated",209.41M,-1.50%,13605,253.07M
+391,LOGC,ContextLogic Inc.,208.70M,-3.41%,132471,96.00M
+392,STRT,Strattec Security Corporation,203.81M,-2.92%,46564,552.80M
+393,FLL,"Full House Resorts, Inc.",194.03M,0.55%,117949,279.13M
+394,VIRC,Virco Mfg. Corporation,190.10M,1.21%,119749,280.38M
+395,KEQU,Kewaunee Scientific Corporation,189.74M,-5.17%,20149,199.64M
+396,CLAR,Clarus Corporation,186.06M,-2.81%,43517,269.41M
+397,AKA,a.k.a. Brands Holding Corp.,183.01M,-0.64%,23540,564.59M
+398,NEGG,"Newegg Commerce, Inc.",182.33M,5.17%,722435,1.39B
+399,MPAA,"Motorcar Parts of America, Inc.",182.13M,8.52%,219175,753.73M
+400,GENK,"GEN Restaurant Group, Inc.",180.40M,-2.31%,38063,198.83M
+401,NIU,Niu Technologies,178.48M,5.02%,690931,420.24M
+402,RCKY,"Rocky Brands, Inc.",177.48M,-0.75%,16060,451.67M
+403,PLBY,"PLBY Group, Inc.",175.41M,-4.41%,533300,124.76M
+404,ELA,Envela Corporation,175.21M,-0.74%,16694,165.95M
+405,MED,"Medifast, Inc.",172.67M,1.12%,235933,674.48M
+406,NWTN,NWTN Inc.,166.56M,-3.00%,16382,583.00K
+407,QRTEB,"Qurate Retail, Inc.",165.30M,0.46%,1366,10.24B
+408,INVZ,Innoviz Technologies Ltd.,165.14M,7.03%,15076421,33.16M
+409,BRLT,"Brilliant Earth Group, Inc.",163.60M,-2.35%,27259,426.98M
+410,RMBL,"RumbleOn, Inc.",159.74M,-,49830,1.25B
+411,REE,REE Automotive Ltd.,157.39M,3.72%,15834,626.00K
+412,DIBS,"1stdibs.Com, Inc.",151.16M,-0.24%,38142,86.41M
+413,QRTEA,"Qurate Retail, Inc.",149.02M,1.49%,873581,10.24B
+414,BRAG,Bragg Gaming Group Inc.,138.73M,1.28%,73228,109.52M
+415,HOFT,Hooker Furnishings Corporation,138.30M,-0.76%,19592,389.78M
+416,DXLG,"Destination XL Group, Inc.",135.23M,-0.40%,52484,484.95M
+417,CAAS,"China Automotive Systems, Inc.",134.33M,4.95%,90320,621.38M
+418,BSET,"Bassett Furniture Industries, Incorporated",133.85M,2.97%,24709,329.92M
+419,GGR,Gogoro Inc.,131.88M,11.53%,824218,329.04M
+420,MAMO,Massimo Group,125.40M,0.66%,168895,130.71M
+421,PLCE,"The Children's Place, Inc.",124.31M,3.29%,328975,1.43B
+422,VCSA,"Vacasa, Inc.",119.17M,-0.19%,109058,949.94M
+423,SRI,"Stoneridge, Inc.",118.23M,2.15%,217256,919.56M
+424,TLYS,"Tilly's, Inc.",116.69M,-0.77%,66163,595.19M
+425,TOUR,Tuniu Corporation,116.57M,-1.95%,710070,72.83M
+426,LCUT,"Lifetime Brands, Inc.",115.22M,-1.14%,31561,670.89M
+427,PRPL,"Purple Innovation, Inc.",112.02M,0.97%,298899,504.84M
+428,UFI,"Unifi, Inc.",106.80M,3.01%,92907,592.70M
+429,CPHC,Canterbury Park Holding Corporation,104.41M,1.46%,1097,62.11M
+430,KNDI,"Kandi Technologies Group, Inc.",104.15M,3.42%,97841,118.13M
+431,VIOT,"Viomi Technology Co., Ltd",103.71M,0.66%,101065,306.75M
+432,DLTH,Duluth Holdings Inc.,103.07M,-1.68%,5732,630.97M
+433,BRIA,Brillia Inc,101.76M,-2.10%,7914,55.76M
+434,STKS,"The ONE Group Hospitality, Inc.",99.35M,-1.23%,88507,541.40M
+435,CNTY,"Century Casinos, Inc.",98.80M,1.58%,31272,581.91M
+436,THCH,TH International Limited,98.59M,5.76%,23200,207.03M
+437,VRA,"Vera Bradley, Inc.",93.16M,0.90%,87972,405.27M
+438,FOSL,"Fossil Group, Inc.",92.03M,-,171647,1.22B
+439,DTC,"Solo Brands, Inc.",91.33M,2.92%,120443,476.33M
+440,RRGB,"Red Robin Gourmet Burgers, Inc.",86.96M,-3.29%,362988,1.27B
+441,GORV,"Lazydays Holdings, Inc.",86.76M,-0.19%,18098,920.77M
+442,GRWG,GrowGeneration Corp.,84.72M,1.42%,482130,200.88M
+443,GAN,GAN Limited,79.75M,-0.57%,299179,134.02M
+444,WPRT,Westport Fuel Systems Inc.,78.84M,2.46%,35710,314.36M
+445,RECT,Rectitude Holdings Ltd,75.76M,8.40%,8675,30.67M
+446,FFIE,Faraday Future Intelligent Electric Inc.,72.53M,-9.60%,36403990,537.00K
+447,HOUR,"Hour Loop, Inc.",70.99M,-2.42%,37487,143.31M
+448,NDLS,Noodles & Company,70.80M,-6.06%,177721,495.82M
+449,SPWH,"Sportsman's Warehouse Holdings, Inc.",67.56M,2.89%,432490,1.23B
+450,YYGH,YY Group Holding Limited,67.14M,1.85%,97737,37.37M
+451,CULP,"Culp, Inc.",66.94M,-1.84%,2997,222.16M
+452,CATO,The Cato Corporation,66.80M,-1.70%,25508,666.78M
+453,CVGI,"Commercial Vehicle Group, Inc.",66.64M,-,265387,913.00M
+454,FATBB,FAT Brands Inc.,65.61M,0.67%,4018,606.01M
+455,FAT,FAT Brands Inc.,65.61M,-4.82%,46627,606.01M
+456,WW,"WW International, Inc.",64.70M,-1.81%,1307864,807.47M
+457,AZI,Autozi Internet Technology (Global) Ltd.,63.54M,0.08%,42391,124.74M
+458,PRTS,"CarParts.com, Inc.",63.14M,-0.90%,123096,611.71M
+459,NHTC,Natural Health Trends Corp.,60.48M,1.93%,88299,42.96M
+460,BIRD,"Allbirds, Inc.",60.13M,0.13%,46993,205.90M
+461,YTRA,"Yatra Online, Inc.",59.64M,-0.97%,161760,79.33M
+462,RGS,Regis Corporation,58.34M,5.88%,21843,191.34M
+463,SUP,"Superior Industries International, Inc.",56.62M,-1.01%,41618,1.27B
+464,NTZ,Natuzzi S.p.A.,53.39M,-1.07%,1230,365.85M
+465,ISPO,Inspirato Incorporated,50.07M,1.76%,37386,287.45M
+466,SYPR,"Sypris Solutions, Inc.",47.98M,1.66%,19650,141.47M
+467,BDL,"Flanigan's Enterprises, Inc.",46.99M,0.16%,15,193.23M
+468,JRSH,"Jerash Holdings (US), Inc.",46.60M,-0.39%,36616,138.14M
+469,CRWS,"Crown Crafts, Inc.",44.59M,0.70%,6718,86.60M
+470,TLF,"Tandy Leather Factory, Inc.",44.34M,1.25%,44303,74.76M
+471,AGH,Aureus Greenway Holdings Inc.,43.72M,-9.22%,176536,3.24M
+472,SPHL,Springview Holdings Ltd,41.93M,-1.52%,10286,11.02M
+473,ARKR,Ark Restaurants Corp.,40.69M,1.53%,1692,181.05M
+474,JZXN,"Jiuzi Holdings, Inc.",39.97M,-0.26%,39743,7.60M
+475,VNCE,Vince Holding Corp.,38.33M,3.05%,65219,288.81M
+476,RAVE,"Rave Restaurant Group, Inc.",37.51M,6.25%,11127,12.24M
+477,LVLU,"Lulu's Fashion Lounge Holdings, Inc.",35.20M,1.33%,20209,324.70M
+478,ROLR,"High Roller Technologies, Inc.",33.40M,-3.81%,32279,27.02M
+479,SOND,Sonder Holdings Inc.,32.99M,8.73%,84702,624.46M
+480,ECDA,"ECD Automotive Design, Inc.",32.18M,0.11%,20504,25.73M
+481,BGFV,Big 5 Sporting Goods Corporation,31.68M,-1.37%,92693,810.20M
+482,INTG,The InterGroup Corporation,30.67M,3.89%,1143,59.66M
+483,CENN,Cenntro Inc.,30.47M,1.25%,127977,37.05M
+484,LIVE,Live Ventures Incorporated,30.07M,5.68%,1537,466.76M
+485,RENT,"Rent the Runway, Inc.",27.80M,-1.10%,8809,305.60M
+486,WKSP,Worksport Ltd.,27.37M,-2.24%,868354,6.40M
+487,OESX,"Orion Energy Systems, Inc.",27.35M,2.49%,43645,85.26M
+488,GTIM,Good Times Restaurants Inc.,26.07M,-1.21%,21949,145.49M
+489,FTEL,Fitell Corporation,24.35M,35.79%,8063066,4.47M
+490,IPW,iPower Inc.,23.84M,4.78%,58064,80.84M
+491,WKHS,Workhorse Group Inc.,23.64M,-0.91%,2085156,9.10M
+492,OCG,Oriental Culture Holding LTD,23.49M,-0.40%,3448,1.23M
+493,BGI,Birks Group Inc.,23.37M,10.00%,577130,131.60M
+494,ZOOZ,ZOOZ Power Ltd.,22.42M,-3.21%,4120,506.66K
+495,NAAS,NaaS Technology Inc.,21.28M,-3.01%,522526,43.26M
+496,KIRK,"Kirkland's, Inc.",20.33M,-0.64%,69190,458.41M
+497,YOSH,Yoshiharu Global Co.,19.92M,19.05%,168201,11.65M
+498,PNST,Pinstripes Holdings Inc.,19.55M,-1.80%,78716,123.58M
+499,LITB,"LightInTheBox Holding Co., Ltd.",19.49M,3.92%,5459,333.09M
+500,SAG,SAG Holdings Limited,19.36M,-0.51%,14140,56.39M
+501,LTRY,Lottery.com Inc.,19.18M,13.48%,10422143,6.14M
+502,YHGJ,Yunhong Green CTI Ltd.,17.84M,4.53%,10117,18.56M
+503,MOGU,MOGU Inc.,17.42M,-0.47%,3897,19.80M
+504,MGIH,Millennium Group International Holdings Limited,17.33M,-1.28%,20587,38.53M
+505,ATER,"Aterian, Inc.",16.92M,3.13%,61217,107.19M
+506,FRSX,Foresight Autonomous Holdings Ltd.,16.63M,2.96%,328852,473.00K
+507,PEV,Phoenix Motor Inc.,15.67M,-20.18%,10023627,26.12M
+508,TKLF,"Tokyo Lifestyle Co., Ltd.",15.43M,1.05%,1654,219.52M
+509,REBN,"Reborn Coffee, Inc.",14.73M,-2.91%,184434,5.50M
+510,NCL,Northann Corp.,14.64M,0.76%,493260,15.58M
+511,PMNT,Perfect Moment Ltd.,14.56M,4.93%,59987,21.31M
+512,JL,J-Long Group Limited,13.85M,14.84%,78261,28.38M
+513,JBDI,JBDI Holdings Limited,13.79M,1.90%,80030,9.39M
+514,LOBO,Lobo EV Technologies Ltd.,13.57M,-1.76%,3984,19.47M
+515,CHSN,Chanson International Holding,13.32M,4.90%,1438731,15.98M
+516,FLYE,"Fly-E Group, Inc.",12.61M,6.45%,368448,30.30M
+517,PETZ,"TDH Holdings, Inc.",12.33M,-1.28%,4928,3.28M
+518,AIEV,"Thunder Power Holdings, Inc.",12.22M,-5.49%,209544,-
+519,MULN,"Mullen Automotive, Inc.",12.17M,-12.25%,17173773,1.09M
+520,UCAR,U Power Limited,11.42M,-3.98%,22607,4.27M
+521,BTBD,"BT Brands, Inc.",11.02M,-6.05%,11856,14.65M
+522,NCI,Neo-Concept International Group Holdings Limited,10.08M,-3.99%,44912,22.48M
+523,HWH,HWH International Inc.,10.06M,-4.21%,176812,1.17M
+524,SRM,"SRM Entertainment, Inc.",9.71M,95.53%,253004408,4.59M
+525,XELB,"Xcel Brands, Inc.",9.61M,14.83%,61301,9.34M
+526,MI,NFT Limited,9.51M,-11.74%,35006,1.27M
+527,CJET,"Chijet Motor Company, Inc.",9.37M,-0.51%,10128,10.28M
+528,LGCB,Linkage Global Inc,9.27M,-3.18%,454204,10.29M
+529,NTRP,"NextTrip, Inc.",8.82M,-6.58%,28447,623.66K
+530,YJ,Yunji Inc.,8.65M,5.39%,4029,66.96M
+531,MMA,Mixed Martial Arts Group Limited,8.27M,-1.10%,83474,375.18K
+532,FGI,FGI Industries Ltd.,8.05M,-6.49%,727,127.18M
+533,SPGC,"Sacks Parente Golf, Inc.",7.92M,49.14%,131056147,2.49M
+534,DSS,"DSS, Inc.",6.91M,4.40%,4312,25.02M
+535,CREV,Carbon Revolution Public Limited Company,6.90M,-2.90%,16935,39.26M
+536,EFOI,"Energy Focus, Inc.",6.79M,6.61%,44472,5.98M
+537,YYAI,Connexa Sports Technologies Inc.,6.54M,7.91%,376458,-
+538,WNW,Meiwu Technology Company Limited,6.52M,-1.51%,926455,380.35K
+539,JWEL,Jowell Global Ltd.,6.48M,4.37%,2818,160.01M
+540,MRM,MEDIROM Healthcare Technologies Inc.,6.32M,-6.98%,30444,44.46M
+541,FORD,"Forward Industries, Inc.",6.23M,-3.58%,17817,29.66M
+542,VEEE,Twin Vee Powercats Co.,6.21M,-2.88%,64397,20.95M
+543,EVTV,"Envirotech Vehicles, Inc.",5.90M,0.09%,65753,1.73M
+544,GDHG,Golden Heaven Group Holdings Ltd.,5.86M,23.48%,319208,22.33M
+545,EJH,E-Home Household Service Holdings Limited,5.42M,-,252921,50.69M
+546,CTNT,Cheetah Net Supply Chain Service Inc.,4.96M,2.06%,17156,7.70M
+547,AYRO,"Ayro, Inc.",4.63M,7.36%,255442,221.67K
+548,OCTO,Eightco Holdings Inc.,4.61M,-0.58%,33795,39.84M
+549,ZAPP,Zapp Electric Vehicles Group Limited,4.48M,6.95%,318903,17.44K
+550,CTHR,"Charles & Colvard, Ltd.",4.19M,-0.72%,6782,23.68M
+551,NVFY,"Nova LifeStyle, Inc.",4.18M,-4.13%,4723,9.96M
+552,KXIN,Kaixin Holdings,4.13M,6.06%,538975,12.68M
+553,VMAR,Vision Marine Technologies Inc.,4.06M,-4.31%,318325,2.11M
+554,JXG,JX Luxventure Group Inc.,3.73M,-0.02%,5601,38.49M
+555,SBET,"SharpLink Gaming, Inc.",3.26M,2.12%,647706,3.87M
+556,EZGO,EZGO Technologies Ltd.,2.81M,0.92%,56245,21.13M
+557,IVP,"Inspire Veterinary Partners, Inc.",2.72M,-6.82%,102677,17.05M
+558,AREB,"American Rebel Holdings, Inc.",2.66M,0.93%,63332,14.45M
+559,NVVE,Nuvve Holding Corp.,2.65M,1.03%,24360,5.14M
+560,TRNR,Interactive Strength Inc.,1.84M,3.15%,234923,3.18M
+561,BQ,Boqii Holding Limited,1.53M,1.52%,6252,81.21M
+562,JFBR,Jeffs' Brands Ltd,1.41M,-4.85%,53379,12.34M
+563,VLCN,"Volcon, Inc.",616.99K,-9.84%,2132969,4.13M

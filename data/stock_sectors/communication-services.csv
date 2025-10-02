@@ -1,0 +1,249 @@
+,Symbol,Company Name,Market Cap,% Change,Volume,Revenue
+0,GOOGL,Alphabet Inc.,"2,257.95B",-0.49%,20390327,350.02B
+1,META,"Meta Platforms, Inc.","1,866.47B",1.11%,16839183,164.50B
+2,NFLX,"Netflix, Inc.",452.82B,1.43%,3125806,39.00B
+3,TMUS,"T-Mobile US, Inc.",309.20B,2.16%,4823396,81.40B
+4,DIS,The Walt Disney Company,199.54B,0.72%,5948323,92.50B
+5,T,AT&T Inc.,185.70B,0.94%,31438834,122.34B
+6,VZ,Verizon Communications Inc.,172.56B,-0.12%,10131323,134.79B
+7,CMCSA,Comcast Corporation,133.81B,0.03%,17706676,123.73B
+8,SPOT,Spotify Technology S.A.,130.09B,-1.56%,2119844,16.23B
+9,DASH,"DoorDash, Inc.",88.64B,3.76%,6857898,10.72B
+10,NTES,"NetEase, Inc.",68.43B,-1.25%,1465798,15.07B
+11,CHTR,"Charter Communications, Inc.",57.08B,-0.14%,646011,55.09B
+12,AMX,"América Móvil, S.A.B. de C.V.",46.68B,3.03%,2383679,41.71B
+13,RBLX,Roblox Corporation,44.48B,1.86%,5493603,3.60B
+14,TTWO,"Take-Two Interactive Software, Inc.",36.85B,-0.63%,1451532,5.45B
+15,RDDT,"Reddit, Inc.",35.53B,-4.18%,8389738,1.30B
+16,LYV,"Live Nation Entertainment, Inc.",35.46B,0.77%,1461204,23.32B
+17,BIDU,"Baidu, Inc.",34.18B,0.92%,11543025,19.10B
+18,EA,Electronic Arts Inc.,33.72B,-0.32%,2233644,7.35B
+19,TKO,"TKO Group Holdings, Inc.",29.98B,0.58%,1320722,2.78B
+20,CHT,"Chunghwa Telecom Co., Ltd.",29.76B,-0.23%,68406,7.02B
+21,PINS,"Pinterest, Inc.",26.36B,-0.56%,7697212,3.65B
+22,WBD,"Warner Bros. Discovery, Inc.",25.37B,1.32%,22009474,39.58B
+23,FOXA,Fox Corporation,25.22B,0.32%,3509481,15.18B
+24,TEF,"Telefónica, S.A.",24.50B,-1.38%,452333,45.25B
+25,FWONK,Formula One Group,24.50B,-3.62%,2319711,3.72B
+26,FWONA,Formula One Group,24.32B,-2.53%,187974,3.72B
+27,TU,TELUS Corporation,23.30B,0.85%,3463820,14.00B
+28,BCE,BCE Inc.,21.75B,0.80%,2282416,18.11B
+29,TME,Tencent Music Entertainment Group,21.53B,6.66%,12512590,3.97B
+30,VOD,Vodafone Group Public Limited Company,21.30B,-0.83%,7861203,41.28B
+31,Z,"Zillow Group, Inc.",19.21B,1.60%,2289841,2.24B
+32,WMG,Warner Music Group Corp.,18.89B,3.39%,3108129,6.34B
+33,SNAP,Snap Inc.,18.41B,-3.56%,17275720,5.36B
+34,NWSA,News Corporation,17.14B,2.37%,2627116,10.25B
+35,EDR,"Endeavor Group Holdings, Inc.",16.47B,-0.93%,237233,7.48B
+36,OMC,Omnicom Group Inc.,16.15B,0.28%,3063842,15.69B
+37,RCI,Rogers Communications Inc.,15.45B,-0.81%,833101,14.32B
+38,TLK,Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk,15.41B,2.04%,384324,9.92B
+39,VIV,Telefônica Brasil S.A.,15.35B,1.73%,855361,10.06B
+40,ROKU,"Roku, Inc.",14.38B,14.14%,18340877,4.11B
+41,LBRDK,Liberty Broadband Corporation,11.69B,0.64%,312999,1.00B
+42,PSO,Pearson plc,11.26B,0.53%,214377,4.49B
+43,NBIS,Nebius Group N.V.,10.48B,6.69%,34798196,8.66B
+44,WPP,WPP plc,10.45B,-1.21%,148569,18.77B
+45,IPG,"The Interpublic Group of Companies, Inc.",10.08B,0.33%,5974636,9.19B
+46,SIRI,Sirius XM Holdings Inc.,9.18B,2.53%,4653002,8.70B
+47,BILI,Bilibili Inc.,9.14B,10.95%,18208252,3.63B
+48,FYBR,"Frontier Communications Parent, Inc.",8.90B,-0.03%,1836880,5.86B
+49,MTCH,"Match Group, Inc.",8.73B,2.00%,4275423,3.48B
+50,SKM,"SK Telecom Co., Ltd.",8.33B,0.23%,147821,12.14B
+51,NYT,The New York Times Company,8.16B,-1.97%,1993257,2.59B
+52,KT,KT Corporation,8.02B,1.54%,1398452,17.89B
+53,PARA,Paramount Global,7.54B,4.53%,15125064,28.87B
+54,TIMB,TIM S.A.,7.42B,0.66%,1233113,4.11B
+55,LLYVK,Liberty Live Group,7.37B,0.93%,125563,-
+56,LLYVA,Liberty Live Group,7.34B,1.05%,60635,-
+57,BZ,Kanzhun Limited,7.18B,3.71%,6580945,1.01B
+58,DJT,Trump Media & Technology Group Corp.,6.59B,-0.91%,3029004,3.62M
+59,TKC,Turkcell Iletisim Hizmetleri A.S.,6.39B,-1.60%,212866,3.32B
+60,USM,United States Cellular Corporation,5.81B,2.60%,86335,3.80B
+61,TEO,Telecom Argentina S.A.,5.45B,-1.51%,107008,1.78B
+62,PHI,PLDT Inc.,5.09B,1.17%,35446,3.85B
+63,MSGS,Madison Square Garden Sports Corp.,5.08B,0.32%,77845,1.07B
+64,NXST,"Nexstar Media Group, Inc.",4.76B,1.71%,261797,5.22B
+65,LUMN,"Lumen Technologies, Inc.",4.67B,-2.34%,7796573,13.11B
+66,TIGO,Millicom International Cellular S.A.,4.57B,-0.77%,438013,5.85B
+67,TDS,"Telephone and Data Systems, Inc.",4.50B,2.95%,555607,5.04B
+68,IAC,IAC Inc.,4.06B,-1.98%,2032758,3.81B
+69,LBTYK,Liberty Global Ltd.,3.99B,0.27%,1112066,7.67B
+70,LBTYB,Liberty Global Ltd.,3.99B,-0.77%,40,7.67B
+71,CNK,"Cinemark Holdings, Inc.",3.91B,0.12%,1905654,2.87B
+72,CCOI,"Cogent Communications Holdings, Inc.",3.89B,-0.80%,139920,976.01M
+73,ATHM,Autohome Inc.,3.65B,1.65%,544719,1.02B
+74,IRDM,Iridium Communications Inc.,3.44B,-1.13%,1839826,830.68M
+75,VEON,VEON Ltd.,3.20B,-0.96%,175740,3.96B
+76,TGNA,TEGNA Inc.,2.93B,0.11%,644322,2.96B
+77,GSAT,"Globalstar, Inc.",2.86B,2.53%,827603,241.58M
+78,MGNI,"Magnite, Inc.",2.81B,2.62%,2085506,661.13M
+79,PLTK,Playtika Holding Corp.,2.77B,-0.40%,644547,2.54B
+80,WB,Weibo Corporation,2.70B,1.93%,2761814,1.76B
+81,MANU,Manchester United plc,2.65B,-0.51%,323001,868.15M
+82,BATRA,"Atlanta Braves Holdings, Inc.",2.54B,-0.23%,32652,678.38M
+83,YY,JOYY Inc.,2.54B,1.20%,364780,2.26B
+84,BATRK,"Atlanta Braves Holdings, Inc.",2.48B,-0.67%,197432,678.38M
+85,YELP,Yelp Inc.,2.46B,-7.92%,1477254,1.41B
+86,LGF.A,Lions Gate Entertainment Corp.,2.44B,-0.59%,565940,3.87B
+87,IQ,"iQIYI, Inc.",2.44B,0.79%,37867494,4.32B
+88,CRTO,Criteo S.A.,2.37B,-0.61%,244555,1.93B
+89,GENI,Genius Sports Limited,2.29B,1.44%,2403804,462.54M
+90,ZD,"Ziff Davis, Inc.",2.28B,-0.65%,165294,1.38B
+91,WLY,"John Wiley & Sons, Inc.",2.19B,0.47%,227365,1.76B
+92,UPWK,Upwork Inc.,2.19B,-2.51%,3362624,769.33M
+93,OPRA,Opera Limited,1.93B,0.05%,454127,447.82M
+94,STGW,Stagwell Inc.,1.73B,-3.70%,266131,2.71B
+95,SPHR,Sphere Entertainment Co.,1.73B,1.69%,479049,1.14B
+96,IAS,Integral Ad Science Holding Corp.,1.70B,-1.60%,781362,511.36M
+97,CABO,"Cable One, Inc.",1.66B,3.49%,90192,1.60B
+98,AMC,"AMC Entertainment Holdings, Inc.",1.53B,2.01%,9724638,4.44B
+99,LILAK,Liberty Latin America Ltd.,1.44B,-2.79%,690894,4.47B
+100,IMAX,IMAX Corporation,1.42B,0.52%,1112837,345.55M
+101,FUBO,fuboTV Inc.,1.38B,4.10%,13000350,1.59B
+102,WBTN,WEBTOON Entertainment Inc.,1.37B,-0.84%,221209,1.33B
+103,MOMO,Hello Group Inc.,1.36B,1.02%,1312603,1.56B
+104,TBLA,Taboola.com Ltd.,1.33B,-1.25%,617260,1.69B
+105,IHS,IHS Holding Limited,1.32B,-3.19%,359485,1.78B
+106,BMBL,Bumble Inc.,1.31B,0.71%,1887716,1.08B
+107,ATUS,"Altice USA, Inc.",1.30B,3.30%,1874438,8.95B
+108,QNST,"QuinStreet, Inc.",1.28B,-1.91%,575551,928.72M
+109,IDT,IDT Corporation,1.23B,-0.51%,69125,1.21B
+110,FVRR,Fiverr International Ltd.,1.18B,1.58%,571415,379.32M
+111,TV,"Grupo Televisa, S.A.B.",1.15B,0.46%,1103800,3.62B
+112,TTGT,"TechTarget, Inc.",1.13B,-5.22%,183726,260.75M
+113,GOGO,Gogo Inc.,1.10B,-1.64%,937608,404.72M
+114,GETY,"Getty Images Holdings, Inc.",1.09B,-2.94%,588315,917.90M
+115,KIND,"Nextdoor Holdings, Inc.",1.05B,0.36%,1831318,237.61M
+116,NRDS,"NerdWallet, Inc.",1.02B,1.09%,152272,637.50M
+117,SSTK,"Shutterstock, Inc.",999.61M,-2.58%,210428,902.18M
+118,SBGI,"Sinclair, Inc.",996.97M,2.81%,117690,3.37B
+119,PLAY,"Dave & Buster's Entertainment, Inc.",936.01M,-0.49%,1094440,2.20B
+120,ANGI,Angi Inc.,915.95M,-,1900274,1.19B
+121,SEAT,Vivid Seats Inc.,903.69M,3.08%,782857,774.08M
+122,RBBN,Ribbon Communications Inc.,899.72M,2.60%,1366836,833.88M
+123,EEX,"Emerald Holding, Inc.",889.07M,-1.13%,111546,393.50M
+124,HUYA,HUYA Inc.,883.47M,4.02%,1378518,871.49M
+125,ADV,Advantage Solutions Inc.,869.24M,-1.45%,193855,3.99B
+126,THRY,"Thryv Holdings, Inc.",863.19M,2.50%,668385,873.72M
+127,MAX,"MediaAlpha, Inc.",851.97M,-2.74%,227276,681.23M
+128,ATEX,Anterix Inc.,774.33M,2.81%,157674,5.90M
+129,EVER,"EverQuote, Inc.",766.77M,-0.41%,296073,408.44M
+130,MCS,The Marcus Corporation,692.92M,-0.59%,140472,670.23M
+131,GCI,"Gannett Co., Inc.",687.83M,1.43%,1157709,2.56B
+132,CCO,"Clear Channel Outdoor Holdings, Inc.",679.82M,-4.14%,920648,2.23B
+133,NCMI,"National CineMedia, Inc.",671.05M,-1.67%,303404,245.30M
+134,NEXN,Nexxen International Ltd.,656.08M,1.68%,163785,349.11M
+135,SHEN,Shenandoah Telecommunications Company,649.77M,-0.08%,106794,328.81M
+136,SCHL,Scholastic Corporation,590.97M,3.70%,336866,1.58B
+137,JFIN,Jiayin Group Inc.,536.69M,1.71%,158530,854.96M
+138,RSVR,"Reservoir Media, Inc.",524.47M,-1.11%,38918,156.43M
+139,GRPN,"Groupon, Inc.",510.22M,0.79%,848923,499.89M
+140,DDI,"DoubleDown Interactive Co., Ltd.",503.46M,1.20%,46881,341.33M
+141,DOYU,DouYu International Holdings Limited,499.53M,-0.44%,301313,631.66M
+142,PERI,Perion Network Ltd.,475.93M,3.29%,291720,602.94M
+143,SOHU,Sohu.com Limited,474.62M,-1.41%,91520,607.23M
+144,ZH,Zhihu Inc.,454.00M,15.65%,4046604,552.85M
+145,GRVY,"Gravity Co., Ltd.",437.02M,-0.96%,21508,381.08M
+146,GMGI,"Golden Matrix Group, Inc.",388.95M,-0.54%,353474,87.56M
+147,AMCX,AMC Networks Inc.,387.82M,-10.67%,1241438,2.42B
+148,GTN,"Gray Media, Inc.",375.76M,2.34%,1052083,3.46B
+149,WOW,"WideOpenWest, Inc.",368.55M,0.45%,150658,647.10M
+150,VENU,Venu Holding Corporation,357.36M,-2.25%,30649,17.48M
+151,IHRT,"iHeartMedia, Inc.",337.62M,-0.89%,710490,3.80B
+152,OB,Outbrain Inc.,334.64M,-1.03%,275949,903.52M
+153,TRUE,"TrueCar, Inc.",290.44M,-1.18%,201590,170.68M
+154,TRVG,trivago N.V.,283.34M,-4.28%,95527,477.12M
+155,GDEV,GDEV Inc.,267.07M,-4.53%,2261,432.53M
+156,ATNI,"ATN International, Inc.",261.60M,1.20%,30074,747.49M
+157,TZOO,Travelzoo,250.49M,1.68%,109198,84.37M
+158,MYPS,"PLAYSTUDIOS, Inc.",221.94M,-1.66%,67682,298.76M
+159,RDCM,RADCOM Ltd.,214.25M,-4.26%,111797,61.01M
+160,AENT,Alliance Entertainment Holding Corporation,213.51M,-19.11%,241101,1.07B
+161,EVC,Entravision Communications Corporation,193.47M,-0.92%,189701,1.15B
+162,CDLX,"Cardlytics, Inc.",180.93M,2.30%,490120,293.47M
+163,CMCM,Cheetah Mobile Inc.,171.53M,0.70%,152779,105.08M
+164,SSP,The E.W. Scripps Company,170.51M,3.13%,286318,2.40B
+165,NIPG,NIP Group Inc.,169.84M,-0.66%,239885,84.45M
+166,CXDO,"Crexendo, Inc.",162.88M,-0.33%,59037,58.76M
+167,CURI,CuriosityStream Inc.,144.80M,-1.51%,168507,51.78M
+168,TSQ,"Townsquare Media, Inc.",138.99M,-0.89%,36882,447.96M
+169,SIFY,Sify Technologies Limited,134.14M,3.29%,154075,465.33M
+170,GAIA,"Gaia, Inc.",126.51M,0.80%,42827,86.64M
+171,SKLZ,Skillz Inc.,115.61M,-1.22%,60801,106.20M
+172,SNAL,"Snail, Inc.",100.51M,-3.55%,34246,86.82M
+173,WIMI,WiMi Hologram Cloud Inc.,100.17M,6.25%,3144791,84.14M
+174,BZFD,"BuzzFeed, Inc.",91.20M,-1.64%,224280,231.67M
+175,MCHX,"Marchex, Inc.",89.67M,2.48%,127728,48.59M
+176,LVO,"LiveOne, Inc.",88.51M,-3.66%,496308,126.02M
+177,SGA,"Saga Communications, Inc.",78.96M,0.64%,27955,110.67M
+178,LEE,"Lee Enterprises, Incorporated",70.95M,-0.61%,16026,600.26M
+179,ICLK,iClick Interactive Asia Group Limited,70.06M,-5.77%,91660,130.44M
+180,AREN,"The Arena Group Holdings, Inc.",68.83M,5.07%,32383,234.40M
+181,CCG,Cheche Group Inc.,68.27M,-1.35%,184575,478.62M
+182,MCTR,Ctrl Group Limited,68.10M,-2.58%,9149,5.19M
+183,FNGR,"FingerMotion, Inc.",66.86M,0.86%,299839,33.57M
+184,CNVS,Cineverse Corp.,66.35M,-6.70%,729423,72.47M
+185,FLNT,"Fluent, Inc.",59.38M,-1.03%,933,261.98M
+186,XHLD,"TEN Holdings, Inc.",57.45M,-69.12%,5107157,3.84M
+187,MDIA,MediaCo Holding Inc.,53.90M,-2.12%,10618,69.30M
+188,PODC,"PodcastOne, Inc.",48.95M,0.51%,31375,49.73M
+189,UCL,uCloudlink Group Inc.,48.36M,2.38%,25502,87.41M
+190,ANGH,Anghami Inc.,46.11M,1.41%,13857,52.27M
+191,BODI,"The Beachbody Company, Inc.",46.04M,-0.89%,2410,451.43M
+192,IZEA,"IZEA Worldwide, Inc.",45.81M,0.75%,25224,33.77M
+193,AGAE,Allied Gaming & Entertainment Inc.,43.96M,3.66%,5804,9.26M
+194,UONE,"Urban One, Inc.",42.81M,0.71%,9577,452.89M
+195,MNY,MoneyHero Limited,42.59M,1.49%,35723,90.19M
+196,KORE,"KORE Group Holdings, Inc.",42.01M,-6.79%,39327,285.23M
+197,ACCS,ACCESS Newswire Inc.,41.11M,5.88%,12295,29.14M
+198,ABLV,Able View Global Inc.,40.81M,-2.00%,10708,130.09M
+199,ZDGE,"Zedge, Inc.",39.74M,-0.71%,37363,30.20M
+200,GIFT,"Giftify, Inc.",37.95M,-2.68%,184198,86.44M
+201,SJ,Scienjoy Holding Corporation,37.67M,-6.43%,15139,205.41M
+202,MPU,Mega Matrix Inc.,35.92M,8.32%,30735,26.00M
+203,SCOR,"comScore, Inc.",34.87M,-1.52%,7470,356.21M
+204,RDI,"Reading International, Inc.",34.54M,0.65%,37271,197.27M
+205,DALN,DallasNews Corporation,31.53M,-1.51%,45374,128.29M
+206,GAME,"GameSquare Holdings, Inc.",29.66M,6.76%,410154,99.07M
+207,FENG,Phoenix New Media Limited,28.99M,-1.63%,39521,99.43M
+208,TZUP,Thumzup Media Corporation,28.08M,-1.64%,68502,211.00
+209,TOON,Kartoon Studios Inc.,26.28M,4.91%,249603,31.98M
+210,CHR,"Cheer Holding, Inc.",25.92M,-1.95%,32628,155.95M
+211,SWAG,"Stran & Company, Inc.",21.78M,-1.63%,6525,78.13M
+212,KUKE,Kuke Music Holding Limited,20.00M,-10.01%,184252,14.78M
+213,DRCT,"Direct Digital Holdings, Inc.",17.11M,0.90%,102779,94.22M
+214,GIGM,GigaMedia Limited,16.74M,1.00%,3095,3.09M
+215,CMLS,Cumulus Media Inc.,14.52M,-4.99%,38598,829.80M
+216,BBGI,"Beasley Broadcast Group, Inc.",14.17M,2.56%,668,238.75M
+217,EDUC,Educational Development Corporation,13.30M,-3.13%,4280,36.52M
+218,QMMM,QMMM Holdings Limited,12.65M,-1.87%,174241,2.70M
+219,DLPN,"Dolphin Entertainment, Inc.",12.28M,1.85%,25998,51.39M
+220,GDC,GD Culture Group Limited,11.89M,-1.39%,25249,-150.00K
+221,STBX,Starbox Group Holdings Ltd.,11.85M,4.90%,2074085,6.17M
+222,SOGP,Sound Group Inc.,11.23M,14.00%,620150,250.40M
+223,KRKR,36Kr Holdings Inc.,10.58M,8.33%,90629,41.65M
+224,STFS,Star Fashion Culture Holdings Limited,10.51M,-0.21%,122794,14.97M
+225,LCFY,Locafy Limited,10.34M,4.47%,7635,2.67M
+226,GXAI,Gaxos.ai Inc.,9.98M,17.76%,3186315,2.98K
+227,CPOP,"Pop Culture Group Co., Ltd",9.58M,-0.09%,5995,47.38M
+228,TRUG,"TruGolf Holdings, Inc.",8.94M,9.09%,1119929,21.92M
+229,SLE,"Super League Enterprise, Inc.",8.02M,3.70%,143868,22.27M
+230,BREA,Brera Holdings PLC,7.95M,-0.81%,14231,2.87M
+231,HOFV,Hall of Fame Resort & Entertainment Company,7.74M,2.61%,10625,22.53M
+232,ANTE,AirNet Technology Inc.,7.73M,22.26%,480242,500.00K
+233,BHAT,Blue Hat Interactive Entertainment Technology,7.05M,-11.55%,72602710,40.46M
+234,ONFO,"Onfolio Holdings, Inc.",6.92M,-6.90%,18667,6.59M
+235,LDWY,"Lendway, Inc.",6.92M,-5.09%,28894,31.58M
+236,BLMZ,BloomZ Inc.,5.32M,2.51%,41754,1.25M
+237,ASST,Asset Entities Inc.,5.30M,-4.03%,759458,501.58K
+238,BAOS,Baosheng Media Group Holdings Limited,4.76M,-5.78%,32373,859.23K
+239,VSME,VS MEDIA Holdings Limited,4.50M,3.33%,20730,8.49M
+240,LKCO,Luokung Technology Corp.,4.45M,-6.89%,20794,5.39M
+241,MSGM,Motorsport Games Inc.,4.14M,-0.56%,16517,8.46M
+242,UPXI,"Upexi, Inc.",4.06M,-2.50%,21407,22.08M
+243,CNET,ZW Data Action Technologies Inc.,3.55M,-,835,18.46M
+244,ADD,"Color Star Technology Co., Ltd.",3.41M,8.43%,1497444,2.83M
+245,MGOL,"MGO Global, Inc.",2.08M,-15.08%,380853100,5.20M
+246,TC,TuanChe Limited,1.44M,1.15%,18163,14.11M
+247,DGLY,"Digital Ally, Inc.",424.26K,-13.04%,65483454,21.13M

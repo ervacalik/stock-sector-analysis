@@ -1,0 +1,245 @@
+,Symbol,Company Name,Market Cap,% Change,Volume,Revenue
+0,WMT,Walmart Inc.,835.79B,-0.96%,11343943,673.82B
+1,COST,Costco Wholesale Corporation,475.79B,-0.47%,1406999,258.81B
+2,PG,The Procter & Gamble Company,381.95B,-4.75%,10710680,84.35B
+3,KO,The Coca-Cola Company,296.28B,-0.91%,20765499,47.06B
+4,PM,Philip Morris International Inc.,233.94B,0.86%,3852961,37.88B
+5,PEP,"PepsiCo, Inc.",196.73B,-0.82%,4974351,91.85B
+6,UL,Unilever PLC,137.33B,-1.91%,2384526,62.91B
+7,BUD,Anheuser-Busch InBev SA/NV,105.10B,-,1865700,59.40B
+8,MO,"Altria Group, Inc.",90.32B,-0.62%,4561262,20.44B
+9,BTI,British American Tobacco p.l.c.,85.74B,-1.99%,6992764,32.38B
+10,MDLZ,"Mondelez International, Inc.",78.67B,-0.56%,10014574,36.44B
+11,CL,Colgate-Palmolive Company,69.82B,-1.95%,4124547,20.10B
+12,DEO,Diageo plc,60.12B,-1.69%,864058,20.21B
+13,TGT,Target Corporation,58.60B,-0.54%,3915905,107.57B
+14,MNST,Monster Beverage Corporation,47.90B,-0.55%,6105762,7.41B
+15,KR,The Kroger Co.,47.13B,-0.76%,3044768,149.88B
+16,KMB,Kimberly-Clark Corporation,44.00B,-1.99%,1976409,20.06B
+17,KDP,Keurig Dr Pepper Inc.,42.93B,-0.69%,8959857,15.15B
+18,KVUE,Kenvue Inc.,42.05B,2.24%,26782937,15.46B
+19,CCEP,Coca-Cola Europacific Partners PLC,38.93B,2.65%,2314506,21.16B
+20,SYY,Sysco Corporation,34.78B,-1.07%,2542023,80.57B
+21,KHC,The Kraft Heinz Company,34.56B,-1.13%,8581026,25.85B
+22,GIS,"General Mills, Inc.",32.49B,-1.18%,3483582,19.90B
+23,HSY,The Hershey Company,31.95B,-1.82%,1442297,11.20B
+24,ABEV,Ambev S.A.,30.60B,1.60%,38977206,15.13B
+25,FMX,"Fomento Económico Mexicano, S.A.B. de C.V.",29.89B,1.56%,413411,38.59B
+26,STZ,"Constellation Brands, Inc.",29.44B,-0.16%,2242358,10.18B
+27,K,Kellanova,28.35B,0.06%,2978290,12.75B
+28,CHD,"Church & Dwight Co., Inc.",25.83B,-2.35%,1723548,6.11B
+29,EL,The Estée Lauder Companies Inc.,24.71B,-1.41%,3247775,15.18B
+30,ADM,Archer-Daniels-Midland Company,22.06B,0.85%,2246777,85.53B
+31,MKC,"McCormick & Company, Incorporated",20.64B,-0.71%,1334099,6.72B
+32,MKC.V,"McCormick & Company, Incorporated",20.63B,-0.98%,5894,6.72B
+33,TSN,"Tyson Foods, Inc.",20.34B,-0.82%,2615001,53.61B
+34,CLX,The Clorox Company,18.22B,-1.89%,1265445,7.17B
+35,SFM,"Sprouts Farmers Market, Inc.",17.71B,0.43%,808945,7.42B
+36,KOF,"Coca-Cola FEMSA, S.A.B. de C.V.",17.64B,-0.50%,185324,13.66B
+37,USFD,US Foods Holding Corp.,16.41B,0.20%,3795466,37.88B
+38,DG,Dollar General Corporation,15.96B,-0.38%,2438099,40.17B
+39,HRL,Hormel Foods Corporation,15.62B,-0.28%,2791027,11.92B
+40,DLTR,"Dollar Tree, Inc.",15.39B,-0.62%,1512823,31.22B
+41,BF.A,Brown-Forman Corporation,14.78B,-0.51%,79457,4.08B
+42,BJ,"BJ's Wholesale Club Holdings, Inc.",14.00B,-0.94%,1278462,20.58B
+43,PFGC,Performance Food Group Company,13.60B,-0.98%,1114451,56.50B
+44,HIMS,"Hims & Hers Health, Inc.",13.21B,2.18%,37974718,1.24B
+45,PPC,Pilgrim's Pride Corporation,12.78B,3.52%,2837254,17.88B
+46,PRMB,Primo Brands Corporation,12.57B,-1.13%,1791884,4.84B
+47,COKE,"Coca-Cola Consolidated, Inc.",12.34B,-3.42%,46632,6.78B
+48,TAP.A,Molson Coors Beverage Company,12.27B,6.28%,523,11.63B
+49,TAP,Molson Coors Beverage Company,12.27B,3.11%,3271555,11.63B
+50,ACI,"Albertsons Companies, Inc.",12.07B,-2.39%,3613540,79.93B
+51,CAG,"Conagra Brands, Inc.",12.07B,1.20%,6372517,11.93B
+52,CPB,The Campbell's Company,11.51B,-0.03%,2199637,9.89B
+53,SJM,The J. M. Smucker Company,10.86B,-2.99%,1135386,8.83B
+54,BG,Bunge Global SA,9.84B,1.02%,1272785,53.11B
+55,BRBR,"BellRing Brands, Inc.",9.84B,-1.12%,948035,2.10B
+56,EDU,New Oriental Education & Technology Group Inc.,9.07B,3.76%,2417807,4.82B
+57,TAL,TAL Education Group,8.78B,-1.96%,9146585,2.07B
+58,SFD,"Smithfield Foods, Inc.",8.35B,0.24%,199102,14.19B
+59,LW,"Lamb Weston Holdings, Inc.",8.34B,2.08%,1996499,6.33B
+60,INGR,Ingredion Incorporated,8.18B,-1.13%,506544,7.43B
+61,OLLI,"Ollie's Bargain Outlet Holdings, Inc.",6.64B,1.54%,989675,2.25B
+62,DAR,Darling Ingredients Inc.,6.51B,1.06%,1461900,5.72B
+63,POST,"Post Holdings, Inc.",6.30B,-1.35%,451073,7.93B
+64,FRPT,"Freshpet, Inc.",6.29B,-1.28%,616891,927.89M
+65,LRN,"Stride, Inc.",6.00B,0.62%,369712,2.19B
+66,BRFS,BRF S.A.,5.73B,3.23%,2635399,10.70B
+67,LOPE,"Grand Canyon Education, Inc.",5.28B,0.42%,150316,1.02B
+68,CELH,"Celsius Holdings, Inc.",5.25B,-1.41%,6994685,1.37B
+69,LANC,Lancaster Colony Corporation,5.20B,-2.73%,153588,1.90B
+70,COTY,Coty Inc.,4.87B,-2.96%,8171653,6.09B
+71,CALM,"Cal-Maine Foods, Inc.",4.66B,-12.43%,1887142,3.08B
+72,IPAR,"Interparfums, Inc.",4.25B,-5.14%,211093,1.42B
+73,GHC,Graham Holdings Company,4.16B,0.49%,15322,4.71B
+74,ELF,"e.l.f. Beauty, Inc.",4.12B,-2.60%,2907572,1.30B
+75,FLO,"Flowers Foods, Inc.",3.90B,-1.49%,1431766,5.10B
+76,ATGE,Adtalem Global Education Inc.,3.86B,0.15%,401078,1.69B
+77,SMPL,The Simply Good Foods Company,3.81B,-1.77%,365542,1.36B
+78,FIZZ,National Beverage Corp.,3.70B,-0.30%,82968,1.19B
+79,TBBB,BBB Foods Inc.,3.14B,0.11%,869847,2.73B
+80,LAUR,"Laureate Education, Inc.",3.03B,0.60%,706128,1.55B
+81,RLX,RLX Technology Inc.,2.98B,-0.85%,5790443,307.80M
+82,NWL,Newell Brands Inc.,2.93B,0.64%,6605012,7.58B
+83,NOMD,Nomad Foods Limited,2.90B,-1.42%,415752,3.42B
+84,AKO.A,Embotelladora Andina S.A.,2.82B,0.65%,5293,3.24B
+85,AKO.B,Embotelladora Andina S.A.,2.82B,0.45%,39835,3.24B
+86,PSMT,"PriceSmart, Inc.",2.72B,-2.84%,222929,5.01B
+87,CHEF,"The Chefs' Warehouse, Inc.",2.64B,3.36%,545823,3.79B
+88,SAM,"The Boston Beer Company, Inc.",2.63B,-0.37%,196909,2.00B
+89,CENT,Central Garden & Pet Company,2.54B,-0.95%,79217,3.22B
+90,STRA,"Strategic Education, Inc.",2.49B,0.98%,80371,1.21B
+91,JJSF,J&J Snack Foods Corp.,2.43B,-4.25%,115541,1.59B
+92,KLC,"KinderCare Learning Companies, Inc.",2.42B,3.01%,348092,2.63B
+93,CCU,Compañía Cervecerías Unidas S.A.,2.41B,0.46%,112723,2.80B
+94,COCO,"The Vita Coco Company, Inc.",2.27B,-0.82%,257843,494.86M
+95,CENTA,Central Garden & Pet Company,2.25B,-0.78%,233976,3.22B
+96,TR,"Tootsie Roll Industries, Inc.",2.20B,-0.93%,92734,727.12M
+97,SPB,"Spectrum Brands Holdings, Inc.",2.05B,-0.64%,386970,2.97B
+98,UNFI,"United Natural Foods, Inc.",2.04B,-1.08%,536402,31.30B
+99,WMK,"Weis Markets, Inc.",1.91B,-1.71%,59354,4.76B
+100,UTZ,"Utz Brands, Inc.",1.88B,-3.40%,833361,1.42B
+101,PRDO,Perdoceo Education Corporation,1.87B,0.57%,436681,652.75M
+102,KLG,WK Kellogg Co,1.70B,9.11%,4310846,2.71B
+103,THS,"TreeHouse Foods, Inc.",1.69B,-0.60%,2724821,3.35B
+104,GO,Grocery Outlet Holding Corp.,1.62B,-3.42%,1480454,4.26B
+105,AFYA,Afya Limited,1.60B,1.90%,101105,584.95M
+106,UTI,"Universal Technical Institute, Inc.",1.54B,4.38%,895744,759.42M
+107,VITL,"Vital Farms, Inc.",1.52B,-1.86%,1521842,576.13M
+108,UDMY,"Udemy, Inc.",1.46B,28.01%,6980209,786.57M
+109,DNUT,"Krispy Kreme, Inc.",1.45B,-1.95%,1702579,1.71B
+110,FDP,Fresh Del Monte Produce Inc.,1.45B,-1.85%,198561,4.28B
+111,EPC,Edgewell Personal Care Company,1.44B,0.24%,540355,2.24B
+112,COUR,"Coursera, Inc.",1.40B,10.49%,2406300,694.67M
+113,ANDE,"The Andersons, Inc.",1.37B,-0.61%,214993,11.35B
+114,UVV,Universal Corporation,1.31B,-1.47%,59091,2.83B
+115,HELE,Helen of Troy Limited,1.29B,-0.19%,342184,1.91B
+116,DOLE,Dole plc,1.28B,-2.31%,298319,8.38B
+117,IMKTA,"Ingles Markets, Incorporated",1.25B,1.25%,118935,5.45B
+118,TPB,"Turning Point Brands, Inc.",1.23B,-1.00%,123823,409.41M
+119,DAO,"Youdao, Inc.",1.23B,5.12%,255447,822.10M
+120,NGVC,"Natural Grocers by Vitamin Cottage, Inc.",1.12B,-1.75%,145170,1.27B
+121,AGRO,Adecoagro S.A.,987.19M,-0.10%,411056,1.41B
+122,STKL,SunOpta Inc.,912.76M,2.00%,450497,711.68M
+123,AVO,"Mission Produce, Inc.",853.81M,2.03%,531785,1.23B
+124,JBSS,"John B. Sanfilippo & Son, Inc.",842.71M,-0.17%,88131,1.12B
+125,DDL,Dingdong (Cayman) Limited,754.10M,2.66%,915742,3.16B
+126,MGPI,"MGP Ingredients, Inc.",727.75M,2.41%,346954,737.72M
+127,GOTU,Gaotu Techedu Inc.,689.24M,-3.90%,7089653,559.69M
+128,SPTN,SpartanNash Company,686.18M,-2.26%,363255,9.55B
+129,HNST,"The Honest Company, Inc.",628.99M,-2.50%,1417035,368.77M
+130,USNA,"USANA Health Sciences, Inc.",604.00M,0.28%,134987,861.97M
+131,WEST,Westrock Coffee Company,601.86M,-4.48%,262245,836.72M
+132,HLF,Herbalife Ltd.,566.45M,7.66%,4522605,5.00B
+133,SENEA,Seneca Foods Corporation,557.60M,0.96%,20626,1.54B
+134,BRCC,BRC Inc.,557.39M,1.16%,265057,405.26M
+135,SENEB,Seneca Foods Corporation,556.87M,4.66%,1578,1.54B
+136,LINC,Lincoln Educational Services Corporation,553.40M,0.46%,54698,423.21M
+137,VLGEA,"Village Super Market, Inc.",496.55M,-1.61%,11734,2.26B
+138,SNDL,SNDL Inc.,493.83M,-,1548605,674.50M
+139,BGS,"B&G Foods, Inc.",477.36M,-1.31%,1048039,1.96B
+140,FC,Franklin Covey Co.,457.49M,-2.75%,105622,287.92M
+141,ZSPC,"zSpace, Inc.",456.60M,4.71%,35759,41.62M
+142,CDXC,ChromaDex Corporation,449.35M,5.20%,530569,91.67M
+143,CVGW,"Calavo Growers, Inc.",431.84M,1.89%,337274,661.54M
+144,EWCZ,"European Wax Center, Inc.",418.53M,2.51%,288077,223.50M
+145,LMNR,Limoneira Company,417.18M,-0.13%,62270,191.50M
+146,APEI,"American Public Education, Inc.",388.43M,0.14%,40677,613.25M
+147,LND,BrasilAgro - Companhia Brasileira de Propriedades Agrícolas,379.98M,0.27%,41397,191.13M
+148,NUS,"Nu Skin Enterprises, Inc.",376.49M,17.76%,3430044,1.73B
+149,HAIN,"The Hain Celestial Group, Inc.",365.50M,-8.78%,1685104,1.66B
+150,YSG,Yatsen Holding Limited,342.00M,3.27%,52975,472.96M
+151,LWAY,"Lifeway Foods, Inc.",332.93M,2.23%,34270,181.98M
+152,OTLY,Oatly Group AB,295.50M,-6.62%,4163408,823.67M
+153,MAMA,"Mama's Creations, Inc.",273.26M,-2.02%,170143,116.47M
+154,NATR,"Nature's Sunshine Products, Inc.",268.08M,-1.29%,12579,445.10M
+155,NAMI,Jinxin Technology Holding Company,259.37M,8.00%,59931,56.13M
+156,BYND,"Beyond Meat, Inc.",257.55M,2.33%,3187214,323.47M
+157,AFRI,Forafric Global PLC,256.70M,-1.44%,4471,325.10M
+158,ISPR,Ispire Technology Inc.,248.92M,0.23%,32140,148.52M
+159,ZVIA,Zevia PBC,246.06M,-,251215,153.39M
+160,SKIL,Skillsoft Corp.,245.44M,-2.92%,26962,534.78M
+161,WILC,G. Willi-Food International Ltd.,237.13M,-,5172,154.48M
+162,LFVN,LifeVantage Corporation,232.95M,0.65%,226515,212.15M
+163,ALCO,"Alico, Inc.",226.15M,-2.57%,51616,49.55M
+164,VSTA,Vasta Platform Limited,223.68M,5.28%,5030,280.87M
+165,SKIN,The Beauty Health Company,207.28M,-,197606,347.62M
+166,LXEH,"Lixiang Education Holding Co., Ltd.",172.31M,7.28%,14560,5.63M
+167,CHGG,"Chegg, Inc.",152.29M,5.04%,1960781,662.08M
+168,ACU,Acme United Corporation,142.59M,1.52%,3632,190.49M
+169,FTLF,"FitLife Brands, Inc.",139.53M,0.93%,12530,62.76M
+170,PHH,"Park Ha Biological Technology Co., Ltd.",138.73M,-2.05%,8549,1.94M
+171,HFFG,HF Foods Group Inc.,130.79M,-2.75%,30672,1.18B
+172,BRLS,Borealis Foods Inc.,127.63M,-2.93%,164,28.37M
+173,QSG,QuantaSing Group Limited,127.27M,-,40388,532.70M
+174,COE,51Talk Online Education Group,121.98M,-,13375,41.92M
+175,DSY,Big Tree Cloud Holdings Limited,109.02M,0.53%,38011,7.32M
+176,LGCY,Legacy Education Inc.,106.97M,-10.74%,259808,52.72M
+177,IH,iHuman Inc.,96.61M,-0.31%,74957,134.00M
+178,BRID,Bridgford Foods Corporation,93.58M,1.58%,592,223.65M
+179,PAVS,Paranovus Entertainment Technology Ltd.,92.92M,-,2839,6.54M
+180,STG,Sunlands Technology Group,89.13M,-3.98%,1798,292.03M
+181,VFF,"Village Farms International, Inc.",85.25M,-0.01%,228125,327.85M
+182,DIT,AMCON Distributing Company,84.17M,-0.44%,194,2.20B
+183,LSF,"Laird Superfood, Inc.",77.46M,-1.05%,19401,40.90M
+184,GROV,"Grove Collaborative Holdings, Inc.",66.50M,-,106130,213.78M
+185,BRFH,"Barfresh Food Group, Inc.",60.00M,7.20%,14874,9.85M
+186,MYND,"Mynd.ai, Inc.",54.32M,2.59%,44843,357.05M
+187,UG,"United-Guardian, Inc.",49.99M,5.12%,7771,12.31M
+188,BEDU,Bright Scholar Education Holdings Limited,47.26M,0.63%,234,243.54M
+189,FARM,Farmer Bros. Co.,42.07M,-6.19%,287600,344.84M
+190,CLNN,Clene Inc.,38.38M,5.48%,52877,421.00K
+191,COOT,Australian Oilseeds Holdings Limited,32.51M,-3.41%,11082,23.79M
+192,JVA,"Coffee Holding Co., Inc.",32.20M,-,216973,78.56M
+193,GNS,Genius Group Limited,31.02M,-4.08%,6146560,16.15M
+194,WVVI,"Willamette Valley Vineyards, Inc.",30.90M,3.75%,7791,39.26M
+195,SHOT,"Safety Shot, Inc.",30.46M,2.56%,921896,652.50K
+196,SOWG,Sow Good Inc.,29.40M,-0.69%,10942,40.13M
+197,CLEU,China Liberal Education Holdings Limited,27.36M,-6.62%,19237180,2.41M
+198,AACG,ATA Creativity Global,26.02M,-0.01%,889,35.75M
+199,MSS,Maison Solutions Inc.,25.01M,0.79%,54296,91.19M
+200,NAII,"Natural Alternatives International, Inc.",24.55M,-2.35%,5038,121.85M
+201,ORIS,Oriental Rise Holdings Limited,24.21M,4.76%,226246,16.75M
+202,DTCK,Davis Commodities Limited,22.54M,-1.08%,8329,159.84M
+203,MTEX,"Mannatech, Incorporated",22.24M,11.90%,1301,121.55M
+204,RAY,Raytech Holding Limited,21.84M,5.98%,43516,9.94M
+205,FEDU,Four Seasons Education (Cayman) Inc.,21.80M,2.49%,4832,27.97M
+206,LOCL,Local Bounti Corporation,19.65M,-,11704,34.93M
+207,BOF,BranchOut Food Inc.,19.00M,-3.20%,57177,6.49M
+208,SANW,S&W Seed Company,17.56M,-5.74%,9780,54.81M
+209,SDOT,Sadot Group Inc.,16.60M,3.62%,11770,655.94M
+210,EDTK,Skillful Craftsman Education Technology Limited,16.57M,-1.89%,5951,624.37K
+211,ABVE,Above Food Ingredients Inc.,16.24M,5.54%,311501,275.38M
+212,YQ,17 Education & Technology Group Inc.,15.70M,-0.49%,13071,28.51M
+213,RMCF,"Rocky Mountain Chocolate Factory, Inc.",14.53M,-0.53%,10081,27.94M
+214,DDC,DDC Enterprise Limited,13.92M,8.16%,432789,32.88M
+215,YHC,LQR House Inc.,13.15M,-0.94%,55569,2.27M
+216,EEIQ,EpicQuest Education Group International Limited,13.05M,2.09%,14866,8.15M
+217,NCRA,"Nocera, Inc.",12.24M,0.52%,5745,20.48M
+218,KAVL,"Kaival Brands Innovations Group, Inc.",11.42M,-17.58%,1144425,6.89M
+219,SBEV,"Splash Beverage Group, Inc.",10.48M,2.89%,428114,6.26M
+220,VINE,"Fresh Vine Wine, Inc.",9.70M,-10.96%,674065,477.74K
+221,WAFU,Wah Fu Education Group Limited,7.76M,-2.19%,5152,7.22M
+222,AMBO,Ambow Education Holding Ltd.,7.71M,6.67%,27268,7.84M
+223,CASK,"Heritage Distilling Holding Company, Inc.",6.94M,8.47%,88715,7.52M
+224,IBG,Innovation Beverage Group Limited,6.66M,5.13%,35619,3.15M
+225,GV,Visionary Holdings Inc.,6.53M,4.73%,66375,9.38M
+226,IMG,CIMG Inc.,6.47M,-1.81%,68990,3.79M
+227,RKDA,"Arcadia Biosciences, Inc.",6.47M,-1.45%,2900,5.48M
+228,EDBL,Edible Garden AG Incorporated,6.12M,13.84%,6733315,14.07M
+229,TWG,Top Wealth Group Holding Limited,5.93M,6.51%,1046435,14.38M
+230,XXII,"22nd Century Group, Inc.",5.48M,3.24%,38378,17.30M
+231,GSUN,Golden Sun Health Technology Group Limited,5.31M,-1.83%,3920,6.34M
+232,CTCX,Carmell Corporation,5.14M,2.50%,265331,32.84K
+233,TCTM,TCTM Kids IT Education Inc.,4.16M,-2.87%,397590,190.00M
+234,TANH,Tantech Holdings Ltd,4.14M,-,156055,49.10M
+235,FAMI,"Farmmi, Inc.",3.92M,3.21%,183544,64.13M
+236,ATPC,Agape ATP Corporation,3.79M,3.26%,42505,1.35M
+237,BTTR,Better Choice Company Inc.,3.77M,-1.90%,8542,33.52M
+238,BLNE,"Eastside Distilling, Inc.",3.03M,-6.24%,42307,9.54M
+239,AQB,"AquaBounty Technologies, Inc.",2.89M,-0.20%,24655,1.26M
+240,AGRI,AgriFORCE Growing Systems Ltd.,2.67M,-2.27%,47860,57.60K
+241,GNLN,"Greenlane Holdings, Inc.",2.66M,-1.65%,40590,21.61M
+242,SISI,"Shineco, Inc.",2.17M,-1.57%,42081,10.33M
+243,STKH,Steakholder Foods Ltd.,144.21K,-2.50%,10734,-

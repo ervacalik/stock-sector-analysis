@@ -1,0 +1,252 @@
+,Symbol,Company Name,Market Cap,% Change,Volume,Revenue
+0,XOM,Exxon Mobil Corporation,471.17B,0.10%,11252041,343.39B
+1,CVX,Chevron Corporation,279.16B,-0.35%,4364138,198.20B
+2,SHEL,Shell plc,206.19B,-0.36%,2752780,284.31B
+3,TTE,TotalEnergies SE,139.05B,0.57%,1030006,195.61B
+4,COP,ConocoPhillips,122.81B,-0.66%,7954000,56.45B
+5,ENB,Enbridge Inc.,93.90B,-5.24%,5307934,37.16B
+6,BP,BP p.l.c.,92.35B,1.48%,10391384,187.39B
+7,PBR.A,Petróleo Brasileiro S.A. - Petrobras,88.79B,4.28%,6634742,92.53B
+8,PBR,Petróleo Brasileiro S.A. - Petrobras,88.79B,4.45%,17706195,92.53B
+9,EPD,Enterprise Products Partners L.P.,72.48B,0.69%,4449601,56.22B
+10,EOG,"EOG Resources, Inc.",72.42B,0.22%,2220377,23.86B
+11,WMB,"The Williams Companies, Inc.",69.46B,-0.84%,5338928,10.75B
+12,ET,Energy Transfer LP,68.44B,0.86%,10139292,82.67B
+13,CNQ,Canadian Natural Resources Limited,63.56B,-0.92%,3389378,26.46B
+14,EQNR,Equinor ASA,63.17B,-1.37%,2997797,102.50B
+15,KMI,"Kinder Morgan, Inc.",58.99B,-0.04%,9591887,15.10B
+16,SLB,Schlumberger Limited,58.49B,-0.78%,9102815,36.29B
+17,OKE,"ONEOK, Inc.",57.17B,-1.13%,2244608,19.93B
+18,MPLX,MPLX LP,54.75B,0.22%,1749164,11.13B
+19,PSX,Phillips 66,52.88B,1.99%,2804356,143.15B
+20,MPC,Marathon Petroleum Corporation,49.31B,1.28%,2411844,139.34B
+21,SU,Suncor Energy Inc.,49.09B,-0.98%,3744904,35.54B
+22,LNG,"Cheniere Energy, Inc.",47.91B,1.68%,2731430,15.58B
+23,TRP,TC Energy Corporation,47.77B,-3.12%,3446617,10.65B
+24,BKR,Baker Hughes Company,45.94B,0.54%,4534495,27.83B
+25,FANG,"Diamondback Energy, Inc.",45.84B,0.53%,2991066,9.16B
+26,E,Eni S.p.A.,45.41B,0.72%,188051,102.82B
+27,OXY,Occidental Petroleum Corporation,45.10B,0.38%,9005845,27.14B
+28,HES,Hess Corporation,45.01B,0.48%,1643279,12.66B
+29,TRGP,Targa Resources Corp.,44.78B,0.46%,1150861,16.22B
+30,VLO,Valero Energy Corporation,42.84B,3.30%,3480127,129.88B
+31,VG,"Venture Global, Inc.",38.62B,4.38%,5253472,5.08B
+32,IMO,Imperial Oil Limited,35.30B,-1.47%,379032,35.81B
+33,EQT,EQT Corporation,31.88B,1.06%,4789454,4.62B
+34,TPL,Texas Pacific Land Corporation,31.53B,1.42%,56259,686.70M
+35,CQP,"Cheniere Energy Partners, L.P.",29.85B,-1.07%,188061,8.93B
+36,WDS,Woodside Energy Group Ltd,29.65B,-0.70%,460558,12.58B
+37,CVE,Cenovus Energy Inc.,27.95B,-0.39%,7104137,41.20B
+38,EXE,Expand Energy Corporation,24.34B,0.29%,1728242,3.29B
+39,DVN,Devon Energy Corporation,22.76B,1.23%,5750133,14.53B
+40,HAL,Halliburton Company,22.71B,-0.46%,6474907,22.94B
+41,EC,Ecopetrol S.A.,21.27B,0.29%,1596555,31.98B
+42,PBA,Pembina Pipeline Corporation,21.04B,-1.71%,1891711,7.31B
+43,TS,Tenaris S.A.,20.89B,0.39%,1396610,13.09B
+44,CCJ,Cameco Corporation,20.54B,-3.85%,4868991,2.07B
+45,CTRA,Coterra Energy Inc.,20.27B,-0.25%,4488399,5.50B
+46,YPF,YPF Sociedad Anónima,16.78B,0.22%,1034065,15.68B
+47,WES,"Western Midstream Partners, LP",15.44B,0.20%,1067835,3.53B
+48,PAA,"Plains All American Pipeline, L.P.",13.93B,1.33%,2195507,50.07B
+49,FTI,TechnipFMC plc,12.92B,0.26%,4087906,8.80B
+50,AR,Antero Resources Corporation,12.40B,-0.77%,3810918,4.30B
+51,OVV,Ovintiv Inc.,11.49B,1.99%,1909320,9.56B
+52,PR,Permian Resources Corporation,11.38B,-0.28%,7258716,4.83B
+53,VNOM,"Viper Energy, Inc.",10.71B,-1.18%,969530,794.41M
+54,DTM,"DT Midstream, Inc.",10.15B,-1.28%,614137,976.00M
+55,KNTK,Kinetik Holdings Inc.,9.66B,0.08%,548529,1.45B
+56,RRC,Range Resources Corporation,9.33B,-0.34%,2138579,2.33B
+57,HESM,Hess Midstream LP,8.69B,0.73%,1157295,1.50B
+58,APA,APA Corporation,8.56B,2.89%,7817597,8.96B
+59,AM,Antero Midstream Corporation,7.98B,-0.89%,3691974,1.18B
+60,SUN,Sunoco LP,7.78B,-0.47%,413736,22.69B
+61,DINO,HF Sinclair Corporation,7.16B,3.01%,3601993,29.74B
+62,MTDR,Matador Resources Company,7.14B,0.12%,1055900,3.10B
+63,CHRD,Chord Energy Corporation,6.78B,0.67%,572767,4.45B
+64,NFG,National Fuel Gas Company,6.54B,-0.01%,458228,1.97B
+65,NOV,NOV Inc.,6.05B,-2.45%,4201876,8.87B
+66,CHX,ChampionX Corporation,5.62B,-1.01%,2180134,3.63B
+67,CRK,"Comstock Resources, Inc.",5.42B,2.15%,1831485,1.30B
+68,WFRD,Weatherford International plc,5.14B,-4.59%,1977285,5.51B
+69,LB,LandBridge Company LLC,5.12B,0.73%,321072,90.91M
+70,IEP,Icahn Enterprises L.P.,5.00B,-0.10%,513755,10.06B
+71,PAGP,"Plains GP Holdings, L.P.",4.91B,0.91%,1034137,50.07B
+72,VIST,"Vista Energy, S.A.B. de C.V.",4.87B,-0.52%,670550,1.49B
+73,CIVI,"Civitas Resources, Inc.",4.85B,2.47%,875345,5.04B
+74,AROC,"Archrock, Inc.",4.84B,0.22%,1012382,1.09B
+75,WHD,"Cactus, Inc.",4.78B,-0.15%,578874,1.13B
+76,TGS,Transportadora de Gas del Sur S.A.,4.72B,-1.73%,183362,570.31M
+77,NE,Noble Corporation plc,4.67B,-1.65%,2331824,2.65B
+78,MGY,Magnolia Oil & Gas Corporation,4.62B,1.38%,2590363,1.31B
+79,CNX,CNX Resources Corporation,4.49B,-0.98%,2405007,1.17B
+80,SM,SM Energy Company,4.41B,-1.15%,1693603,2.34B
+81,CRC,California Resources Corporation,4.41B,4.19%,939684,2.59B
+82,CNR,"Core Natural Resources, Inc.",4.32B,-6.72%,1221148,2.24B
+83,GLNG,Golar LNG Limited,4.25B,-0.68%,370026,274.13M
+84,KGS,"Kodiak Gas Services, Inc.",4.12B,0.87%,710636,1.08B
+85,MUR,Murphy Oil Corporation,4.12B,1.22%,2245174,3.02B
+86,FRO,Frontline plc,3.93B,2.14%,2991005,2.04B
+87,CRGY,Crescent Energy Company,3.84B,2.41%,2025234,2.71B
+88,NOG,"Northern Oil and Gas, Inc.",3.49B,1.74%,1288064,2.00B
+89,NXE,NexGen Energy Ltd.,3.46B,-6.47%,9988452,-
+90,PTEN,"Patterson-UTI Energy, Inc.",3.45B,-1.76%,7628967,5.38B
+91,ARLP,"Alliance Resource Partners, L.P.",3.43B,-0.63%,536783,2.45B
+92,USAC,"USA Compression Partners, LP",3.34B,0.18%,159739,950.45M
+93,UGP,Ultrapar Participações S.A.,3.31B,5.92%,1433250,24.15B
+94,GPOR,Gulfport Energy Corporation,3.26B,-0.12%,138141,886.64M
+95,VRN,Veren Inc.,3.22B,-0.19%,9962032,2.85B
+96,BSM,"Black Stone Minerals, L.P.",3.19B,0.07%,331920,457.21M
+97,VAL,Valaris Limited,3.17B,-2.63%,1219226,2.26B
+98,EE,"Excelerate Energy, Inc.",3.10B,-2.25%,166386,816.93M
+99,RIG,Transocean Ltd.,3.09B,-2.75%,32299296,3.31B
+100,STR,Sitio Royalties Corp.,3.01B,-1.60%,757735,618.67M
+101,LBRT,Liberty Energy Inc.,2.90B,2.28%,2238921,4.32B
+102,TDW,Tidewater Inc.,2.85B,-0.02%,560637,1.30B
+103,SOC,Sable Offshore Corp.,2.72B,-0.33%,2613765,-
+104,UEC,Uranium Energy Corp.,2.70B,-8.45%,9763086,17.20M
+105,PBF,PBF Energy Inc.,2.70B,-0.04%,3080987,33.12B
+106,AESI,Atlas Energy Solutions Inc.,2.66B,3.85%,1536899,925.76M
+107,HP,"Helmerich & Payne, Inc.",2.64B,-2.75%,1546664,2.76B
+108,OII,"Oceaneering International, Inc.",2.58B,0.59%,455934,2.60B
+109,CSAN,Cosan S.A.,2.47B,7.31%,1488926,7.66B
+110,FLOC,Flowco Holdings Inc.,2.38B,0.19%,286311,424.75M
+111,DKL,"Delek Logistics Partners, LP",2.15B,1.75%,108633,984.92M
+112,NEXT,NextDecade Corporation,2.11B,2.53%,1139851,-
+113,STNG,Scorpio Tankers Inc.,2.06B,-1.19%,1126124,1.24B
+114,CMBT,Cmb.Tech NV,2.04B,-4.96%,159742,982.85M
+115,SDRL,Seadrill Limited,2.03B,-0.45%,775048,1.47B
+116,BKV,BKV Corporation,2.00B,-1.42%,149630,624.58M
+117,BTE,Baytex Energy Corp.,1.98B,-0.81%,30105534,2.48B
+118,BTU,Peabody Energy Corporation,1.97B,-5.20%,3364145,4.24B
+119,GLP,Global Partners LP,1.94B,0.18%,49890,17.39B
+120,LEU,Centrus Energy Corp.,1.91B,-3.21%,562147,442.00M
+121,MNR,Mach Natural Resources LP,1.91B,-,523695,873.77M
+122,SEI,"Solaris Energy Infrastructure, Inc.",1.89B,3.26%,496888,280.14M
+123,TRMD,TORM plc,1.89B,-1.84%,1168399,1.64B
+124,INSW,"International Seaways, Inc.",1.88B,-1.97%,719138,1.01B
+125,CVI,"CVR Energy, Inc.",1.87B,1.87%,437654,7.87B
+126,HPK,"HighPeak Energy, Inc.",1.83B,1.47%,136513,1.14B
+127,DHT,"DHT Holdings, Inc.",1.79B,0.72%,2154726,571.77M
+128,TALO,Talos Energy Inc.,1.68B,-0.32%,1037021,1.87B
+129,WKC,World Kinect Corporation,1.59B,-2.98%,618088,44.41B
+130,XPRO,Expro Group Holdings N.V.,1.58B,1.43%,467789,1.68B
+131,WTTR,"Select Water Solutions, Inc.",1.57B,5.54%,1584103,1.48B
+132,DMLP,"Dorchester Minerals, L.P.",1.51B,-0.25%,95647,166.45M
+133,KRP,"Kimbell Royalty Partners, LP",1.49B,0.71%,466924,325.01M
+134,KOS,Kosmos Energy Ltd.,1.48B,1.29%,11574039,1.79B
+135,DNN,Denison Mines Corp.,1.46B,-7.43%,52858248,2.92M
+136,GEL,"Genesis Energy, L.P.",1.45B,-0.08%,566483,2.97B
+137,CLMT,"Calumet, Inc.",1.42B,0.12%,633597,4.22B
+138,VET,Vermilion Energy Inc.,1.39B,-1.20%,1312481,1.34B
+139,TNK,Teekay Tankers Ltd.,1.39B,-1.03%,382642,1.19B
+140,FLNG,FLEX LNG Ltd.,1.34B,0.49%,300587,356.35M
+141,NRP,Natural Resource Partners L.P.,1.33B,-0.66%,15566,256.67M
+142,RES,"RPC, Inc.",1.30B,0.82%,532560,1.41B
+143,ACDC,ProFrac Holding Corp.,1.27B,2.32%,245775,2.23B
+144,VTLE,"Vital Energy, Inc.",1.25B,1.45%,581809,1.86B
+145,HLX,"Helix Energy Solutions Group, Inc.",1.24B,0.12%,677984,1.34B
+146,INR,"Infinity Natural Resources, Inc.",1.19B,0.05%,67509,261.67M
+147,DK,"Delek US Holdings, Inc.",1.15B,4.70%,1127127,13.87B
+148,MRC,MRC Global Inc.,1.15B,2.83%,755837,3.20B
+149,INVX,"Innovex International, Inc.",1.14B,-0.66%,188292,543.31M
+150,NVGS,Navigator Holdings Ltd.,1.14B,-1.21%,166251,564.28M
+151,EFXT,Enerflex Ltd.,1.13B,0.33%,327479,2.42B
+152,VTOL,Bristow Group Inc.,1.04B,1.25%,72512,1.37B
+153,SBR,Sabine Royalty Trust,998.39M,0.75%,34148,97.97M
+154,LPG,Dorian LPG Ltd.,965.24M,-0.92%,533597,416.95M
+155,UUUU,Energy Fuels Inc.,945.08M,-4.57%,10429332,38.66M
+156,PUMP,ProPetro Holding Corp.,906.81M,1.50%,829239,1.47B
+157,NESR,National Energy Services Reunited Corp.,901.02M,-,101867,1.27B
+158,PARR,"Par Pacific Holdings, Inc.",886.28M,1.80%,1511298,8.33B
+159,DEC,Diversified Energy Company PLC,866.12M,1.62%,133203,699.47M
+160,CAPL,CrossAmerica Partners LP,861.76M,0.09%,14988,3.86B
+161,CLB,Core Laboratories Inc.,841.01M,3.28%,555090,523.85M
+162,GRNT,"Granite Ridge Resources, Inc.",813.23M,1.14%,165707,358.52M
+163,VTS,"Vitesse Energy, Inc.",793.54M,1.63%,203757,232.52M
+164,TXO,"TXO Partners, L.P.",780.22M,0.21%,70033,285.45M
+165,BORR,Borr Drilling Limited,778.81M,-4.28%,5854245,968.10M
+166,PDS,Precision Drilling Corporation,753.45M,-2.04%,128133,1.32B
+167,REPX,"Riley Exploration Permian, Inc.",734.28M,0.97%,78078,407.32M
+168,CLNE,Clean Energy Fuels Corp.,699.42M,-1.26%,1740524,413.40M
+169,NGL,NGL Energy Partners LP,645.54M,8.43%,1345090,5.92B
+170,TK,Teekay Corporation Ltd.,615.60M,-2.09%,791625,1.30B
+171,NPKI,NPK International Inc.,602.89M,0.14%,349793,748.37M
+172,TTI,"TETRA Technologies, Inc.",583.92M,-1.12%,686728,617.73M
+173,NAT,Nordic American Tankers Limited,551.22M,-1.12%,3403524,367.47M
+174,EU,enCore Energy Corp.,522.75M,-2.44%,1801837,44.97M
+175,PBT,Permian Basin Royalty Trust,514.10M,-,55437,37.74M
+176,TEN,Tsakos Energy Navigation Limited,512.22M,-1.53%,132678,836.04M
+177,NOA,North American Construction Group Ltd.,501.20M,-0.48%,49453,874.21M
+178,SMC,Summit Midstream Corporation,470.67M,-2.23%,56912,450.86M
+179,GPRK,GeoPark Limited,466.37M,1.45%,809381,716.84M
+180,HNRG,Hallador Energy Company,464.95M,-4.30%,204183,429.36M
+181,SGU,"Star Group, L.P.",456.29M,1.93%,66384,1.73B
+182,NBR,Nabors Industries Ltd.,453.29M,-5.01%,469226,2.93B
+183,GFR,Greenfire Resources Ltd.,452.93M,-1.36%,40498,551.35M
+184,EGY,"VAALCO Energy, Inc.",452.32M,1.63%,478747,506.42M
+185,SD,"SandRidge Energy, Inc.",451.49M,0.41%,148248,120.24M
+186,CLCO,Cool Company Ltd.,422.84M,1.94%,123224,333.65M
+187,RNGR,"Ranger Energy Services, Inc.",395.52M,1.08%,53130,579.50M
+188,OBE,Obsidian Energy Ltd.,394.90M,0.38%,165443,516.16M
+189,TBN,Tamboran Resources Corporation,360.60M,-1.36%,29857,-
+190,URG,Ur-Energy Inc.,357.21M,-2.29%,4475564,16.49M
+191,NGS,"Natural Gas Services Group, Inc.",343.98M,0.51%,38070,152.31M
+192,OIS,"Oil States International, Inc.",342.06M,-0.55%,353984,736.26M
+193,BRY,Berry Corporation,334.68M,1.87%,699080,806.73M
+194,PNRG,PrimeEnergy Resources Corporation,333.50M,-0.32%,6016,210.06M
+195,KGEI,Kolibri Global Energy Inc.,303.13M,0.94%,108720,54.65M
+196,UROY,Uranium Royalty Corp.,297.96M,-4.73%,2069219,27.48M
+197,REI,"Ring Energy, Inc.",269.55M,3.03%,866297,365.61M
+198,FTK,"Flotek Industries, Inc.",266.51M,-1.42%,164168,178.46M
+199,WTI,"W&T Offshore, Inc.",257.88M,4.79%,1529030,537.26M
+200,FET,"Forum Energy Technologies, Inc.",237.93M,5.21%,101967,800.61M
+201,NC,"NACCO Industries, Inc.",233.28M,0.35%,4075,224.05M
+202,SJT,San Juan Basin Royalty Trust,225.59M,13.08%,1063736,11.03M
+203,AMPY,Amplify Energy Corp.,212.09M,2.51%,179768,304.65M
+204,EP,Empire Petroleum Corporation,211.21M,10.37%,17188,43.25M
+205,GTE,Gran Tierra Energy Inc.,205.28M,1.24%,162701,629.50M
+206,PROP,Prairie Operating Co.,200.60M,11.18%,730696,1.55M
+207,EPM,Evolution Petroleum Corporation,175.56M,-0.19%,139492,86.42M
+208,DLNG,Dynagas LNG Partners LP,157.67M,-1.83%,61472,151.69M
+209,PHX,PHX Minerals Inc.,154.80M,-0.96%,44635,31.94M
+210,BROG,Brooge Energy Limited,148.08M,3.15%,34342,73.02M
+211,SLNG,"Stabilis Solutions, Inc.",143.85M,1.84%,25943,74.04M
+212,UFG,Uni-Fuels Holdings Limited,139.96M,2.55%,5677,130.67M
+213,EPSN,Epsilon Energy Ltd.,138.58M,4.28%,27191,31.15M
+214,MMLP,Martin Midstream Partners L.P.,138.51M,-3.33%,65066,707.62M
+215,GEOS,Geospace Technologies Corporation,116.52M,-4.40%,50525,122.79M
+216,DTI,Drilling Tools International Corporation,113.18M,-0.63%,23358,149.79M
+217,AMTX,"Aemetis, Inc.",104.86M,1.99%,1037544,291.40M
+218,SND,"Smart Sand, Inc.",98.29M,-2.55%,53068,281.96M
+219,LSE,"Leishen Energy Holding Co., Ltd.",90.45M,-3.60%,10934,83.74M
+220,IMPP,Imperial Petroleum Inc.,84.63M,-1.76%,151538,151.15M
+221,KLXE,"KLX Energy Services Holdings, Inc.",79.41M,-0.63%,68862,738.00M
+222,NCSM,"NCS Multistage Holdings, Inc.",71.68M,2.62%,7047,152.80M
+223,USEG,U.S. Energy Corp.,71.38M,0.50%,706340,22.26M
+224,PED,PEDEVCO Corp.,67.30M,-1.69%,57747,35.72M
+225,VOC,VOC Energy Trust,65.11M,-1.79%,41507,14.50M
+226,CRT,Cross Timbers Royalty Trust,64.50M,1.61%,24513,7.71M
+227,RCON,"Recon Technology, Ltd.",58.38M,-1.60%,1445,9.48M
+228,PRT,PermRock Royalty Trust,53.16M,0.46%,41835,6.06M
+229,NINE,"Nine Energy Service, Inc.",49.99M,-3.28%,493696,556.75M
+230,PVL,Permianville Royalty Trust,46.53M,1.08%,91353,3.14M
+231,DWSN,Dawson Geophysical Company,45.86M,1.37%,6606,82.78M
+232,NRT,North European Oil Royalty Trust,43.75M,-2.26%,14554,5.86M
+233,PXS,Pyxis Tankers Inc.,38.62M,-2.42%,21700,52.76M
+234,BANL,CBL International Limited,33.81M,5.09%,70697,521.17M
+235,INDO,Indonesia Energy Corporation Limited,28.67M,-1.42%,137610,3.13M
+236,BATL,Battalion Oil Corporation,28.31M,1.47%,32780,191.48M
+237,VIVK,"Vivakor, Inc.",28.28M,0.83%,18042,61.99M
+238,TOPS,Top Ships Inc.,28.17M,1.50%,2642,83.87M
+239,MXC,Mexco Energy Corporation,23.63M,-1.37%,18989,7.16M
+240,CKX,"CKX Lands, Inc.",23.06M,0.26%,3975,2.03M
+241,HUSA,Houston American Energy Corp.,22.12M,-0.70%,154376,640.35K
+242,CGBS,Crown LNG Holdings Limited,20.36M,5.90%,2204123,-
+243,BRN,"Barnwell Industries, Inc.",17.59M,-0.57%,5232,21.72M
+244,SKYQ,Sky Quarry Inc.,16.36M,-9.68%,165422,30.77M
+245,PTLE,PTL Limited,16.24M,-0.78%,36610,108.13M
+246,BPT,BP Prudhoe Bay Royalty Trust,13.64M,3.98%,127897,257.00K
+247,TPET,Trio Petroleum Corp.,11.57M,8.86%,745253,213.20K
+248,MTR,Mesa Royalty Trust,11.33M,0.16%,7743,966.17K
+249,MARPS,Marine Petroleum Trust,8.06M,0.30%,3095,945.50K
+250,EONR,EON Resources Inc.,6.24M,-4.29%,470137,21.71M
